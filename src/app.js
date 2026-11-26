@@ -1,0 +1,33 @@
+import express from "express";
+import { screen } from "./answer.js";
+import { SOURCES } from "./store.js";
+
+// `state` is replaced in place on refresh: { lists: Map, index }.
+export function createApp(state) {
+  const app = express();
+  app.disable("x-powered-by");
+  app.use(express.json({ limit: "32kb" }));
+
+  const handle = (req, res) => {
+    // A "clear" answer is only safe when every list is loaded.
+    if (state.lists.size < SOURCES.length) {
+      return res.status(503).json({ error: "lists not fully loaded; screening unavailable" });
+    }
+    const input = req.body?.name ?? req.query.name;
+    const answer = screen(state, typeof input === "string" ? input : "");
+    res.status(answer.matched === null ? 400 : 200).json(answer);
+  };
+  app.get("/screen", handle);
+  app.post("/screen", handle);
+
+  app.get("/health", (_req, res) => {
+    const lists = [...state.lists.values()].map((l) => ({ list: l.label, listDate: l.listDate, fetchedAt: l.fetchedAt, entries: l.entries.length, stale: !!l.stale }));
+    const ok = state.lists.size === SOURCES.length && lists.every((l) => !l.stale);
+    res.status(state.lists.size === SOURCES.length ? 200 : 503).json({ ok, lists });
+  });
+
+  app.use((err, _req, res, _next) => {
+    res.status(err.status && err.status < 500 ? err.status : 500).json({ error: err.type === "entity.parse.failed" ? "request body is not valid JSON" : "request could not be processed" });
+  });
+  return app;
+}
