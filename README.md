@@ -1,0 +1,38 @@
+# Sanctions Miner
+
+A Telegraph Miner for `SANCTIONS_SCREENING_MATCH_GENERAL`: screens a name or wallet address against the
+official OFAC SDN, US Consolidated Screening, UK, EU and UN lists, and names the matching entry.
+
+Status: runs locally. Not yet hosted or registered on Telegraph.
+
+## Run
+
+```bash
+npm install
+npm run refresh
+npm test
+npm start
+```
+
+```bash
+curl -s 'http://localhost:3000/screen?name=Ramsan%20Kadyrow'
+```
+
+Needs Node 20+ and about 1 GB of memory (about 650 MB once loaded, more during a refresh).
+
+## Answer
+
+The first five keys are the live Intent's response fields (see `schema/`): `name`, `matched`, `matches`,
+`lists`, `match_score`. `reason` and `lists_checked` are supplementary. Each item in `matches` names the
+listed entry, list, what matched, programme, list date and a link.
+
+## Limits
+
+- Screening support, not legal advice. A name match needs an identity check; common names do match.
+- The live Intent takes only `name`, so there are no entity type, country or date of birth filters.
+- Wallet addresses come from the OFAC SDN list only.
+- OFAC links open the entry. UK and UN links open the list page, EU links the latest legal act in the file,
+  and other US lists their source page.
+- The Consolidated Screening List file has no publication date; its date is when the file was last modified
+  or fetched.
+- Fuzzy matching can still miss unusual spellings.
