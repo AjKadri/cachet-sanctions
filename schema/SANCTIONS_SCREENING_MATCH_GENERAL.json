@@ -1,0 +1,123 @@
+{
+  "fetched_from": "https://devnode.telegraphprotocol.com/engine/v1/intents/SANCTIONS_SCREENING_MATCH_GENERAL",
+  "fetched_on": "2026-11-26",
+  "intent_name": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "class": "judgment",
+  "family": "SANCTIONS_SCREENING_MATCH",
+  "version": 1,
+  "request": {
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "Person or entity name"
+      }
+    ],
+    "schema_version": 3,
+    "served_by": "SANCTIONS_SCREENING_MATCH"
+  },
+  "response": {
+    "fields": [
+      {
+        "name": "name",
+        "description": "The person or entity screened",
+        "type": "string",
+        "off_chain": true
+      },
+      {
+        "name": "matched",
+        "description": "Whether the name matched a sanctions-list entry",
+        "type": "bool",
+        "true_when": [
+          "true",
+          "yes",
+          "match",
+          "matched",
+          "1"
+        ],
+        "false_when": [
+          "false",
+          "no",
+          "0",
+          "no match",
+          "not matched",
+          "clear"
+        ],
+        "scored": true
+      },
+      {
+        "name": "matches",
+        "description": "Matching sanctions-list entries",
+        "type": "list",
+        "off_chain": true
+      },
+      {
+        "name": "lists",
+        "description": "Sanctions lists checked or matched (e.g. OFAC SDN)",
+        "type": "list",
+        "off_chain": true
+      },
+      {
+        "name": "match_score",
+        "description": "Best fuzzy-match score, 0 to 1",
+        "type": "number",
+        "unit": "fraction (0-1)",
+        "range": [
+          0,
+          1
+        ],
+        "decimals": 6,
+        "off_chain": true
+      }
+    ],
+    "format_version": 3,
+    "served_by": "SANCTIONS_SCREENING_MATCH"
+  },
+  "onchain": {
+    "format_version": 3,
+    "off_chain": [
+      "name",
+      "matches",
+      "lists",
+      "match_score"
+    ],
+    "ready": true,
+    "request": [
+      {
+        "name": "name",
+        "type": "string",
+        "slot": "strings",
+        "index": 0,
+        "max_bytes": 256
+      }
+    ],
+    "response": [
+      {
+        "name": "matched",
+        "type": "bool",
+        "slot": "bools",
+        "index": 0
+      }
+    ],
+    "served_by": "SANCTIONS_SCREENING_MATCH"
+  },
+  "evaluation": {
+    "kind": "judgment",
+    "via": "adapter",
+    "adapter": {
+      "registration_id": 96,
+      "hash": "6b4790822a2df4362833c34e4e2f39e958f8ff01c2d83d9d9e3c7371f8c31f5d",
+      "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+      "url": "https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/2775ce344b867b6f9294adb2b98835822be39d3c/verification/packages/SANCTIONS_SCREENING_MATCH-recovery-6b479082.safetensors",
+      "family": "SANCTIONS_SCREENING_MATCH"
+    },
+    "bootstrap_evaluator": false
+  },
+  "lifecycle": {
+    "reasons": [],
+    "since": "2026-11-17T14:17:24.691332Z",
+    "state": "active"
+  },
+  "miner_count": 31
+}
