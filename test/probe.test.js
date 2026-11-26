@@ -40,7 +40,9 @@ expected.forEach(([name, matched, evidence], i) => {
     }
     assert.ok(a.match_score > 0 && a.match_score <= 1);
     assert.ok(a.matches.some((m) => evidence.test(m)), JSON.stringify(a.matches, null, 1));
-    for (const m of a.matches) assert.match(m, / entry \S+ .*list date \d{4}-\d{2}-\d{2} \| https?:/);
+    for (const m of a.matches) assert.match(m, /^[^|]+ \| [^|]+ entry \S+ \| programme [^|]+ \| https?:\S+$/);
+    assert.ok(a.matches.length <= 5);
+    for (const l of a.lists) assert.match(l, /\(\d{4}-\d{2}-\d{2}/);
   });
 });
 
@@ -49,6 +51,13 @@ test("wallet matching ignores Ethereum letter case", () => {
 });
 
 test("a bracketed short form is matched", () => assert.equal(ask("Huawei").matched, true));
+
+test("the parent company outranks its country subsidiaries", () => {
+  const a = ask("Huawei Technologies Co., Ltd.");
+  const parent = a.matches.findIndex((m) => m.startsWith("Huawei Technologies Co., Ltd. (Huawei) |"));
+  const subsidiary = a.matches.findIndex((m) => /^Huawei Technologies \(/.test(m));
+  assert.ok(parent >= 0 && (subsidiary < 0 || parent < subsidiary), a.matches.join("\n"));
+});
 
 test("an unlisted wallet is a clear no-match", () => {
   const a = ask("0x000000000000000000000000000000000000dEaD");

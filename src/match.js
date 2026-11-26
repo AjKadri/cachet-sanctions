@@ -64,12 +64,13 @@ function* variants(entry) {
   for (const n of names) {
     if (!n.name) continue;
     yield { text: n.name, listed: n.name, kind: n.kind };
-    const bare = n.name.replace(/\([^)]*\)/g, " ").trim();
-    if (bare !== n.name && bare) yield { text: bare, listed: n.name, kind: n.kind };
     // "Huawei Technologies Co., Ltd. (Huawei)": a bracketed short form, only when it repeats the first word
-    // (other bracketed text is often a country or a note).
+    // (other bracketed text is often a country or a note, which tells separate companies apart).
     const short = n.name.match(/\(([^()\s]+)\)\s*$/)?.[1];
-    if (short && fold(n.name).startsWith(`${fold(short)} `)) yield { text: short, listed: n.name, kind: n.kind };
+    const repeats = short && fold(n.name).startsWith(`${fold(short)} `);
+    const bare = n.name.replace(/\([^)]*\)/g, " ").trim();
+    if (bare !== n.name && bare) yield { text: bare, listed: n.name, kind: n.kind, unbracketed: !repeats };
+    if (repeats) yield { text: short, listed: n.name, kind: n.kind };
     const affiliate = n.name.match(/Affiliated Entity:\s*(.+)$/i);
     if (affiliate) yield { text: affiliate[1], listed: n.name, kind: n.kind };
     // People are often given without their middle names.
@@ -108,7 +109,7 @@ export function buildIndex(lists) {
         const dedupe = `${k.exact}|${v.shortened ?? false}`;
         if (!tokens.length || seen.has(dedupe)) continue;
         seen.add(dedupe);
-        const record = { list, entry, listed: v.listed, kind: v.kind, shortened: v.shortened, tokens };
+        const record = { list, entry, listed: v.listed, kind: v.kind, shortened: v.shortened, unbracketed: v.unbracketed, tokens };
         for (const type of Object.keys(k)) push(index[type], k[type], record);
         for (const token of new Set(tokens)) push(index.byToken, token, record);
       }
@@ -173,13 +174,15 @@ function* fuzzy(index, tokens) {
 const hitFor = (record, how, score) => {
   let s = score;
   if (record.shortened) s = Math.min(s, 0.93);
+  if (record.unbracketed) s = Math.min(s, 0.94);
   if (record.kind === "weak alias") s = Math.min(s, 0.9);
   const matchedOn = how === "exact" ? record.kind : `${how} of ${record.kind}`;
+  const dropped = record.shortened ? " without middle name" : record.unbracketed ? " without its bracketed text" : "";
   return {
     list: record.list,
     entry: record.entry,
     listedName: record.listed,
-    matchedOn: record.shortened ? `${matchedOn} without middle name` : matchedOn,
+    matchedOn: `${matchedOn}${dropped}`,
     score: Number(s.toFixed(6)),
   };
 };

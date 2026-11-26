@@ -23,8 +23,8 @@ Needs Node 20+ and about 1 GB of memory (about 650 MB once loaded, more during a
 ## Answer
 
 The first five keys are the live Intent's response fields (see `schema/`): `name`, `matched`, `matches`,
-`lists`, `match_score`. `reason` and `lists_checked` are supplementary. Each item in `matches` names the
-listed entry, list, what matched, programme, list date and a link.
+`lists`, `match_score`. `reason` and `lists_checked` are supplementary. Each item in `matches` is one line:
+listed name | list and entry ID | programme | link. Up to five are returned; `lists` carries each list's date.
 
 ## Limits
 

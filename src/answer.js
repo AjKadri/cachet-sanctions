@@ -4,20 +4,26 @@
 import { screenName, screenWallet, looksLikeWallet } from "./match.js";
 
 export const MAX_INPUT = 300;
-const MAX_MATCHES = 10;
+// Few, short lines: Telegraph's parser model drops `matches` unless it copies every item word for word.
+const MAX_MATCHES = 5;
 const WALLET_IN_TEXT = /0x[0-9a-fA-F]{40}|bc1[0-9a-z]{25,87}|\bT[1-9A-HJ-NP-Za-km-z]{33}\b/g;
 
 const listName = (hit) => hit.entry.sublist ?? hit.list.label;
 const dated = (list) => `${list.label} (${list.listDate}${list.stale ? ", refresh failed, last good copy" : ""})`;
 
+// Accents, double quotes and backslashes are the characters most likely to be copied wrongly.
+const plain = (text) => text.normalize("NFKD").replace(/\p{M}/gu, "").replace(/[‘’]/g, "'").replace(/["“”\\]/g, "").replace(/\s+/g, " ").trim();
+const latin = (text) => !/[^\p{Script=Latin}\p{Script=Common}\p{M}]/u.test(text);
+
+// One match as one line: name, list and entry ID, programme, link.
 function describe(hit) {
+  const { primary, entryId, programmes, url } = hit.entry;
+  const alias = hit.listedName !== primary && latin(hit.listedName) ? ` (listed alias: ${plain(hit.listedName)})` : "";
   return [
-    hit.listedName === hit.entry.primary ? hit.entry.primary : `${hit.entry.primary} (listed alias: ${hit.listedName})`,
-    `${listName(hit)} entry ${hit.entry.entryId}`,
-    `matched on ${hit.matchedOn}`,
-    `programme ${hit.entry.programmes.join(", ") || "not stated"}`,
-    `list date ${hit.list.listDate}`,
-    hit.entry.url,
+    `${plain(primary)}${alias}`,
+    `${plain(listName(hit).split(" - ")[0])} entry ${entryId}`,
+    `programme ${plain(programmes.join(", ")) || "not stated"}`,
+    url,
   ].join(" | ");
 }
 
@@ -52,7 +58,7 @@ export function screen({ index, lists }, input) {
     name,
     matched,
     matches: hits.slice(0, MAX_MATCHES).map(describe),
-    lists: matched ? [...new Set(hits.map(listName))] : checked,
+    lists: matched ? [...new Set(hits.map((h) => `${listName(h)} (${h.list.listDate}${h.list.stale ? ", refresh failed, last good copy" : ""})`))] : checked,
     match_score: matched ? hits[0].score : 0,
     reason: reason + cut,
     lists_checked: checked,
