@@ -1,4 +1,4 @@
-# Sanctions Miner
+# Cachet Sanctions
 
 A Telegraph Miner for `SANCTIONS_SCREENING_MATCH_GENERAL`: screens a name or wallet address against the
 official OFAC SDN, US Consolidated Screening, UK, EU and UN lists, and names the matching entry.
