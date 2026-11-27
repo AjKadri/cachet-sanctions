@@ -138,3 +138,16 @@ test("a very common name is a low-scored possible match that says why", () => {
   assert.doesNotMatch(distinct.reason, /very common name/);
   assert.doesNotMatch(ask("John Smith Holdings Zzyzx").reason, /very common name/);
 });
+
+test("the judge page, receipts and benchmark are served", async () => {
+  const server = createApp(state).listen(0);
+  const base = `http://127.0.0.1:${server.address().port}`;
+  try {
+    for (const path of ["/", "/page.js", "/style.css", "/receipts.json", "/benchmark.md", "/questions.json"]) {
+      assert.equal((await fetch(base + path)).status, 200, path);
+    }
+    assert.match((await fetch(base)).headers.get("content-security-policy"), /default-src 'self'/);
+  } finally {
+    server.close();
+  }
+});

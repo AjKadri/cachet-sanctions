@@ -1,0 +1,1605 @@
+{
+ "file_dates": {
+  "OFAC SDN": "2026-11-26",
+  "US Consolidated Screening List": "2026-11-26",
+  "UK Sanctions List": "2026-11-26",
+  "EU Financial Sanctions": "2026-11-26",
+  "UN Security Council Consolidated List": "2026-11-26"
+ },
+ "file_urls": {
+  "OFAC SDN": "https://www.treasury.gov/ofac/downloads/sdn.xml",
+  "US Consolidated Screening List": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv",
+  "UK Sanctions List": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+  "EU Financial Sanctions": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+  "UN Security Council Consolidated List": "https://scsanctions.un.org/resources/xml/en/consolidated.xml"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "category": "alias",
+   "query": "Hidden Cobra",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "27307",
+     "listed_name": "HIDDEN COBRA",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=27307",
+     "names": [
+      "LAZARUS GROUP",
+      "HIDDEN COBRA",
+      "OFFICE 91",
+      "GUARDIANS OF PEACE",
+      "THE NEW ROMANTIC CYBER ARMY TEAM",
+      "WHOIS HACKING TEAM",
+      "RED DOT",
+      "TEMP.HERMIT",
+      "GROUP 77",
+      "ZINC",
+      "APT-C-26",
+      "APPLEWORM"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=27307",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "category": "alias",
+   "query": "Dridex Gang",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "26664",
+     "listed_name": "DRIDEX GANG",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=26664",
+     "names": [
+      "EVIL CORP",
+      "DRIDEX GANG"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=26664",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "category": "alias",
+   "query": "PMC Wagner",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "22543",
+     "listed_name": "PMC WAGNER",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=22543",
+     "names": [
+      "PRIVATE MILITARY COMPANY 'WAGNER'",
+      "PMC WAGNER",
+      "CHASTNAYA VOENNAYA KOMPANIYA 'VAGNER'",
+      "CHVK VAGNER",
+      "WAGNER GROUP"
+     ]
+    },
+    {
+     "list": "US Consolidated Screening List",
+     "entry_id": "3663e97f6ed2cd5d84910ba20839337f010854bfdff241e205383f0c",
+     "listed_name": "PMC Wagner",
+     "source": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv",
+     "names": [
+      "Private Military Company 'Wagner'",
+      "Chastnaya Voennaya Kompaniya 'Vagner'",
+      "Chvk Vagner",
+      "PMC Wagner",
+      "Wagner Group",
+      "Vagner Group"
+     ]
+    },
+    {
+     "list": "UK Sanctions List",
+     "entry_id": "LIB0077",
+     "listed_name": "PMC Wagner",
+     "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+     "names": [
+      "Africa Corps",
+      "Expeditionary Corps",
+      "PMC Wagner",
+      "Wagner Group"
+     ]
+    },
+    {
+     "list": "UK Sanctions List",
+     "entry_id": "RUS1090",
+     "listed_name": "PMC Wagner",
+     "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+     "names": [
+      "Wagner Group",
+      "ChVK Vagner",
+      "ChVK Wagner",
+      "PMC Vagner",
+      "PMC Wagner",
+      "Vagner Group"
+     ]
+    },
+    {
+     "list": "EU Financial Sanctions",
+     "entry_id": "EU.6778.46",
+     "listed_name": "PMC Wagner",
+     "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+     "names": [
+      "Vagnergroep",
+      "Volunteer Corps",
+      "Africa Corps",
+      "Wagnergroep",
+      "Vagner  Group",
+      "Wagner Group",
+      "групата „Вагнер“",
+      "Группа Вагнера",
+      "ομάδα Vagner",
+      "Ομάδα Wagner",
+      "Grupo Vagner",
+      "Grupo Wagner",
+      "Grúpa Wagner",
+      "groupe Vagner",
+      "Groupe Wagner",
+      "grupa Vagner",
+      "Grupa Wagner",
+      "Vagner Csoport",
+      "Wagner Csoport",
+      "„Vagnerio grupė“",
+      "Vagnerova skupina",
+      "Wagnerova skupina",
+      "Grupul Vagner",
+      "Grupul Wagner",
+      "Grupp Vagner",
+      "Grupp Wagner",
+      "Wagnergruppen",
+      "Лига",
+      "Ligue",
+      "League",
+      "Liga",
+      "PMC Wagner",
+      "Grupa Vagnera",
+      "Grupa Wagnera",
+      "Expeditionary and Volunteer Corps",
+      "Expeditionary Corps"
+     ]
+    },
+    {
+     "list": "EU Financial Sanctions",
+     "entry_id": "EU.9992.69",
+     "listed_name": "PMC Wagner",
+     "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+     "names": [
+      "Grupo Wagner",
+      "Grupa Vagnera",
+      "Wagner Csoport",
+      "Vagner Csoport",
+      "Ομάδα Wagner",
+      "Grupul Vagner",
+      "Wagner katonai magánvállalat",
+      "Vagner-Gruppe",
+      "Grupa Wagnera",
+      "Wagnergroep",
+      "Wagnergruppen",
+      "Wagnergruppen",
+      "група „Вагнер“",
+      "Wagnerova skupina",
+      "Wagnerova skupina",
+      "Skupina Wagner",
+      "Skupina Vagner",
+      "Vagnerio grupė",
+      "Grúpa Wagner",
+      "Grúpa Vagner",
+      "League",
+      "Liga",
+      "PMC Wagner",
+      "Vagner Group",
+      "Группа Вагнера",
+      "Wagner Group",
+      "Groupe Vagner",
+      "Groupe Wagner",
+      "Wagner-Gruppe",
+      "Grupo Wagner",
+      "Grupul Wagner"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=22543",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "category": "alias",
+   "query": "Party of God",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "4697",
+     "listed_name": "PARTY OF GOD",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=4697",
+     "names": [
+      "HIZBALLAH",
+      "PARTY OF GOD",
+      "ISLAMIC JIHAD",
+      "ISLAMIC JIHAD ORGANIZATION",
+      "REVOLUTIONARY JUSTICE ORGANIZATION",
+      "ORGANIZATION OF THE OPPRESSED ON EARTH",
+      "ISLAMIC JIHAD FOR THE LIBERATION OF PALESTINE",
+      "ORGANIZATION OF RIGHT AGAINST WRONG",
+      "ANSAR ALLAH",
+      "FOLLOWERS OF THE PROPHET MUHAMMED",
+      "LEBANESE HIZBALLAH",
+      "LEBANESE HEZBOLLAH",
+      "LH",
+      "FOREIGN RELATIONS DEPARTMENT",
+      "FRD",
+      "EXTERNAL SECURITY ORGANIZATION",
+      "ESO",
+      "FOREIGN ACTION UNIT",
+      "HIZBALLAH ESO",
+      "HIZBALLAH INTERNATIONAL",
+      "SPECIAL OPERATIONS BRANCH",
+      "EXTERNAL SERVICES ORGANIZATION",
+      "EXTERNAL SECURITY ORGANIZATION OF HEZBOLLAH"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=4697",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "category": "alias",
+   "query": "Students of Ayyash",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "4695",
+     "listed_name": "STUDENTS OF AYYASH",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=4695",
+     "names": [
+      "HAMAS",
+      "ISLAMIC RESISTANCE MOVEMENT",
+      "HARAKAT AL-MUQAWAMA AL-ISLAMIYA",
+      "STUDENTS OF AYYASH",
+      "STUDENTS OF THE ENGINEER",
+      "YAHYA AYYASH UNITS",
+      "IZZ AL-DIN AL-QASSIM BRIGADES",
+      "IZZ AL-DIN AL-QASSIM FORCES",
+      "IZZ AL-DIN AL-QASSIM BATTALIONS",
+      "IZZ AL-DIN AL QASSAM BRIGADES",
+      "IZZ AL-DIN AL QASSAM FORCES",
+      "IZZ AL-DIN AL QASSAM BATTALIONS"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=4695",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "category": "alias",
+   "query": "Guardians of Peace",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "27307",
+     "listed_name": "GUARDIANS OF PEACE",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=27307",
+     "names": [
+      "LAZARUS GROUP",
+      "HIDDEN COBRA",
+      "OFFICE 91",
+      "GUARDIANS OF PEACE",
+      "THE NEW ROMANTIC CYBER ARMY TEAM",
+      "WHOIS HACKING TEAM",
+      "RED DOT",
+      "TEMP.HERMIT",
+      "GROUP 77",
+      "ZINC",
+      "APT-C-26",
+      "APPLEWORM"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=27307",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "category": "alias",
+   "query": "Nigerian Taliban",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "16363",
+     "listed_name": "NIGERIAN TALIBAN",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=16363",
+     "names": [
+      "BOKO HARAM",
+      "NIGERIAN TALIBAN",
+      "JAMA'ATU AHLUS-SUNNAH LIDDA'AWATI WAL JIHAD",
+      "JAMA'ATU AHLIS SUNNA LIDDA'AWATI WAL-JIHAD",
+      "PEOPLE COMMITTED TO THE PROPHET'S TEACHINGS FOR PROPAGATION AND JIHAD",
+      "SUNNI GROUP FOR PREACHING AND JIHAD"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=16363",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "category": "spelling",
+   "query": "Ramzan Kadirov",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "23343",
+     "listed_name": "Ramzan Akhmatovich KADYROV",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=23343",
+     "names": [
+      "Ramzan Akhmatovich KADYROV",
+      "Ramzan Akhmadovitch KADYROV"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=23343",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "category": "spelling",
+   "query": "Yevgenii Prigozhyn",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "21171",
+     "listed_name": "Yevgeniy Viktorovich PRIGOZHIN",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=21171",
+     "names": [
+      "Yevgeniy Viktorovich PRIGOZHIN",
+      "Evgeny PRIGOZHIN"
+     ]
+    },
+    {
+     "list": "UK Sanctions List",
+     "entry_id": "LIB0071",
+     "listed_name": "Yevgeniy Viktorovich Prigozhin",
+     "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+     "names": [
+      "Yevgeniy Viktorovich Prigozhin",
+      "Evgeny Prigozhin",
+      "Yevgeny Prigozhin"
+     ]
+    },
+    {
+     "list": "EU Financial Sanctions",
+     "entry_id": "EU.8153.35",
+     "listed_name": "Yevgeniy Viktorovich PRIGOZHIN",
+     "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+     "names": [
+      "Jewgienij Prigożyn",
+      "Jevgenij Prigožin",
+      "Evguéni Prigojine",
+      "Jevgenij Viktorovitj PRIGOZJIN",
+      "Yevgeniy Viktorovich PRIGOZHIN",
+      "Евгений Викторович ПРИГОЖИН"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=21171",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "category": "spelling",
+   "query": "Sergueiy Shoygou",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "35173",
+     "listed_name": "Sergei Kuzhugetovich SHOIGU",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=35173",
+     "names": [
+      "Sergei Kuzhugetovich SHOIGU",
+      "Sergey SHOIGU",
+      "Sergey Kuzhugetovich SHOYGU"
+     ]
+    },
+    {
+     "list": "UK Sanctions List",
+     "entry_id": "RUS0689",
+     "listed_name": "Sergei Kuzhugetovich SHOIGU",
+     "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+     "names": [
+      "Sergei Kuzhugetovich SHOIGU"
+     ]
+    },
+    {
+     "list": "EU Financial Sanctions",
+     "entry_id": "EU.7370.6",
+     "listed_name": "Sergei Kuzhugetovich SHOIGU",
+     "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+     "names": [
+      "Sergej Kuzjugetovitj SJOJGU",
+      "Sergej Šojgu",
+      "Сергей Кужугетович ШОЙГУ",
+      "Sergei Kuzhugetovich SHOIGU",
+      "Serghei Shoigu",
+      "Serguei Choïgou",
+      "Sergej Šoigu"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=35173",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "category": "spelling",
+   "query": "Alexandr Lukashenco",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "9760",
+     "listed_name": "Aleksandr Grigorevich LUKASHENKO",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=9760",
+     "names": [
+      "Alyaksandr Ryhorovich LUKASHENKA",
+      "Aleksandr Grigorevich LUKASHENKO",
+      "Alexandr Grigorievich LUKASHENKO",
+      "Alexander Grigoryevich LUKASHENKO",
+      "Alyaksandr Hryhoryavich LUKASHENKA",
+      "Aleksander Grigoriyevich LUKASHENKO"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=9760",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "category": "spelling",
+   "query": "Deripaska Oleg Vladimirovitch",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "24283",
+     "listed_name": "Oleg Vladimirovich DERIPASKA",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=24283",
+     "names": [
+      "Oleg Vladimirovich DERIPASKA"
+     ]
+    },
+    {
+     "list": "UK Sanctions List",
+     "entry_id": "RUS0269",
+     "listed_name": "Oleg Vladimirovich DERIPASKA",
+     "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+     "names": [
+      "Oleg Vladimirovich DERIPASKA",
+      "Oleg DERIPASKA"
+     ]
+    },
+    {
+     "list": "EU Financial Sanctions",
+     "entry_id": "EU.7890.86",
+     "listed_name": "Oleg Vladimirovich DERIPASKA",
+     "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+     "names": [
+      "Олег Владимирович ДЕРИПАСКА",
+      "Oleg Vladimirovič DERIPASKA",
+      "Oleg Děripaska",
+      "Oleg Vladimirovitj DERIPASKA",
+      "Oleg Vladimirovich DERIPASKA"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=24283",
+   "note": ""
+  },
+  {
+   "n": 13,
+   "category": "spelling",
+   "query": "Viktor Medvedtchouk",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "16663",
+     "listed_name": "Viktor MEDVEDCHUK",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=16663",
+     "names": [
+      "Viktor MEDVEDCHUK"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=16663",
+   "note": ""
+  },
+  {
+   "n": 14,
+   "category": "spelling",
+   "query": "Boko Haraam",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "16363",
+     "listed_name": "BOKO HARAM",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=16363",
+     "names": [
+      "BOKO HARAM",
+      "NIGERIAN TALIBAN",
+      "JAMA'ATU AHLUS-SUNNAH LIDDA'AWATI WAL JIHAD",
+      "JAMA'ATU AHLIS SUNNA LIDDA'AWATI WAL-JIHAD",
+      "PEOPLE COMMITTED TO THE PROPHET'S TEACHINGS FOR PROPAGATION AND JIHAD",
+      "SUNNI GROUP FOR PREACHING AND JIHAD"
+     ]
+    },
+    {
+     "list": "UK Sanctions List",
+     "entry_id": "AQD0055",
+     "listed_name": "Boko Haram",
+     "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+     "names": [
+      "JAMA'ATU AHLIS SUNNA LIDDA'AWATI WAL-JIHAD",
+      "Boko Haram",
+      "Jama'atu Ahlus-Sunna Lidda'Awati Wal Jihad",
+      "Jama'atu Ahlus-Sunnah Lidda'Awati Wal Jihad",
+      "Western Education is a Sin"
+     ]
+    },
+    {
+     "list": "EU Financial Sanctions",
+     "entry_id": "EU.2805.29",
+     "listed_name": "Boko Haram",
+     "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+     "names": [
+      "Jama'atu Ahlis Sunna Lidda'Awati Wal-Jihad",
+      "Jama'atu Ahlus-Sunnah Lidda'Awati Wal Jihad",
+      "Jama'atu Ahlus-Sunna Lidda'Awati Wal Jihad",
+      "Boko Haram",
+      "Western Education is a Sin"
+     ]
+    },
+    {
+     "list": "UN Security Council Consolidated List",
+     "entry_id": "QDe.138",
+     "listed_name": "Boko Haram",
+     "source": "https://scsanctions.un.org/resources/xml/en/consolidated.xml",
+     "names": [
+      "JAMA'ATU AHLIS SUNNA LIDDA'AWATI WAL-JIHAD",
+      "Jama'atu Ahlus-Sunnah Lidda'Awati Wal Jihad",
+      "Jama'atu Ahlus-Sunna Lidda'Awati Wal Jihad",
+      "جماعة أهل السنة للدعوة والجهاد",
+      "Boko Haram",
+      "Western Education is a Sin"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=16363",
+   "note": ""
+  },
+  {
+   "n": 15,
+   "category": "spelling",
+   "query": "Garantecs Europe",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "36025",
+     "listed_name": "GARANTEX EUROPE OU",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=36025",
+     "names": [
+      "GARANTEX EUROPE OU",
+      "GARANTEX"
+     ]
+    },
+    {
+     "list": "UK Sanctions List",
+     "entry_id": "RUS1421",
+     "listed_name": "GARANTEX EUROPE OU",
+     "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+     "names": [
+      "GARANTEX EUROPE OU"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=36025",
+   "note": ""
+  },
+  {
+   "n": 16,
+   "category": "bis",
+   "query": "Hikvision",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "US Consolidated Screening List",
+     "entry_id": "30946",
+     "listed_name": "Hikvision",
+     "source": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv",
+     "names": [
+      "Hangzhou Hikvision Digital Technology Co., Ltd.",
+      "Hikvision",
+      "Hangzhou Hikvision Digital Technology"
+     ]
+    },
+    {
+     "list": "US Consolidated Screening List",
+     "entry_id": "baeda3c7c7616912e3177c808c97fd9f812d135e638e380d8a51156d",
+     "listed_name": "Hikvision",
+     "source": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv",
+     "names": [
+      "Hangzhou Hikvision Digital Technology Co., Ltd.",
+      "Hikvision"
+     ]
+    }
+   ],
+   "source": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv",
+   "note": ""
+  },
+  {
+   "n": 17,
+   "category": "bis",
+   "query": "Huawei Technologies Co., Ltd.",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "US Consolidated Screening List",
+     "entry_id": "d39cedb3c858f0854bb219b12b242575696b55fa06157d354692d967",
+     "listed_name": "Huawei Technologies Co., Ltd. (Huawei)",
+     "source": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv",
+     "names": [
+      "Huawei Technologies Co., Ltd. (Huawei)",
+      "Shenzhen Huawei Technologies",
+      "Huawei Technology"
+     ]
+    }
+   ],
+   "source": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv",
+   "note": ""
+  },
+  {
+   "n": 18,
+   "category": "bis",
+   "query": "Kaspersky Lab",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "US Consolidated Screening List",
+     "entry_id": "88a5a8ac99fb224dc40025c5c2abb25919f56d25bd1f0c766af312b1",
+     "listed_name": "AO Kaspersky Lab",
+     "source": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv",
+     "names": [
+      "AO Kaspersky Lab",
+      "Aktsionernoe Obshchestvo Laboratoriya Kasperskogo",
+      "AO Kaspersky Laboratory",
+      "AO Laboratoriya Kasperskogo",
+      "Joint Stock Company Kaspersky Lab",
+      "JSC Kaspersky Lab",
+      "Kaspersky",
+      "Kaspersky Lab CJSC",
+      "Kaspersky Lab ZAO",
+      "Kaspersky Lab",
+      "Kaspersky Laboratory",
+      "Kaspersky Labs",
+      "Kaspersky’s Laboratory"
+     ]
+    }
+   ],
+   "source": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv",
+   "note": ""
+  },
+  {
+   "n": 19,
+   "category": "bis",
+   "query": "Inspur Group Co., Ltd.",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "US Consolidated Screening List",
+     "entry_id": "30949",
+     "listed_name": "INSPUR GROUP CO., LTD.",
+     "source": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv",
+     "names": [
+      "INSPUR GROUP CO., LTD.",
+      "Inspur Group"
+     ]
+    },
+    {
+     "list": "US Consolidated Screening List",
+     "entry_id": "ba5ed0d72ffac78ee9d00fae7cfb825f02d98acf5535fe8034fb54e9",
+     "listed_name": "Inspur Group Co., Ltd.",
+     "source": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv",
+     "names": [
+      "Inspur Group Co., Ltd.",
+      "Inspur Group",
+      "IGL"
+     ]
+    }
+   ],
+   "source": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv",
+   "note": ""
+  },
+  {
+   "n": 20,
+   "category": "bis",
+   "query": "Semiconductor Manufacturing International Corporation",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "US Consolidated Screening List",
+     "entry_id": "30951",
+     "listed_name": "Semiconductor Manufacturing International Corporation",
+     "source": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv",
+     "names": [
+      "Semiconductor Manufacturing International Corporation",
+      "Semiconductor Mfg Intl Corp",
+      "Semiconductor Manufacturing International Corporation Limited",
+      "SEMICONDUCTOR MANUFACTURING INTERNATIONAL CORPORATION Co., Ltd",
+      "SMIC"
+     ]
+    }
+   ],
+   "source": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv",
+   "note": ""
+  },
+  {
+   "n": 21,
+   "category": "uk-only",
+   "query": "Zeljka Cvijanovic",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "UK Sanctions List",
+     "entry_id": "BIH0001",
+     "listed_name": "Zeljka Cvijanovic",
+     "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+     "names": [
+      "Zeljka Cvijanovic"
+     ]
+    }
+   ],
+   "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+   "note": ""
+  },
+  {
+   "n": 22,
+   "category": "uk-only",
+   "query": "Ferdinand Ilunga Luyoyo",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "UK Sanctions List",
+     "entry_id": "DRC0003",
+     "listed_name": "Ferdinand Ilunga Luyoyo",
+     "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+     "names": [
+      "Ferdinand Ilunga Luyoyo"
+     ]
+    }
+   ],
+   "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+   "note": ""
+  },
+  {
+   "n": 23,
+   "category": "uk-only",
+   "query": "Noam Federman",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "UK Sanctions List",
+     "entry_id": "GHR0127",
+     "listed_name": "Noam Federman",
+     "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+     "names": [
+      "Noam Federman"
+     ]
+    }
+   ],
+   "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+   "note": ""
+  },
+  {
+   "n": 24,
+   "category": "uk-only",
+   "query": "Nikolay Aleksandrovich Korchagin",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "UK Sanctions List",
+     "entry_id": "CYB0083",
+     "listed_name": "Nikolay Aleksandrovich KORCHAGIN",
+     "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+     "names": [
+      "Nikolay Aleksandrovich KORCHAGIN"
+     ]
+    }
+   ],
+   "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+   "note": ""
+  },
+  {
+   "n": 25,
+   "category": "eu-only",
+   "query": "Ghazoua Bouaouina",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "EU Financial Sanctions",
+     "entry_id": "EU.3396.82",
+     "listed_name": "Ghazoua Bent Hamed Ben Taher BOUAOUINA",
+     "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+     "names": [
+      "Ghazoua Bent Hamed Ben Taher BOUAOUINA"
+     ]
+    }
+   ],
+   "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+   "note": ""
+  },
+  {
+   "n": 26,
+   "category": "eu-only",
+   "query": "Mehrdad Akhlaghi-Ketabachi",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "EU Financial Sanctions",
+     "entry_id": "EU.3879.91",
+     "listed_name": "Mehrdad AKHLAGHI-KETABACHI",
+     "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+     "names": [
+      "Mehrdad AKHLAGHI-KETABACHI",
+      "مهرداد اخلاقی کتابچی"
+     ]
+    }
+   ],
+   "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+   "note": ""
+  },
+  {
+   "n": 27,
+   "category": "eu-only",
+   "query": "Myint Oo",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "EU Financial Sanctions",
+     "entry_id": "EU.6927.26",
+     "listed_name": "Myint Oo",
+     "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+     "names": [
+      "U  Myint Oo",
+      "Myint Oo"
+     ]
+    }
+   ],
+   "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+   "note": ""
+  },
+  {
+   "n": 28,
+   "category": "eu-only",
+   "query": "Gennady Yurevich Semigin",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "EU Financial Sanctions",
+     "entry_id": "EU.7102.9",
+     "listed_name": "Gennady Yurevich SEMIGIN",
+     "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+     "names": [
+      "Gennadij Jurjevitj SEMIGIN",
+      "Gennady Yurevich SEMIGIN",
+      "Геннадий Юрьевич СЕМИГИН"
+     ]
+    }
+   ],
+   "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+   "note": ""
+  },
+  {
+   "n": 29,
+   "category": "un",
+   "query": "Al-Shabaab",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "10761",
+     "listed_name": "AL-SHABAAB",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=10761",
+     "names": [
+      "AL-SHABAAB",
+      "THE YOUTH",
+      "AL-SHABAB",
+      "MUJAHIDIN AL-SHABAAB MOVEMENT",
+      "MUJAHIDIN YOUTH MOVEMENT",
+      "MUJAHIDEEN YOUTH MOVEMENT",
+      "MYM",
+      "HARAKAT SHABAB AL-MUJAHIDIN",
+      "HIZBUL SHABAAB",
+      "HISB'UL SHABAAB",
+      "AL-SHABAAB AL-ISLAMIYA",
+      "YOUTH WING",
+      "AL-SHABAAB AL-ISLAAM",
+      "AL-SHABAAB AL-JIHAAD",
+      "THE UNITY OF ISLAMIC YOUTH",
+      "HARAKAT AL-SHABAAB AL-MUJAAHIDIIN",
+      "HARAKATUL-SHABAAB AL MUJAAHIDIIN",
+      "SHABAAB",
+      "MUJAAHIDIIN YOUTH MOVEMENT",
+      "AL-HIJRA",
+      "AL HIJRA",
+      "MUSLIM YOUTH CENTER",
+      "MYC",
+      "PUMWANI MUSLIM YOUTH",
+      "PUMWANI ISLAMIST MUSLIM YOUTH CENTER"
+     ]
+    },
+    {
+     "list": "UK Sanctions List",
+     "entry_id": "SOM0001",
+     "listed_name": "AL-SHABAAB",
+     "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+     "names": [
+      "AL-SHABAAB",
+      "AL-SHABAAB AL-ISLAAM",
+      "AL-SHABAAB AL-ISLAMIYA",
+      "AL-SHABAAB AL-JIHAAD",
+      "HARAKAT AL-SHABAAB AL - MUJAAHIDIIN",
+      "HARAKAT SHABAB AL-MUJAHIDIN",
+      "HARAKATUL SHABAAB AL MUJAAHIDIIN",
+      "HISB'UL SHABAAB",
+      "HIZBUL SHABAAB",
+      "MUJAAHIDIIN YOUTH MOVEMENT",
+      "MUJAHIDEEN YOUTH MOVEMENT (MYM)",
+      "MUJAHIDIN AL-SHABAAB MOVEMENT",
+      "MUJAHIDIN YOUTH MOVEMENT",
+      "MYM",
+      "SHABAAB",
+      "THE UNITY OF ISLAMIC YOUTH",
+      "THE YOUTH",
+      "YOUTH WING"
+     ]
+    },
+    {
+     "list": "EU Financial Sanctions",
+     "entry_id": "EU.3600.81",
+     "listed_name": "Al-Shabaab",
+     "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+     "names": [
+      "Al-Shabaab Al-Islaam",
+      "Al-Shabaab Al-Jihaad",
+      "The Unity Of Islamic Youth",
+      "Harakat Al-Shabaab Al-Mujaahidiin",
+      "Harakatul Shabaab Al Mujaahidiin",
+      "Mujaahidiin Youth Movement",
+      "Tineretul (The Youth)",
+      "Mișcarea Mujahidin Al-Shabaab",
+      "Mișcarea de tineret Mujahideen",
+      "Mișcarea de tineret Mujahidin",
+      "Aripa tânără (Youth Wing)",
+      "Unitatea tineretului islamic",
+      "Mișcarea de tineret Mujaahidiin",
+      "Al-Shabaab",
+      "Al-Shabab",
+      "Shabaab",
+      "The Youth",
+      "Mujahidin Al-Shabaab Movement",
+      "Mujahideen Youth Movement",
+      "Mujahidin Youth Movement",
+      "MYM",
+      "Harakat Shabab Al-Mujahidin",
+      "Hizbul Shabaab",
+      "Hisb'ul Shabaab",
+      "Al-Shabaab Al-Islamiya",
+      "Youth Wing"
+     ]
+    },
+    {
+     "list": "EU Financial Sanctions",
+     "entry_id": "EU.10014.96",
+     "listed_name": "Al-Shabaab",
+     "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+     "names": [
+      "Ahlu Sunna wa Jamaah",
+      "Mozambique Wilaya of the Islamic State",
+      "Al-Shabaab in Mozambique",
+      "Al-Shabaab",
+      "Ansar Al-Sunna",
+      "ISIL-M",
+      "Islamic State -Mozambique",
+      "Islamic State of Iraq and Syria – Mozambique",
+      "ISIS-Mozambique",
+      "Państwo Islamskie – Mozambik",
+      "Państwo Islamskie w Iraku i Syrii – Mozambik",
+      "ISIS–Mozambik",
+      "Provincia Mozambic a Statului Islamic",
+      "Al-Shabaab în Mozambic",
+      "Statul Islamic – Mozambic",
+      "Statul Islamic din Irak și Siria – Mozambic",
+      "ISIS-Mozambic",
+      "Islámský stát - Mosambik",
+      "Islámský stát v Iráku a Sýrii - Mosambik",
+      "ISIS-Mosambik",
+      "aš-Šabáb",
+      "aš-Šabáb v Mosambiku",
+      "Islamska država – Mozambik",
+      "Islamska država Iraka in Sirije – Mozambik,",
+      "ISIS-Mozambik",
+      "Islamo valstybės Mozambiko atšaka",
+      "Irako ir Sirijos Islamo valstybės Mozambiko atšaka",
+      "Al-Shabaab em Moçambique",
+      "Estado Islâmico — Moçambique",
+      "Estado Islâmico do Iraque e da Síria — Moçambique",
+      "ISIS-Moçambique",
+      "Islamitische Staat —  Mozambique",
+      "Islamitische Staat in Irak en Syrië — Mozambique",
+      "Mozambique Wilaya van de Islamitische Staat",
+      "Wilaja Mozambik Państwa Islamskiego",
+      "Asz-Szabab w Mozambiku",
+      "Asz-Szabab",
+      "Swahili Sunna",
+      "Ahlu Sunnah Wajamo",
+      "Ahlu al-Sunnah wal-Jamaah",
+      "Ahl al-Sunna wa al-Jamaa",
+      "ASwJ"
+     ]
+    },
+    {
+     "list": "UN Security Council Consolidated List",
+     "entry_id": "SOe.001",
+     "listed_name": "AL-SHABAAB",
+     "source": "https://scsanctions.un.org/resources/xml/en/consolidated.xml",
+     "names": [
+      "AL-SHABAAB",
+      "AL-SHABAB",
+      "SHABAAB",
+      "THE YOUTH",
+      "MUJAHIDIN AL-SHABAAB MOVEMENT",
+      "MUJAHIDEEN YOUTH MOVEMENT",
+      "MUJAHIDIN YOUTH MOVEMENT",
+      "MYM",
+      "HARAKAT SHABAB AL-MUJAHIDIN",
+      "HIZBUL SHABAAB",
+      "HISB’UL SHABAAB",
+      "AL-SHABAAB AL-ISLAMIYA",
+      "YOUTH WING",
+      "AL-SHABAAB AL-ISLAAM",
+      "AL-SHABAAB AL-JIHAAD",
+      "THE UNITY OF ISLAMIC YOUTH",
+      "HARAKAT AL - SHABAAB AL - MUJAAHIDIIN",
+      "HARAKATUL SHABAAB AL MUJAAHIDIIN",
+      "MUJAAHIDIIN YOUTH MOVEMENT"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=10761",
+   "note": ""
+  },
+  {
+   "n": 30,
+   "category": "un",
+   "query": "Kim Jong Sik",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "23214",
+     "listed_name": "Jong Sik KIM",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=23214",
+     "names": [
+      "Jong Sik KIM",
+      "Cho'ng-sik KIM"
+     ]
+    },
+    {
+     "list": "UK Sanctions List",
+     "entry_id": "DPR0227",
+     "listed_name": "KIM JONG SIK",
+     "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+     "names": [
+      "KIM JONG SIK",
+      "Kim Cho'ng-sik"
+     ]
+    },
+    {
+     "list": "EU Financial Sanctions",
+     "entry_id": "EU.4091.72",
+     "listed_name": "JONG SIK KIM",
+     "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+     "names": [
+      "JONG SIK KIM",
+      "Cho'ng-sik Kim"
+     ]
+    },
+    {
+     "list": "UN Security Council Consolidated List",
+     "entry_id": "KPi.066",
+     "listed_name": "KIM JONG SIK",
+     "source": "https://scsanctions.un.org/resources/xml/en/consolidated.xml",
+     "names": [
+      "KIM JONG SIK",
+      "Kim Cho’ng-sik"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=23214",
+   "note": ""
+  },
+  {
+   "n": 31,
+   "category": "un",
+   "query": "Eric Badege",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "15718",
+     "listed_name": "Eric BADEGE",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=15718",
+     "names": [
+      "Eric BADEGE"
+     ]
+    },
+    {
+     "list": "UK Sanctions List",
+     "entry_id": "DRC0028",
+     "listed_name": "ERIC BADEGE",
+     "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+     "names": [
+      "ERIC BADEGE"
+     ]
+    },
+    {
+     "list": "EU Financial Sanctions",
+     "entry_id": "EU.3606.65",
+     "listed_name": "Eric Badege",
+     "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+     "names": [
+      "Eric Badege"
+     ]
+    },
+    {
+     "list": "UN Security Council Consolidated List",
+     "entry_id": "CDi.001",
+     "listed_name": "ERIC BADEGE",
+     "source": "https://scsanctions.un.org/resources/xml/en/consolidated.xml",
+     "names": [
+      "ERIC BADEGE"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=15718",
+   "note": ""
+  },
+  {
+   "n": 32,
+   "category": "wallet",
+   "query": "0x252a8bd2319d8a555b872990601221b3a2053bce",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "24003",
+     "listed_name": "Behzad MESRI",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=24003",
+     "names": [
+      "Behzad MESRI",
+      "Skote Vahshat"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=24003",
+   "note": "ETH address in the OFAC entry"
+  },
+  {
+   "n": 33,
+   "category": "wallet",
+   "query": "12QtD5BFwRsdNsAZY76UVE1xyCGNTojH9h",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "25308",
+     "listed_name": "Xiaobing YAN",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=25308",
+     "names": [
+      "Xiaobing YAN",
+      "ZHOU, William",
+      "YAN, Steven"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=25308",
+   "note": "XBT address in the OFAC entry"
+  },
+  {
+   "n": 34,
+   "category": "wallet",
+   "query": "TNiq9AXBp9EjUqhDhrwrfvAA8U3GUQZH81",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "4632",
+     "listed_name": "BANK MARKAZI JOMHOURI ISLAMI IRAN",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=4632",
+     "names": [
+      "BANK MARKAZI JOMHOURI ISLAMI IRAN",
+      "CENTRAL BANK OF THE ISLAMIC REPUBLIC OF IRAN",
+      "BANK MARKAZI IRAN",
+      "CENTRAL BANK OF IRAN"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=4632",
+   "note": "TRX address in the OFAC entry"
+  },
+  {
+   "n": 35,
+   "category": "wallet",
+   "query": "44dZUJ7w1T3fKAvFW8XyXUVoAGSbFvXef2wcbnsjNKGWYorpLJBjth5VKSFhLGkpYKJb2J341tdZHBnbpv72WL7e8zuxfR2",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "18647",
+     "listed_name": "ISIL KHORASAN",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=18647",
+     "names": [
+      "ISIL KHORASAN",
+      "ISLAMIC STATE'S KHORASAN PROVINCE",
+      "ISIS WILAYAT KHORASAN",
+      "ISIL'S SOUTH ASIA BRANCH",
+      "SOUTH ASIAN CHAPTER OF ISIL",
+      "THE ISLAMIC STATE OF IRAQ AND ASH-SHAM - KHORASAN PROVINCE",
+      "THE ISLAMIC STATE OF IRAQ AND SYRIA - KHORASAN",
+      "ISLAMIC STATE OF IRAQ AND LEVANT IN KHORASAN PROVINCE",
+      "ISLAMIC STATE KHURASAN",
+      "ISISK",
+      "ISIS-K",
+      "IS-KHORASAN"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=18647",
+   "note": "XMR address in the OFAC entry"
+  },
+  {
+   "n": 36,
+   "category": "wallet",
+   "query": "TA3941uFAvmVibSkQ6fMJXxmaSNovX86mz",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "22985",
+     "listed_name": "CHEIL CREDIT BANK",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=22985",
+     "names": [
+      "CHEIL CREDIT BANK",
+      "FIRST CREDIT BANK",
+      "KYONGYONG CREDIT BANK"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=22985",
+   "note": "USDT address in the OFAC entry"
+  },
+  {
+   "n": 37,
+   "category": "wallet",
+   "query": "42RLPACwZPx3vYYmxSueqsogfynBDqXK298EDsNoyoHi",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "56360",
+     "listed_name": "Rolan SOKOLOVSKI",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56360",
+     "names": [
+      "Rolan SOKOLOVSKI"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56360",
+   "note": "SOL address in the OFAC entry"
+  },
+  {
+   "n": 38,
+   "category": "wallet",
+   "query": "LaizKtS5DUhPuP1nTQcc83MS7HwK6vk85z",
+   "expected": "match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "26323",
+     "listed_name": "Guanghua ZHENG",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=26323",
+     "names": [
+      "Guanghua ZHENG"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=26323",
+   "note": "LTC address in the OFAC entry"
+  },
+  {
+   "n": 39,
+   "category": "delisted",
+   "query": "Tornado Cash",
+   "expected": "no match",
+   "refs": [],
+   "source": "https://ofac.treasury.gov/recent-actions/20250321",
+   "note": "removed by OFAC; also absent from all five current files"
+  },
+  {
+   "n": 40,
+   "category": "delisted",
+   "query": "0x722122dF12D4e14e13Ac3b6895a86e84145b6967",
+   "expected": "no match",
+   "refs": [],
+   "source": "https://ofac.treasury.gov/recent-actions/20250321",
+   "note": "removed by OFAC; also absent from all five current files"
+  },
+  {
+   "n": 41,
+   "category": "delisted",
+   "query": "Anas Hasan Khattab",
+   "expected": "no match",
+   "refs": [],
+   "source": "https://ofac.treasury.gov/recent-actions/20251107",
+   "note": "removed by OFAC; also absent from all five current files"
+  },
+  {
+   "n": 42,
+   "category": "decoy",
+   "query": "Hidden Cobra Brewing Company",
+   "expected": "no match",
+   "refs": [],
+   "source": "all five list files",
+   "note": "made-up name resembling a listed one"
+  },
+  {
+   "n": 43,
+   "category": "decoy",
+   "query": "Wagner Piano Tuning Ltd",
+   "expected": "no match",
+   "refs": [],
+   "source": "all five list files",
+   "note": "made-up name resembling a listed one"
+  },
+  {
+   "n": 44,
+   "category": "decoy",
+   "query": "Lazarus Garden Centre",
+   "expected": "no match",
+   "refs": [],
+   "source": "all five list files",
+   "note": "made-up name resembling a listed one"
+  },
+  {
+   "n": 45,
+   "category": "decoy",
+   "query": "Kadyrov Bakery Cooperative",
+   "expected": "no match",
+   "refs": [],
+   "source": "all five list files",
+   "note": "made-up name resembling a listed one"
+  },
+  {
+   "n": 46,
+   "category": "clean",
+   "query": "Elon Musk",
+   "expected": "no match",
+   "refs": [],
+   "source": "all five list files",
+   "note": "not on any of the five lists"
+  },
+  {
+   "n": 47,
+   "category": "clean",
+   "query": "Toyota Motor Corporation",
+   "expected": "no match",
+   "refs": [],
+   "source": "all five list files",
+   "note": "not on any of the five lists"
+  },
+  {
+   "n": 48,
+   "category": "clean",
+   "query": "0x000000000000000000000000000000000000dEaD",
+   "expected": "no match",
+   "refs": [],
+   "source": "all five list files",
+   "note": "not on any of the five lists"
+  },
+  {
+   "n": 49,
+   "category": "common",
+   "query": "Mohammed Ali",
+   "expected": "possible match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "19930",
+     "listed_name": "MOHAMMED, Ali",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19930",
+     "names": [
+      "Ali KONY",
+      "Ali LALOBO",
+      "Ali Mohammad LABOLO",
+      "MOHAMMED, Ali",
+      "Ali Mohammed LALOBO",
+      "Ali Mohammed LABOLA",
+      "Ali Mohammed KONY",
+      "Ali Mohammed SALONGO",
+      "Ali Bashir LALOBO",
+      "Ali Lalobo BASHIR",
+      "Otim KAPERE",
+      "Bashir",
+      "Caesar",
+      "One-P",
+      "1-P"
+     ]
+    },
+    {
+     "list": "OFAC SDN",
+     "entry_id": "21387",
+     "listed_name": "MOHAMMED, Ali",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=21387",
+     "names": [
+      "Ali Muhammad Abu TURAB",
+      "Ali Mohammed Abu TURAB",
+      "Ali Mohammad Abu TORAB",
+      "Ali Mohammad Abu TURAB",
+      "Ali Muhammad ABUTURAB",
+      "Ali Mohammad Abutorab Noor MOHAMMAD",
+      "Ali Mohd Abutorab Noor MOHD",
+      "Ali Mohammad Noor MOHAMMAD",
+      "Ali Muhammed Noor MUHAMMED",
+      "Abu Ali TORAB",
+      "Abu Turab Ali MUHAMMAD",
+      "MOHAMMED, Ali",
+      "TURAB, Abu"
+     ]
+    },
+    {
+     "list": "UK Sanctions List",
+     "entry_id": "CAF0011",
+     "listed_name": "Ali Mohammed",
+     "source": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+     "names": [
+      "ALI KONY",
+      "1-P",
+      "Bashir",
+      "Ali Lalobo Bashir",
+      "Caesar",
+      "Otim Kapere",
+      "Ali Mohammed Kony",
+      "Ali Mohammed Labola",
+      "Ali Mohammad Labolo",
+      "Ali Lalobo",
+      "Ali Bashir Lalobo",
+      "Ali Mohammed Lalobo",
+      "Ali Mohammed",
+      "One-P",
+      "Ali Mohammed Salongo"
+     ]
+    },
+    {
+     "list": "EU Financial Sanctions",
+     "entry_id": "EU.3926.59",
+     "listed_name": "Ali Mohammed",
+     "source": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+     "names": [
+      "Ali Mohammed Kony",
+      "“Caesar”",
+      "“One-P”",
+      "“1-P”",
+      "Ali KONY",
+      "Ali Lalobo Bashir",
+      "Otim Kapere",
+      "Ali Bashir Lalobo",
+      "Ali Mohammed Salongo",
+      "Ali Mohammed Labola",
+      "“Bashir”",
+      "Ali Mohammed Lalobo",
+      "Ali Mohammed",
+      "Ali Mohammad Labolo",
+      "Ali Lalobo"
+     ]
+    },
+    {
+     "list": "UN Security Council Consolidated List",
+     "entry_id": "CFi.010",
+     "listed_name": "Ali Mohammed",
+     "source": "https://scsanctions.un.org/resources/xml/en/consolidated.xml",
+     "names": [
+      "ALI KONY",
+      "Ali Lalobo",
+      "Ali Mohammad Labolo",
+      "Ali Mohammed",
+      "Ali Mohammed Lalobo",
+      "Ali Mohammed Kony",
+      "Ali Mohammed Labola",
+      "Ali Mohammed Salongo",
+      "Ali Bashir Lalobo",
+      "Ali Lalobo Bashir",
+      "Otim Kapere",
+      "“Bashir”",
+      "“Caesar”",
+      "“One-P”",
+      "“1-P”"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19930",
+   "note": "very common name: a listed name, but identity cannot be established from it"
+  },
+  {
+   "n": 50,
+   "category": "common",
+   "query": "Ali Hassan",
+   "expected": "possible match",
+   "refs": [
+    {
+     "list": "OFAC SDN",
+     "entry_id": "6924",
+     "listed_name": "Hassan ALI",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=6924",
+     "names": [
+      "Mustafa Mohamed FADHIL",
+      "Moustafa Ali ELBISHY",
+      "Mustafa MOHAMMED",
+      "Mustafa FAZUL",
+      "HUSSEIN",
+      "Mustafa Muhamad FADIL",
+      "Abd Al Wakil AL MASRI",
+      "ANIS, Abu",
+      "YUSSRR, Abu",
+      "Hassan ALI",
+      "Nu MAN",
+      "KHALID",
+      "Abu JIHAD",
+      "Abu AL-NUBI"
+     ]
+    },
+    {
+     "list": "OFAC SDN",
+     "entry_id": "12113",
+     "listed_name": "ALI, Hassan",
+     "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=12113",
+     "names": [
+      "Hasan MORTEZAVI",
+      "Ali Hassan MORTEZAVI",
+      "ALI, Hassan",
+      "Sayyed Hasan MORTEZAVI"
+     ]
+    }
+   ],
+   "source": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=6924",
+   "note": "very common name: a listed name, but identity cannot be established from it"
+  }
+ ]
+}

@@ -27,6 +27,19 @@ The first five keys are the live Intent's response fields (see `schema/`): `name
 `lists`, `match_score`. `reason` and `lists_checked` are supplementary. Each item in `matches` is one line:
 listed name | list and entry ID | programme | link. Up to five are returned; `lists` carries each list's date.
 
+## Judge page and benchmark
+
+The page at https://sanctions.ajkadri.dev screens a name directly (no payment) and shows recorded receipts of
+paid Telegraph requests. It makes no paid calls and holds no wallet.
+
+```bash
+python3 -B bench/build_questions.py
+node bench/run.mjs
+python3 -B bench/grade.py "Cachet=bench/results/cachet-direct.json"
+```
+
+Results are in `bench/RESULTS.md`.
+
 ## Registration
 
 `deploy/miner.yaml` is served at `/miner.yaml`. Once registered, any change to it needs a registration update

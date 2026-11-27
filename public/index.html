@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cachet Sanctions: the sanctions Miner that shows its work</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Cachet Sanctions</h1>
+  <p class="lead">Screen a name or crypto wallet against five official sanctions lists. Every match names the
+  listed entry, its list and entry ID, the programme and a link.</p>
+  <p>Telegraph Miner <strong>804211</strong>, Intent <code>SANCTIONS_SCREENING_MATCH_GENERAL</code>. Testnet. Hackathon entry.</p>
+
+  <section aria-labelledby="try">
+    <h2 id="try">Try it</h2>
+    <p class="note">This box asks our server <strong>directly</strong>. No payment, no Telegraph routing, no receipt.
+    We do not store what you type.</p>
+    <form id="form">
+      <label for="name">Name or wallet address</label>
+      <div class="row"><input id="name" name="name" maxlength="300" autocomplete="off" required><button type="submit">Screen</button></div>
+    </form>
+    <p class="examples">Try:
+      <button type="button">Ramsan Kadyrow</button>
+      <button type="button">0x252a8bd2319d8a555b872990601221b3a2053bce</button>
+      <button type="button">Hikvision</button>
+      <button type="button">Mohammed Ali</button>
+      <button type="button">Hidden Cobra Brewing Company</button>
+    </p>
+    <div id="answer" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="proof">
+    <h2 id="proof">Paid requests through Telegraph</h2>
+    <p class="note"><strong>Recorded, not live.</strong> We sent these on 27 November 2026 with a test wallet of our own.
+    This page sends no paid requests. Each receipt settles by epoch and carries no transaction hash.</p>
+    <div id="receipts"></div>
+  </section>
+
+  <section aria-labelledby="check">
+    <h2 id="check">Check it yourself</h2>
+    <ol>
+      <li>Open a recorded receipt above and note its request ID and Miner ID.</li>
+      <li>Click a match's link and find the same entry on the official list. OFAC links open the entry itself;
+      UK and UN links open the list page, EU links the legal act, other US lists their source page.</li>
+      <li>Read the <a href="benchmark.md">benchmark</a> and its <a href="questions.json">50 questions with sources</a>.</li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="bench">
+    <h2 id="bench">Benchmark</h2>
+    <p>27 November 2026: <strong>49 of 50</strong> correct, asked directly (not through Telegraph). The miss was
+    the misspelling "Garantecs Europe". We wrote both the questions and the matcher, and other Miners have not yet
+    been run on this set.</p>
+  </section>
+
+  <section aria-labelledby="lists">
+    <h2 id="lists">Lists loaded now</h2>
+    <table><thead><tr><th>List</th><th>List date</th><th>Entries</th></tr></thead><tbody id="listRows"></tbody></table>
+  </section>
+
+  <section aria-labelledby="limits">
+    <h2 id="limits">Limits</h2>
+    <ul>
+      <li>Screening support, not legal advice. A name match needs an identity check.</li>
+      <li>No date of birth, country or entity type filters: the Intent takes only a name.</li>
+      <li>Only these five lists. Wallet addresses come from the OFAC SDN list only.</li>
+      <li>Fuzzy matching can miss unusual spellings.</li>
+      <li>Requests through Telegraph took about 23 seconds end to end when recorded; our part was about 1 second.</li>
+    </ul>
+  </section>
+</main>
+<script src="page.js"></script>
+</body>
+</html>
