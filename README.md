@@ -27,6 +27,11 @@ The first five keys are the live Intent's response fields (see `schema/`): `name
 `lists`, `match_score`. `reason` and `lists_checked` are supplementary. Each item in `matches` is one line:
 listed name | list and entry ID | programme | link. Up to five are returned; `lists` carries each list's date.
 
+## Registration
+
+`deploy/miner.yaml` is served at `/miner.yaml`. Once registered, any change to it needs a registration update
+with the new hash.
+
 ## Limits
 
 - Screening support, not legal advice. A name match needs an identity check; common names do match.

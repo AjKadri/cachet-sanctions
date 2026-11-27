@@ -115,3 +115,13 @@ test("no screening answer while a list is missing", async () => {
     server.close();
   }
 });
+
+test("the registered config is served byte for byte", async () => {
+  const server = createApp(state).listen(0);
+  try {
+    const res = await fetch(`http://127.0.0.1:${server.address().port}/miner.yaml`);
+    assert.deepEqual(Buffer.from(await res.arrayBuffer()), await readFile(new URL("../deploy/miner.yaml", import.meta.url)));
+  } finally {
+    server.close();
+  }
+});

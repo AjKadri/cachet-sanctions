@@ -1,6 +1,10 @@
+import { readFileSync } from "node:fs";
 import express from "express";
 import { screen } from "./answer.js";
 import { SOURCES } from "./store.js";
+
+// The registered config. Telegraph records the SHA-256 of these bytes, so they must be served unchanged.
+const MINER_YAML = readFileSync(new URL("../deploy/miner.yaml", import.meta.url));
 
 // `state` is replaced in place on refresh: { lists: Map, index }.
 export function createApp(state) {
@@ -19,6 +23,8 @@ export function createApp(state) {
   };
   app.get("/screen", handle);
   app.post("/screen", handle);
+
+  app.get("/miner.yaml", (_req, res) => res.type("text/yaml").send(MINER_YAML));
 
   app.get("/health", (_req, res) => {
     const lists = [...state.lists.values()].map((l) => ({ list: l.label, listDate: l.listDate, fetchedAt: l.fetchedAt, entries: l.entries.length, stale: !!l.stale }));
