@@ -1,0 +1,1713 @@
+{
+ "route": "telegraph",
+ "target": "rival-a",
+ "run": "2026-11-27T20:54:19.056Z",
+ "redacted": "Fields identifying the Miner are removed.",
+ "answers": [
+  {
+   "n": 1,
+   "query": "Hidden Cobra",
+   "time": "2026-11-27T20:46:33.717Z",
+   "status": 200,
+   "ms": 7903,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xbde21e9147e2a7f593ca43a2a4e7530047252e4ab8a6621b6710268d5ac86956",
+    "result": {
+     "name": "Hidden Cobra",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 3100,
+    "timestamp": "2026-11-27T20:46:39.345435834Z"
+   }
+  },
+  {
+   "n": 2,
+   "query": "Dridex Gang",
+   "time": "2026-11-27T20:46:43.384Z",
+   "status": 200,
+   "ms": 4927,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x8b26580c8a6ea0106e9ba91c2071b2dc1bfaee1ba653d7f946ce85a38320f8f5",
+    "result": {
+     "name": "Dridex Gang",
+     "matched": true,
+     "matches": [
+      "DRIDEX GANG"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 243,
+    "timestamp": "2026-11-27T20:46:47.116835316Z"
+   }
+  },
+  {
+   "n": 3,
+   "query": "PMC Wagner",
+   "time": "2026-11-27T20:46:51.350Z",
+   "status": 200,
+   "ms": 5165,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x2ee50bfbeabc15ca8781d506213e42f9f51eea74571c84c2628e34983f650926",
+    "result": {
+     "name": "PMC Wagner",
+     "matched": true,
+     "matches": [
+      "PMC WAGNER",
+      "PMC Wagner",
+      "PMC Wagner"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 234,
+    "timestamp": "2026-11-27T20:46:54.228701301Z"
+   }
+  },
+  {
+   "n": 4,
+   "query": "Party of God",
+   "time": "2026-11-27T20:46:58.574Z",
+   "status": 200,
+   "ms": 6273,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x759f4c6da26e5b2cb9cf4c47e2bb3843a4109ecf03689f8e2b8214767e271289",
+    "result": {
+     "name": "Party of God",
+     "matched": true,
+     "matches": [
+      "PARTY OF GOD",
+      "SUPPORTERS OF THE PARTY OF GOD"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 236,
+    "timestamp": "2026-11-27T20:47:01.590051559Z"
+   }
+  },
+  {
+   "n": 5,
+   "query": "Students of Ayyash",
+   "time": "2026-11-27T20:47:07.193Z",
+   "status": 200,
+   "ms": 5090,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xda02af9c9329c4ddff04421e1b095980e9e58ae534b541c5572776ab8b070515",
+    "result": {
+     "name": "Students of Ayyash",
+     "matched": true,
+     "matches": [
+      "STUDENTS OF AYYASH"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 238,
+    "timestamp": "2026-11-27T20:47:09.72805061Z"
+   }
+  },
+  {
+   "n": 6,
+   "query": "Guardians of Peace",
+   "time": "2026-11-27T20:47:14.133Z",
+   "status": 200,
+   "ms": 5298,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x58cb3fbf611ff9976b048c1dd1d5d7d395caf647b4aae9c25d80b9b320a81413",
+    "result": {
+     "name": "Guardians of Peace",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 254,
+    "timestamp": "2026-11-27T20:47:17.366547102Z"
+   }
+  },
+  {
+   "n": 7,
+   "query": "Nigerian Taliban",
+   "time": "2026-11-27T20:47:21.948Z",
+   "status": 200,
+   "ms": 5731,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xbf4c7b2efb5c195d9f92bae86a5af5e74e5acaf7256329d4fd606f9109a05812",
+    "result": {
+     "name": "Nigerian Taliban",
+     "matched": true,
+     "matches": [
+      "NIGERIAN TALIBAN"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 231,
+    "timestamp": "2026-11-27T20:47:24.770639557Z"
+   }
+  },
+  {
+   "n": 8,
+   "query": "Ramzan Kadirov",
+   "time": "2026-11-27T20:47:29.834Z",
+   "status": 200,
+   "ms": 6092,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x4479a3b48298da0236ba5d55c7787260f8cd0f9054c3f1fcaec7c4d8c76bccbb",
+    "result": {
+     "name": "Ramzan Kadirov",
+     "matched": true,
+     "matches": [
+      "KADYROV, Ramzan Akhmatovich",
+      "Ramzan Akhmadovitch KADYROV",
+      "Ramzan Akhmadovitch Kadyrov"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0.85
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 269,
+    "timestamp": "2026-11-27T20:47:33.062231035Z"
+   }
+  },
+  {
+   "n": 9,
+   "query": "Yevgenii Prigozhyn",
+   "time": "2026-11-27T20:47:38.436Z",
+   "status": 200,
+   "ms": 12830,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x538bd15364e3cab0753c266b04b439b5c566f824e3ee096f83ed4e55ce567a85",
+    "result": {
+     "name": "Yevgenii Prigozhyn",
+     "matched": true,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0.94
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "rejected",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 3077,
+    "timestamp": "2026-11-27T20:47:44.520958972Z"
+   }
+  },
+  {
+   "n": 10,
+   "query": "Sergueiy Shoygou",
+   "time": "2026-11-27T20:47:53.838Z",
+   "status": 200,
+   "ms": 5359,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xebbbe1b37edd094a75dbdb08ada5f921d333a508329ada014ab666716cbac956",
+    "result": {
+     "name": "Sergueiy Shoygou",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 256,
+    "timestamp": "2026-11-27T20:47:56.733262162Z"
+   }
+  },
+  {
+   "n": 11,
+   "query": "Alexandr Lukashenco",
+   "time": "2026-11-27T20:48:01.271Z",
+   "status": 200,
+   "ms": 9235,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x91defa3aeb03c4ec7b12dbaa60a05b19c9cbedff96a21a300e1cd6870a5ba746",
+    "result": {
+     "name": "Alexandr Lukashenco",
+     "matched": true,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0.95
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "rejected",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 299,
+    "timestamp": "2026-11-27T20:48:03.816369265Z"
+   }
+  },
+  {
+   "n": 12,
+   "query": "Deripaska Oleg Vladimirovitch",
+   "time": "2026-11-27T20:48:12.314Z",
+   "status": 200,
+   "ms": 11727,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x55f347e538c031e7c555a57a4548419be842a24a8fa6e9b9f738e31eaf87e67d",
+    "result": {
+     "name": "Deripaska Oleg Vladimirovitch",
+     "matched": true,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0.995
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "rejected",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 263,
+    "timestamp": "2026-11-27T20:48:14.933468504Z"
+   }
+  },
+  {
+   "n": 13,
+   "query": "Viktor Medvedtchouk",
+   "time": "2026-11-27T20:48:25.962Z",
+   "status": 200,
+   "ms": 10581,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x15f7e24863ae8fa64bb115135d79a601974757a4a37bab62545ac969bce36cb3",
+    "result": {
+     "name": "Viktor Medvedtchouk",
+     "matched": true,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0.978
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "rejected",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 255,
+    "timestamp": "2026-11-27T20:48:29.171786747Z"
+   }
+  },
+  {
+   "n": 14,
+   "query": "Boko Haraam",
+   "time": "2026-11-27T20:48:39.035Z",
+   "status": 200,
+   "ms": 9174,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x1d1c29959ed4d8d9ffb82710fb851b1b83fc7b87f05bc1f1597f1b6f33393197",
+    "result": {
+     "name": "Boko Haraam",
+     "matched": true,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0.983
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "rejected",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 234,
+    "timestamp": "2026-11-27T20:48:41.608381802Z"
+   }
+  },
+  {
+   "n": 15,
+   "query": "Garantecs Europe",
+   "time": "2026-11-27T20:48:50.114Z",
+   "status": 200,
+   "ms": 5998,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xadbfb27af5686772e3abdc2fe40d238fc22e52aee1f9ce8e1c198ca859425f11",
+    "result": {
+     "name": "Garantecs Europe",
+     "matched": true,
+     "matches": [
+      "GARANTEX EUROPE OU",
+      "GARANTEX EUROPE OU"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0.853
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 256,
+    "timestamp": "2026-11-27T20:48:53.341492906Z"
+   }
+  },
+  {
+   "n": 16,
+   "query": "Hikvision",
+   "time": "2026-11-27T20:48:58.648Z",
+   "status": 200,
+   "ms": 5135,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x054817c63fbce26a18130dc84260f472ebbf62c70f3d2fa3d3af8640efe590f7",
+    "result": {
+     "name": "Hikvision",
+     "matched": true,
+     "matches": [
+      "HIKVISION"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 267,
+    "timestamp": "2026-11-27T20:49:02.490444863Z"
+   }
+  },
+  {
+   "n": 17,
+   "query": "Huawei Technologies Co., Ltd.",
+   "time": "2026-11-27T20:49:06.806Z",
+   "status": 200,
+   "ms": 5832,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x81d1529e60f452d870b998a34746ede94849e1305160d09c9320780ed39c19c0",
+    "result": {
+     "name": "Huawei Technologies Co., Ltd.",
+     "matched": true,
+     "matches": [
+      "HUAWEI TECHNOLOGIES CO., LTD."
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 316,
+    "timestamp": "2026-11-27T20:49:09.469453303Z"
+   }
+  },
+  {
+   "n": 18,
+   "query": "Kaspersky Lab",
+   "time": "2026-11-27T20:49:14.528Z",
+   "status": 200,
+   "ms": 5528,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x9405ffd7985de2ee3586970a5b65b1a56beeb2b673590bc5eff99a04b9819894",
+    "result": {
+     "name": "Kaspersky Lab",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 272,
+    "timestamp": "2026-11-27T20:49:17.27220692Z"
+   }
+  },
+  {
+   "n": 19,
+   "query": "Inspur Group Co., Ltd.",
+   "time": "2026-11-27T20:49:22.078Z",
+   "status": 200,
+   "ms": 5534,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x2bf3bfcb3f7bf055aa743d7a734805c1af09778925283f0d8658aaec79ffac74",
+    "result": {
+     "name": "Inspur Group Co., Ltd.",
+     "matched": true,
+     "matches": [
+      "INSPUR GROUP CO., LTD."
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 246,
+    "timestamp": "2026-11-27T20:49:24.595465526Z"
+   }
+  },
+  {
+   "n": 20,
+   "query": "Semiconductor Manufacturing International Corporation",
+   "time": "2026-11-27T20:49:29.434Z",
+   "status": 200,
+   "ms": 5971,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x382e59b6c0c070578ee27105b0d358536e539b2746119640bf05e0080ed52360",
+    "result": {
+     "name": "Semiconductor Manufacturing International Corporation",
+     "matched": true,
+     "matches": [
+      "SEMICONDUCTOR MANUFACTURING INTERNATIONAL CORPORATION"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 256,
+    "timestamp": "2026-11-27T20:49:32.78943099Z"
+   }
+  },
+  {
+   "n": 21,
+   "query": "Zeljka Cvijanovic",
+   "time": "2026-11-27T20:49:38.053Z",
+   "status": 200,
+   "ms": 6247,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xf7c74680d16172727ce66cb576c86d2d3a54e8dc9d7430d595dc57f2b92eaaf3",
+    "result": {
+     "name": "Zeljka Cvijanovic",
+     "matched": true,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "rejected",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 233,
+    "timestamp": "2026-11-27T20:49:41.347224418Z"
+   }
+  },
+  {
+   "n": 22,
+   "query": "Ferdinand Ilunga Luyoyo",
+   "time": "2026-11-27T20:49:46.917Z",
+   "status": 200,
+   "ms": 6912,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xe4997f085f86c987cc6ba7ab9526e3f4f9599e080c017818350bf677b596ff94",
+    "result": {
+     "name": "Ferdinand Ilunga Luyoyo",
+     "matched": true,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "rejected",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 237,
+    "timestamp": "2026-11-27T20:49:50.242082813Z"
+   }
+  },
+  {
+   "n": 23,
+   "query": "Noam Federman",
+   "time": "2026-11-27T20:49:56.465Z",
+   "status": 200,
+   "ms": 8419,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xd82ccd6c5bb3b4e8a8aff8e1d14281e439ba32fcda53c8d9ab14d9693f856c96",
+    "result": {
+     "name": "Noam Federman",
+     "matched": true,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "rejected",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 231,
+    "timestamp": "2026-11-27T20:49:59.829359591Z"
+   }
+  },
+  {
+   "n": 24,
+   "query": "Nikolay Aleksandrovich Korchagin",
+   "time": "2026-11-27T20:50:07.581Z",
+   "status": 200,
+   "ms": 9546,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x91f2d6d08c14ffdbd6cd686dda481cbd35e1e908d13bcdaad9c390648af11a0f",
+    "result": {
+     "name": "Nikolay Aleksandrovich Korchagin",
+     "matched": true,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "rejected",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 259,
+    "timestamp": "2026-11-27T20:50:11.372621319Z"
+   }
+  },
+  {
+   "n": 25,
+   "query": "Ghazoua Bouaouina",
+   "time": "2026-11-27T20:50:19.744Z",
+   "status": 200,
+   "ms": 5300,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x700a7d89cddb73fe07a35b8dcf3e6b5964c7aaecbd42af2c38e4a41e017dda99",
+    "result": {
+     "name": "Ghazoua Bouaouina",
+     "matched": true,
+     "matches": [
+      "Ghazoua Bent Hamed Ben Taher BOUAOUINA"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0.85
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 233,
+    "timestamp": "2026-11-27T20:50:22.405505534Z"
+   }
+  },
+  {
+   "n": 26,
+   "query": "Mehrdad Akhlaghi-Ketabachi",
+   "time": "2026-11-27T20:50:27.038Z",
+   "status": 200,
+   "ms": 10133,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x597ea2d4ac43a66a3821504dba7d4454f67b7daf93e9f9acd35a0526f67b393e",
+    "result": {
+     "name": "Mehrdad Akhlaghi-Ketabachi",
+     "matched": true,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "rejected",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 234,
+    "timestamp": "2026-11-27T20:50:29.555494116Z"
+   }
+  },
+  {
+   "n": 27,
+   "query": "Myint Oo",
+   "time": "2026-11-27T20:50:39.020Z",
+   "status": 200,
+   "ms": 10005,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x8f76bad14b1573b9d471e35cf430499a2de8ec2dc1aa21c9cb3f26d38bf7f9ed",
+    "result": {
+     "name": "Myint Oo",
+     "matched": true,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "rejected",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 230,
+    "timestamp": "2026-11-27T20:50:41.747689054Z"
+   }
+  },
+  {
+   "n": 28,
+   "query": "Gennady Yurevich Semigin",
+   "time": "2026-11-27T20:50:51.081Z",
+   "status": 200,
+   "ms": 11380,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xf2272f5d670aaae84aebf9b32edacc885587d7e4877c329b7020d29d26837518",
+    "result": {
+     "name": "Gennady Yurevich Semigin",
+     "matched": true,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "rejected",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 254,
+    "timestamp": "2026-11-27T20:50:53.657209504Z"
+   }
+  },
+  {
+   "n": 29,
+   "query": "Al-Shabaab",
+   "time": "2026-11-27T20:51:04.342Z",
+   "status": 200,
+   "ms": 5910,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x754efb9a93b2559a3c005a398dd06a5a24d2e3f1cac60ca53540b1e90c2d73b7",
+    "result": {
+     "name": "Al-Shabaab",
+     "matched": true,
+     "matches": [
+      "AL-SHABAAB",
+      "AL-SHABAAB",
+      "Al-Shabaab"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 238,
+    "timestamp": "2026-11-27T20:51:07.4703919Z"
+   }
+  },
+  {
+   "n": 30,
+   "query": "Kim Jong Sik",
+   "time": "2026-11-27T20:51:12.705Z",
+   "status": 200,
+   "ms": 7251,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xb2e9bf691d8644a4384b470cbc597dd942891eefa68382493ccad4e7da837767",
+    "result": {
+     "name": "Kim Jong Sik",
+     "matched": true,
+     "matches": [
+      "KIM, Jong Sik",
+      "KIM JONG SIK",
+      "JONG SIK KIM"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 235,
+    "timestamp": "2026-11-27T20:51:16.291604076Z"
+   }
+  },
+  {
+   "n": 31,
+   "query": "Eric Badege",
+   "time": "2026-11-27T20:51:22.756Z",
+   "status": 200,
+   "ms": 10136,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x1e683dafaa53238220dc143c71688b27e1d01bbe08dbc6c648df6299425e3e97",
+    "result": {
+     "name": "Eric Badege",
+     "matched": true,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "rejected",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 237,
+    "timestamp": "2026-11-27T20:51:25.87241961Z"
+   }
+  },
+  {
+   "n": 32,
+   "query": "0x252a8bd2319d8a555b872990601221b3a2053bce",
+   "time": "2026-11-27T20:51:35.338Z",
+   "status": 200,
+   "ms": 7696,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xdff050c405949f62b6d2b4d7dcfb459bb0ea24353274509ca0cbd301ca9d4011",
+    "result": {
+     "name": "0x252a8bd2319d8a555b872990601221b3a2053bce",
+     "matched": true,
+     "matches": [
+      "MESRI, Behzad"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 238,
+    "timestamp": "2026-11-27T20:51:38.318174251Z"
+   }
+  },
+  {
+   "n": 33,
+   "query": "12QtD5BFwRsdNsAZY76UVE1xyCGNTojH9h",
+   "time": "2026-11-27T20:51:45.327Z",
+   "status": 200,
+   "ms": 6511,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xa6ab4743c29935e09b217fd83eba90fba56be6c7fe9c3f57e701509ad883f991",
+    "result": {
+     "name": "12QtD5BFwRsdNsAZY76UVE1xyCGNTojH9h",
+     "matched": true,
+     "matches": [
+      "YAN, Xiaobing"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 251,
+    "timestamp": "2026-11-27T20:51:48.096694583Z"
+   }
+  },
+  {
+   "n": 34,
+   "query": "TNiq9AXBp9EjUqhDhrwrfvAA8U3GUQZH81",
+   "time": "2026-11-27T20:51:53.921Z",
+   "status": 200,
+   "ms": 8039,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xaae13a16b74d4a23f66e7bfb4c825742b721be25b80650d8608fac4e16a80862",
+    "result": {
+     "name": "TNiq9AXBp9EjUqhDhrwrfvAA8U3GUQZH81",
+     "matched": true,
+     "matches": [
+      "BANK MARKAZI JOMHOURI ISLAMI IRAN",
+      "Bank Markazi Jomhouri Islami Iran"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 418,
+    "timestamp": "2026-11-27T20:51:56.685927512Z"
+   }
+  },
+  {
+   "n": 35,
+   "query": "44dZUJ7w1T3fKAvFW8XyXUVoAGSbFvXef2wcbnsjNKGWYorpLJBjth5VKSFhLGkpYKJb2J341tdZHBnbpv72WL7e8zuxfR2",
+   "time": "2026-11-27T20:52:03.860Z",
+   "status": 200,
+   "ms": 9937,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x662b1bdbde8eedef8b7ab704d0dc0787d0d70a5e75741369a275306bead504df",
+    "result": {
+     "name": "44dZUJ7w1T3fKAvFW8XyXUVoAGSbFvXef2wcbnsjNKGWYorpLJBjth5VKSFhLGkpYKJb2J341tdZHBnbpv72WL7e8zuxfR2",
+     "matched": true,
+     "matches": [
+      "ISIL KHORASAN",
+      "ISIL KHORASAN",
+      "ISIL Khorasan"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 463,
+    "timestamp": "2026-11-27T20:52:07.648982076Z"
+   }
+  },
+  {
+   "n": 36,
+   "query": "TA3941uFAvmVibSkQ6fMJXxmaSNovX86mz",
+   "time": "2026-11-27T20:52:16.685Z",
+   "status": 200,
+   "ms": 6124,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xad516273cb201fe221efcb8e85d68bbc807d9c6f654171e50055bfa722ed24ca",
+    "result": {
+     "name": "TA3941uFAvmVibSkQ6fMJXxmaSNovX86mz",
+     "matched": true,
+     "matches": [
+      "CHEIL CREDIT BANK"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 263,
+    "timestamp": "2026-11-27T20:52:19.503952673Z"
+   }
+  },
+  {
+   "n": 37,
+   "query": "42RLPACwZPx3vYYmxSueqsogfynBDqXK298EDsNoyoHi",
+   "time": "2026-11-27T20:52:24.816Z",
+   "status": 200,
+   "ms": 6848,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x8c7fdb43dd7cd6e33c2b571413263298cbfcb046f38016bb813da6fa978a94ff",
+    "result": {
+     "name": "42RLPACwZPx3vYYmxSueqsogfynBDqXK298EDsNoyoHi",
+     "matched": true,
+     "matches": [
+      "SOKOLOVSKI, Rolan"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 232,
+    "timestamp": "2026-11-27T20:52:27.537605959Z"
+   }
+  },
+  {
+   "n": 38,
+   "query": "LaizKtS5DUhPuP1nTQcc83MS7HwK6vk85z",
+   "time": "2026-11-27T20:52:33.708Z",
+   "status": 200,
+   "ms": 10265,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x5df52f10d3f854f2d3a8cd572208b826171bf990782917a30ca60c2d360e9621",
+    "result": {
+     "name": "LaizKtS5DUhPuP1nTQcc83MS7HwK6vk85z",
+     "matched": true,
+     "matches": [
+      "ZHENG, Guanghua"
+     ],
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 236,
+    "timestamp": "2026-11-27T20:52:36.318687288Z"
+   }
+  },
+  {
+   "n": 39,
+   "query": "Tornado Cash",
+   "time": "2026-11-27T20:52:45.913Z",
+   "status": 200,
+   "ms": 6389,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x3d201dd03093fb7beb806fe5eeb37098ce84ec54a68431c02f4c14943624f5e0",
+    "result": {
+     "name": "Tornado Cash",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 240,
+    "timestamp": "2026-11-27T20:52:49.21638002Z"
+   }
+  },
+  {
+   "n": 40,
+   "query": "0x722122dF12D4e14e13Ac3b6895a86e84145b6967",
+   "time": "2026-11-27T20:52:54.821Z",
+   "status": 200,
+   "ms": 6715,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x8317fb9f84e64d2f1cc8298ce3e9e83cf827680a6696faf80498cdd761330683",
+    "result": {
+     "name": "0x722122df12d4e14e13ac3b6895a86e84145b6967",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 240,
+    "timestamp": "2026-11-27T20:52:58.587033198Z"
+   }
+  },
+  {
+   "n": 41,
+   "query": "Anas Hasan Khattab",
+   "time": "2026-11-27T20:53:04.600Z",
+   "status": 200,
+   "ms": 4914,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x4791bd77566dd923b72920cb67aae853cf8107d2e9b7cdf833e88d8238dd810c",
+    "result": {
+     "name": "Anas Hasan Khattab",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 242,
+    "timestamp": "2026-11-27T20:53:07.216737808Z"
+   }
+  },
+  {
+   "n": 42,
+   "query": "Hidden Cobra Brewing Company",
+   "time": "2026-11-27T20:53:11.454Z",
+   "status": 200,
+   "ms": 5396,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x1dbbd6a9d523d83e22a3abd5aab1fa0e1a186811094ad02f3ffc35a34bffe338",
+    "result": {
+     "name": "Hidden Cobra Brewing Company",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 282,
+    "timestamp": "2026-11-27T20:53:14.057404539Z"
+   }
+  },
+  {
+   "n": 43,
+   "query": "Wagner Piano Tuning Ltd",
+   "time": "2026-11-27T20:53:18.737Z",
+   "status": 200,
+   "ms": 5171,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x5961a4188247f0889dcbfd709e853aa41be221ef19c77ed07c5333743a0e7c3e",
+    "result": {
+     "name": "Wagner Piano Tuning Ltd",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 233,
+    "timestamp": "2026-11-27T20:53:22.235910309Z"
+   }
+  },
+  {
+   "n": 44,
+   "query": "Lazarus Garden Centre",
+   "time": "2026-11-27T20:53:26.624Z",
+   "status": 200,
+   "ms": 6410,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x06aa2ca021977e9651c4ad0469592f9d310477653b511cd2624b21d2b3b0c1cb",
+    "result": {
+     "name": "Lazarus Garden Centre",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 252,
+    "timestamp": "2026-11-27T20:53:30.299363798Z"
+   }
+  },
+  {
+   "n": 45,
+   "query": "Kadyrov Bakery Cooperative",
+   "time": "2026-11-27T20:53:36.010Z",
+   "status": 200,
+   "ms": 5062,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x604eb8f1e4546c21c0d400e9ffad31257944f2d20d6af70ecd2f23d09002f6cc",
+    "result": {
+     "name": "Kadyrov Bakery Cooperative",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 251,
+    "timestamp": "2026-11-27T20:53:39.20270057Z"
+   }
+  },
+  {
+   "n": 46,
+   "query": "Elon Musk",
+   "time": "2026-11-27T20:53:43.567Z",
+   "status": 200,
+   "ms": 5099,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xe4f6c7b38cf966ce7483c24f62d7a11ee9675857aca70b6c3d1b62d63b2497c9",
+    "result": {
+     "name": "Elon Musk",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 234,
+    "timestamp": "2026-11-27T20:53:46.657110493Z"
+   }
+  },
+  {
+   "n": 47,
+   "query": "Toyota Motor Corporation",
+   "time": "2026-11-27T20:53:51.087Z",
+   "status": 200,
+   "ms": 4786,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x1d01cf9020b7f44422fa6f0211c2deb3d643775d883d9d6a371848f69c800e45",
+    "result": {
+     "name": "Toyota Motor Corporation",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 243,
+    "timestamp": "2026-11-27T20:53:54.028533895Z"
+   }
+  },
+  {
+   "n": 48,
+   "query": "0x000000000000000000000000000000000000dEaD",
+   "time": "2026-11-27T20:53:58.137Z",
+   "status": 200,
+   "ms": 6758,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xa77822108a6d1b28ec2764e08b857eb6757e825485e467c09497d7493d278294",
+    "result": {
+     "name": "0x000000000000000000000000000000000000dead",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 230,
+    "timestamp": "2026-11-27T20:54:01.451832658Z"
+   }
+  },
+  {
+   "n": 49,
+   "query": "Mohammed Ali",
+   "time": "2026-11-27T20:54:07.535Z",
+   "status": 200,
+   "ms": 9071,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x427612a4dae3d4c48e59343f7ca10831ada4dcdd8f5ccee9d54b5db3c264f617",
+    "result": {
+     "name": "Mohammed Ali",
+     "matched": true,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "rejected",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 267,
+    "timestamp": "2026-11-27T20:54:10.705186899Z"
+   }
+  },
+  {
+   "n": 50,
+   "query": "Ali Hassan",
+   "time": "2026-11-27T20:54:19.056Z",
+   "status": 200,
+   "ms": 8581,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x6b8456b16ddd8756e84a491c1b288c066210482af086e06c5f37fc4ae292853e",
+    "result": {
+     "name": "Ali Hassan",
+     "matched": true,
+     "matches": null,
+     "lists": [
+      "US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09)",
+      "UN Security Council Consolidated List (published 2026-11-12)",
+      "EU Consolidated Financial Sanctions List (published 2026-10-23)",
+      "UK Sanctions List (published 2026-11-10)"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "rejected",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "duration_ms": 256,
+    "timestamp": "2026-11-27T20:54:22.478216355Z"
+   }
+  }
+ ]
+}

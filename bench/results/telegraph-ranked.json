@@ -1,0 +1,1800 @@
+{
+ "route": "telegraph",
+ "target": "ranked",
+ "run": "2026-11-27T21:16:43.288Z",
+ "redacted": "Fields identifying the Miner are removed.",
+ "answers": [
+  {
+   "n": 1,
+   "query": "Hidden Cobra",
+   "time": "2026-11-27T20:54:32.425Z",
+   "status": 200,
+   "ms": 33325,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x0ae7298071b0fe8b85934c434d455a3d372453ccc74e5224ffa3e1fd257f5bec",
+    "result": {
+     "name": "Hidden Cobra",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 357,
+    "timestamp": "2026-11-27T20:54:35.312118228Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 2,
+   "query": "Dridex Gang",
+   "time": "2026-11-27T20:55:06.442Z",
+   "status": 200,
+   "ms": 6301,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xc75f6068dae67ffe305dc15d515d65e398e11bd2c07a00b81f04f4636dd5909b",
+    "result": {
+     "name": "Dridex Gang",
+     "matched": true,
+     "matches": [
+      "DRIDEX GANG"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 246,
+    "timestamp": "2026-11-27T20:55:09.933177166Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 3,
+   "query": "PMC Wagner",
+   "time": "2026-11-27T20:55:14.428Z",
+   "status": 200,
+   "ms": 8288,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x7e58aca2e33029200b1f6f21ff3aef3f8fa3d41211c53c7695f74aee73d84b69",
+    "result": {
+     "name": "PMC Wagner",
+     "matched": true,
+     "matches": [
+      "PMC WAGNER"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 247,
+    "timestamp": "2026-11-27T20:55:17.121753626Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 4,
+   "query": "Party of God",
+   "time": "2026-11-27T20:55:23.522Z",
+   "status": 200,
+   "ms": 9952,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x55988fe9d9e280b6cb2d4258c09a5866bc63b70d376ee8c8db325e24c9963d30",
+    "result": {
+     "name": "Party of God",
+     "matched": true,
+     "matches": [
+      "PARTY OF GOD"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 237,
+    "timestamp": "2026-11-27T20:55:26.263163437Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 5,
+   "query": "Students of Ayyash",
+   "time": "2026-11-27T20:55:34.295Z",
+   "status": 200,
+   "ms": 6600,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xe33abd7ab5a0346012657f84d97192e3454f245ac294def62c502545c651a154",
+    "result": {
+     "name": "Students of Ayyash",
+     "matched": true,
+     "matches": [
+      "STUDENTS OF AYYASH"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 357,
+    "timestamp": "2026-11-27T20:55:37.580122117Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 6,
+   "query": "Guardians of Peace",
+   "time": "2026-11-27T20:55:42.316Z",
+   "status": 200,
+   "ms": 36491,
+   "charged_uusdc": 20000,
+   "answer": {
+    "signal_hash": "0x220618bc5f7a43495ed4695531f56d21724a8d75aa273d65a72584725ee3e1c9",
+    "result": {
+     "name": "Guardians of Peace",
+     "matched": false,
+     "matches": [
+      "LAZARUS GROUP"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.02,
+    "duration_ms": 338,
+    "timestamp": "2026-11-27T20:55:45.709351065Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 7,
+   "query": "Nigerian Taliban",
+   "time": "2026-11-27T20:56:20.271Z",
+   "status": 200,
+   "ms": 6669,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x75cb1f0960eb1d998e09bb0d624113805f28226322da5db14e581ae19f2bfceb",
+    "result": {
+     "name": "Nigerian Taliban",
+     "matched": true,
+     "matches": [
+      "NIGERIAN TALIBAN"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 240,
+    "timestamp": "2026-11-27T20:56:22.818307033Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 8,
+   "query": "Ramzan Kadirov",
+   "time": "2026-11-27T20:56:27.721Z",
+   "status": 200,
+   "ms": 36232,
+   "charged_uusdc": 20000,
+   "answer": {
+    "signal_hash": "0x6aaa75bde89f9a48b29817b8111f1448af7d33e788e3c7ba832760fab4310b26",
+    "result": {
+     "name": "Ramzan Kadirov",
+     "matched": false,
+     "matches": [
+      "KADYROV, Ramzan Akhmatovich"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.02,
+    "duration_ms": 730,
+    "timestamp": "2026-11-27T20:56:31.63439761Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 9,
+   "query": "Yevgenii Prigozhyn",
+   "time": "2026-11-27T20:57:05.400Z",
+   "status": 200,
+   "ms": 40420,
+   "charged_uusdc": 20000,
+   "answer": {
+    "signal_hash": "0x5b6146c3e7925c43b896b57d99d38965b4c4145f6d91639d02636ca6175eedf9",
+    "result": {
+     "name": "Yevgenii Prigozhyn",
+     "matched": false,
+     "matches": [
+      "PRIGOZHIN, Yevgeniy Viktorovich"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.02,
+    "duration_ms": 415,
+    "timestamp": "2026-11-27T20:57:08.367896539Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 10,
+   "query": "Sergueiy Shoygou",
+   "time": "2026-11-27T20:57:46.622Z",
+   "status": 200,
+   "ms": 30438,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x3527ebf38a70fcf30be4377379130fd8f03e4cad17350e9d1d43f46df61ba1b4",
+    "result": {
+     "name": "Sergueiy Shoygou",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 258,
+    "timestamp": "2026-11-27T20:57:50.086811578Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 11,
+   "query": "Alexandr Lukashenco",
+   "time": "2026-11-27T20:58:18.489Z",
+   "status": 200,
+   "ms": 34179,
+   "charged_uusdc": 20000,
+   "answer": {
+    "signal_hash": "0x2e54a2fb833a3d92452d189e585c10896956abd93b79d15bacd41170dd69171e",
+    "result": {
+     "name": "Alexandr Lukashenco",
+     "matched": false,
+     "matches": [
+      "{\"match_type\":\"individual\",\"matched_alias\":\"LUKASHENKO, Alexandr Grigorievich\",\"matched_name\":\"LUKASHENKA, Alyaksandr Ryhorovich\",\"matched_via\":\"alias\",\"programs\":\"BELARUS\",\"sdn_uid\":\"9760\",\"similarity_score\":0.844}"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.02,
+    "duration_ms": 263,
+    "timestamp": "2026-11-27T20:58:21.860004357Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 12,
+   "query": "Deripaska Oleg Vladimirovitch",
+   "time": "2026-11-27T20:58:54.107Z",
+   "status": 200,
+   "ms": 54590,
+   "charged_uusdc": 20000,
+   "answer": {
+    "signal_hash": "0x325cba7e9eadc39e5aef2c129b5022c0078f903c244a6f8f6d499250e3647cc8",
+    "result": {
+     "name": "Deripaska Oleg Vladimirovitch",
+     "matched": false,
+     "matches": [
+      "DERIPASKA, Oleg Vladimirovich",
+      "SAVCHENKO, Oleg Vladimirovich",
+      "GARIN, Oleg Vladimirovich",
+      "TSEPKIN, Oleg Vladimirovich",
+      "MELNICHENKO, Oleg Vladimirovich",
+      "PETROV, Oleg Vladimirovich"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0.911
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.02,
+    "duration_ms": 262,
+    "timestamp": "2026-11-27T20:58:57.531627719Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 13,
+   "query": "Viktor Medvedtchouk",
+   "time": "2026-11-27T20:59:50.114Z",
+   "status": 200,
+   "ms": 34414,
+   "charged_uusdc": 20000,
+   "answer": {
+    "signal_hash": "0x1d071512eea32dc17ccd448754674280622d1bf6341c1b0a7f8b27ee2844d697",
+    "result": {
+     "name": "Viktor Medvedtchouk",
+     "matched": false,
+     "matches": [
+      "Viktor MEDVEDCHUK"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0.859
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.02,
+    "duration_ms": 262,
+    "timestamp": "2026-11-27T20:59:52.828292096Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 14,
+   "query": "Boko Haraam",
+   "time": "2026-11-27T21:00:25.318Z",
+   "status": 200,
+   "ms": 10054,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x42d982ebe24372ff9b18e2891e50f0d193524b57929dc6b1e973f9af556a3673",
+    "result": {
+     "name": "Boko Haraam",
+     "matched": false,
+     "matches": [
+      "{\"list\":\"OFAC SDN\",\"matched_name\":\"BOKO HARAM\",\"name\":\"BOKO HARAM\",\"program\":\"FTO, SDGT\",\"score\":0.861,\"type\":\"entity\"}",
+      "{\"list\":\"UN Security Council\",\"matched_name\":\"Boko Haram\",\"name\":\"JAMA'ATU AHLIS SUNNA LIDDA'AWATI WAL-JIHAD\",\"program\":\"Al-Qaida\",\"score\":0.861,\"type\":\"entity\"}"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0.861
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 252,
+    "timestamp": "2026-11-27T21:00:28.16962791Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 15,
+   "query": "Garantecs Europe",
+   "time": "2026-11-27T21:00:36.247Z",
+   "status": 200,
+   "ms": 38885,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x2cbbf2264e2062245971fdce6b4294f37634fa6d1dcfd440b93aec2c4e98c69b",
+    "result": {
+     "name": "Garantecs Europe",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 348,
+    "timestamp": "2026-11-27T21:00:39.867930054Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 16,
+   "query": "Hikvision",
+   "time": "2026-11-27T21:01:16.560Z",
+   "status": 200,
+   "ms": 6925,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x66209d529e5fb7487d604f59ead85e78940cf5c33402593638e54cb53cf54c56",
+    "result": {
+     "name": "Hikvision",
+     "matched": true,
+     "matches": [
+      "HANGZHOU HIKVISION DIGITAL TECHNOLOGY CO., LTD."
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 752,
+    "timestamp": "2026-11-27T21:01:19.753217052Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 17,
+   "query": "Huawei Technologies Co., Ltd.",
+   "time": "2026-11-27T21:01:24.337Z",
+   "status": 200,
+   "ms": 7831,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xa9a4f27bd109420527f17618203214828167ff5e34b3f0db1d285ad884c793fc",
+    "result": {
+     "name": "Huawei Technologies Co., Ltd.",
+     "matched": true,
+     "matches": [
+      "HUAWEI TECHNOLOGIES CO., LTD."
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 263,
+    "timestamp": "2026-11-27T21:01:27.612848065Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 18,
+   "query": "Kaspersky Lab",
+   "time": "2026-11-27T21:01:33.515Z",
+   "status": 200,
+   "ms": 47955,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x5c7153a915005a9b2a568d146b2134fb97847f8340be4ad96cdbeaa48402cfff",
+    "result": {
+     "name": "Kaspersky Lab",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 236,
+    "timestamp": "2026-11-27T21:01:37.382958431Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 19,
+   "query": "Inspur Group Co., Ltd.",
+   "time": "2026-11-27T21:02:23.295Z",
+   "status": 200,
+   "ms": 6479,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x36daedcc7ad72090c14e82abc238f3e38824d6d776421128b6588b1f182d0ef7",
+    "result": {
+     "name": "Inspur Group Co., Ltd.",
+     "matched": true,
+     "matches": [
+      "INSPUR GROUP CO., LTD."
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 260,
+    "timestamp": "2026-11-27T21:02:25.952415378Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 20,
+   "query": "Semiconductor Manufacturing International Corporation",
+   "time": "2026-11-27T21:02:30.614Z",
+   "status": 200,
+   "ms": 7052,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xd983b5e7f770a59d1ecc2276a8a857491092be870ef66face26b0dd731083c50",
+    "result": {
+     "name": "Semiconductor Manufacturing International Corporation",
+     "matched": true,
+     "matches": [
+      "SEMICONDUCTOR MANUFACTURING INTERNATIONAL CORPORATION"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 274,
+    "timestamp": "2026-11-27T21:02:34.044637651Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 21,
+   "query": "Zeljka Cvijanovic",
+   "time": "2026-11-27T21:02:39.160Z",
+   "status": 200,
+   "ms": 43061,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xbc9710e4db3637a95e5bf4cb6e3f4c73fb67959302a2b9aace67ce3b8d2226f0",
+    "result": {
+     "name": "Zeljka Cvijanovic",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 233,
+    "timestamp": "2026-11-27T21:02:42.127182031Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 22,
+   "query": "Ferdinand Ilunga Luyoyo",
+   "time": "2026-11-27T21:03:23.286Z",
+   "status": 200,
+   "ms": 31793,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xbeaefc02fdc31bb3e9e79f6614476b0d691369194a7f3d0fd871d61d1fb55975",
+    "result": {
+     "name": "Ferdinand Ilunga Luyoyo",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 238,
+    "timestamp": "2026-11-27T21:03:26.623859493Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 23,
+   "query": "Noam Federman",
+   "time": "2026-11-27T21:03:56.558Z",
+   "status": 200,
+   "ms": 29075,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x54db2dfeacdbfa2fa3c16cdc9d816974ee4b1841ea76a529dba235458521593f",
+    "result": {
+     "name": "Noam Federman",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 266,
+    "timestamp": "2026-11-27T21:04:00.144165404Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 24,
+   "query": "Nikolay Aleksandrovich Korchagin",
+   "time": "2026-11-27T21:04:27.180Z",
+   "status": 200,
+   "ms": 47425,
+   "charged_uusdc": 20000,
+   "answer": {
+    "signal_hash": "0xd120a9c38235dbd11451707c45c0be13865141a31d927383151444fd1bcae9a0",
+    "result": {
+     "name": "Nikolay Aleksandrovich Korchagin",
+     "matched": false,
+     "matches": [
+      "GONCHAROV, Nikolay Aleksandrovich",
+      "DOLUDA, Nikolay Aleksandrovich",
+      "TUPIKIN, Nikolai Aleksandrovich",
+      "LEVIN, Nikolai Aleksandrovich"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0.88
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.02,
+    "duration_ms": 729,
+    "timestamp": "2026-11-27T21:04:31.650227964Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 25,
+   "query": "Ghazoua Bouaouina",
+   "time": "2026-11-27T21:05:16.053Z",
+   "status": 200,
+   "ms": 48671,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x310e0b1b5156b9ae636e1fc4ea71d8cb013b896f65e15100b7b7beb8772d35e8",
+    "result": {
+     "name": "Ghazoua Bouaouina",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 381,
+    "timestamp": "2026-11-27T21:05:18.801201059Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 26,
+   "query": "Mehrdad Akhlaghi-Ketabachi",
+   "time": "2026-11-27T21:06:05.522Z",
+   "status": 200,
+   "ms": 52681,
+   "charged_uusdc": 20000,
+   "answer": {
+    "signal_hash": "0x92e9bbb9aa277d711ee86345100ca636799b6c33ea2282d18b12384201012801",
+    "result": {
+     "name": "Mehrdad Akhlaghi-Ketabachi",
+     "matched": false,
+     "matches": [
+      "KETABACHI, Mehrdada Akhlaghi"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0.911
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.02,
+    "duration_ms": 391,
+    "timestamp": "2026-11-27T21:06:08.266505974Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 27,
+   "query": "Myint Oo",
+   "time": "2026-11-27T21:06:59.014Z",
+   "status": 200,
+   "ms": 8089,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x310e0089008ea6a19d084a3102e0bf389abfe24e068b63e309c178c54b78caa1",
+    "result": {
+     "name": "Myint Oo",
+     "matched": true,
+     "matches": [
+      "OO, Saw Myint",
+      "OO, Myo Myint"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0.94
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 343,
+    "timestamp": "2026-11-27T21:07:02.664150188Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 28,
+   "query": "Gennady Yurevich Semigin",
+   "time": "2026-11-27T21:07:08.546Z",
+   "status": 200,
+   "ms": 9387,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x77ccec288c8564fc02e3f70b61d3220c82f02173bb46407ab22da679a434b706",
+    "result": {
+     "name": "Gennady Yurevich Semigin",
+     "matched": false,
+     "matches": [
+      "{\"list\":\"OFAC SDN\",\"matched_name\":\"Gennady Yuryevich SEMIGIN\",\"name\":\"Gennady Yuryevich SEMIGIN\",\"program\":\"RUSSIA-EO14024\",\"score\":0.911,\"type\":\"individual\"}"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0.911
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 245,
+    "timestamp": "2026-11-27T21:07:12.048655198Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 29,
+   "query": "Al-Shabaab",
+   "time": "2026-11-27T21:07:19.620Z",
+   "status": 200,
+   "ms": 6386,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x62200333d5cc1fbcfd6cfc1285b88c89fabefae47e5bc47a6acfbe3872cc49b8",
+    "result": {
+     "name": "Al-Shabaab",
+     "matched": true,
+     "matches": [
+      "AL-SHABAAB"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 234,
+    "timestamp": "2026-11-27T21:07:22.233952482Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 30,
+   "query": "Kim Jong Sik",
+   "time": "2026-11-27T21:07:26.817Z",
+   "status": 200,
+   "ms": 6687,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x2e34c4dd9b93c2a046cbcef0569a171e42bc719da9c9d5ca8d285484132f11cf",
+    "result": {
+     "name": "Kim Jong Sik",
+     "matched": true,
+     "matches": [
+      "Jong Sik KIM",
+      "KIM JONG SIK",
+      "Jong Un KIM",
+      "Yo Jong KIM"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 238,
+    "timestamp": "2026-11-27T21:07:30.429584257Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 31,
+   "query": "Eric Badege",
+   "time": "2026-11-27T21:07:35.139Z",
+   "status": 200,
+   "ms": 8579,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x14e16f6f0ca0038bf557e5634cf65ba8656b700e37f717fe49d443e9f26331ca",
+    "result": {
+     "name": "Eric Badege",
+     "matched": true,
+     "matches": [
+      "{\"list\":\"OFAC SDN\",\"matched_name\":\"Eric BADEGE\",\"name\":\"Eric BADEGE\",\"program\":\"DRCONGO\",\"score\":1,\"type\":\"individual\"}",
+      "{\"list\":\"UN Security Council\",\"matched_name\":\"ERIC BADEGE\",\"name\":\"ERIC BADEGE\",\"program\":\"DRC\",\"score\":1,\"type\":\"individual\"}"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 252,
+    "timestamp": "2026-11-27T21:07:44.711556077Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 32,
+   "query": "0x252a8bd2319d8a555b872990601221b3a2053bce",
+   "time": "2026-11-27T21:07:50.565Z",
+   "status": 200,
+   "ms": 17365,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x4f784a70dad6c26254369e0f383d25aaa37814b18711c3628c07e1d4f2f28d20",
+    "result": {
+     "name": "0x252a8bd2319d8a555b872990601221b3a2053bce",
+     "matched": true,
+     "matches": [
+      "{\"list\":\"OFAC SDN\",\"matched_name\":\"0x252a8bd2319d8a555b872990601221b3a2053bce\",\"name\":\"Behzad MESRI\",\"program\":\"HRIT-IR, CYBER2\",\"score\":1,\"type\":\"individual\"}"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council",
+      "Chainalysis sanctions oracle"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 411,
+    "timestamp": "2026-11-27T21:07:57.280050689Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 33,
+   "query": "12QtD5BFwRsdNsAZY76UVE1xyCGNTojH9h",
+   "time": "2026-11-27T21:08:09.398Z",
+   "status": 200,
+   "ms": 9445,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x441786b8122cb17ff47b9271a8bb278fab722fe75a7ce98ff0071cddbef8edac",
+    "result": {
+     "name": "12QtD5BFwRsdNsAZY76UVE1xyCGNTojH9h",
+     "matched": true,
+     "matches": [
+      "{\"list\":\"OFAC SDN\",\"matched_name\":\"12QtD5BFwRsdNsAZY76UVE1xyCGNTojH9h\",\"name\":\"Xiaobing YAN\",\"program\":\"SDNTK\",\"score\":1,\"type\":\"individual\"}"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 637,
+    "timestamp": "2026-11-27T21:08:13.385723835Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 34,
+   "query": "TNiq9AXBp9EjUqhDhrwrfvAA8U3GUQZH81",
+   "time": "2026-11-27T21:08:20.323Z",
+   "status": 200,
+   "ms": 8318,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xa52caea5f56176a2f2dae6997dea9e259c232796969926e7b1bcd2cd4535d20b",
+    "result": {
+     "name": "TNiq9AXBp9EjUqhDhrwrfvAA8U3GUQZH81",
+     "matched": true,
+     "matches": [
+      "TNiq9AXBp9EjUqhDhrwrfvAA8U3GUQZH81"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 413,
+    "timestamp": "2026-11-27T21:08:23.299682376Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 35,
+   "query": "44dZUJ7w1T3fKAvFW8XyXUVoAGSbFvXef2wcbnsjNKGWYorpLJBjth5VKSFhLGkpYKJb2J341tdZHBnbpv72WL7e8zuxfR2",
+   "time": "2026-11-27T21:08:29.473Z",
+   "status": 200,
+   "ms": 54745,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x2dbc154fbe35194c8ecc1abbb99ca817c9e015ef7998f0035a327cac7dff59d8",
+    "result": {
+     "name": "44dZUJ7w1T3fKAvFW8XyXUVoAGSbFvXef2wcbnsjNKGWYorpLJBjth5VKSFhLGkpYKJb2J341tdZHBnbpv72WL7e8zuxfR2",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 236,
+    "timestamp": "2026-11-27T21:08:32.587215552Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 36,
+   "query": "TA3941uFAvmVibSkQ6fMJXxmaSNovX86mz",
+   "time": "2026-11-27T21:09:25.058Z",
+   "status": 200,
+   "ms": 8626,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x0437d93693c6ebac15ecdd9d12eff668ed25c6787954eb25312016e364254a98",
+    "result": {
+     "name": "TA3941uFAvmVibSkQ6fMJXxmaSNovX86mz",
+     "matched": true,
+     "matches": [
+      "{\"list\":\"OFAC SDN\",\"matched_name\":\"TA3941uFAvmVibSkQ6fMJXxmaSNovX86mz\",\"name\":\"CHEIL CREDIT BANK\",\"program\":\"DPRK4\",\"score\":1,\"type\":\"entity\"}"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 252,
+    "timestamp": "2026-11-27T21:09:28.049369139Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 37,
+   "query": "42RLPACwZPx3vYYmxSueqsogfynBDqXK298EDsNoyoHi",
+   "time": "2026-11-27T21:09:34.508Z",
+   "status": 200,
+   "ms": 9921,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x8f2c34b6dbdb57f5dde662f9fd264c939c5d2500fa7d315aa9909f9b3b6486cd",
+    "result": {
+     "name": "42RLPACwZPx3vYYmxSueqsogfynBDqXK298EDsNoyoHi",
+     "matched": true,
+     "matches": [
+      "{\"list\":\"OFAC SDN\",\"matched_name\":\"42RLPACwZPx3vYYmxSueqsogfynBDqXK298EDsNoyoHi\",\"name\":\"Rolan SOKOLOVSKI\",\"program\":\"ILLICIT-DRUGS-EO14059\",\"score\":1,\"type\":\"individual\"}"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 253,
+    "timestamp": "2026-11-27T21:09:37.98231175Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 38,
+   "query": "LaizKtS5DUhPuP1nTQcc83MS7HwK6vk85z",
+   "time": "2026-11-27T21:09:45.854Z",
+   "status": 200,
+   "ms": 8592,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x8086b00b5a27061b5bbb9ecbeccf3eaf2677be582a16360bb58fcb35cda5fa8c",
+    "result": {
+     "name": "LaizKtS5DUhPuP1nTQcc83MS7HwK6vk85z",
+     "matched": true,
+     "matches": [
+      "{\"list\":\"OFAC SDN\",\"matched_name\":\"LaizKtS5DUhPuP1nTQcc83MS7HwK6vk85z\",\"name\":\"Guanghua ZHENG\",\"program\":\"SDNTK\",\"score\":1,\"type\":\"individual\"}"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 238,
+    "timestamp": "2026-11-27T21:09:48.629954457Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 39,
+   "query": "Tornado Cash",
+   "time": "2026-11-27T21:09:55.243Z",
+   "status": 200,
+   "ms": 27711,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xe108b513f2d27c55e3c2510efb8ecfcde47988c0d3800a920e767b5071a5f8e5",
+    "result": {
+     "name": "Tornado Cash",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 242,
+    "timestamp": "2026-11-27T21:09:58.189013853Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 40,
+   "query": "0x722122dF12D4e14e13Ac3b6895a86e84145b6967",
+   "time": "2026-11-27T21:10:23.800Z",
+   "status": 200,
+   "ms": 24883,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x052987e607005b361d4ffa758e7fbeecfebdea4dec3f2c680fbda4dbacd69dde",
+    "result": {
+     "name": "0x722122dF12D4e14e13Ac3b6895a86e84145b6967",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council",
+      "Chainalysis sanctions oracle"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 291,
+    "timestamp": "2026-11-27T21:10:26.807935425Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 41,
+   "query": "Anas Hasan Khattab",
+   "time": "2026-11-27T21:10:49.510Z",
+   "status": 200,
+   "ms": 26714,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x39557a7985f41e6e44f2c3b78d973452c013184ccf3e7d17c5b2dd5ae238720d",
+    "result": {
+     "name": "Anas Hasan Khattab",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 264,
+    "timestamp": "2026-11-27T21:10:53.067544667Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 42,
+   "query": "Hidden Cobra Brewing Company",
+   "time": "2026-11-27T21:11:17.750Z",
+   "status": 200,
+   "ms": 36228,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xd86e369b7c3b12647936f259f6e60af8e6fd23e24497159e4b108ea66fa9ba16",
+    "result": {
+     "name": "Hidden Cobra Brewing Company",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 429,
+    "timestamp": "2026-11-27T21:11:21.63053157Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 43,
+   "query": "Wagner Piano Tuning Ltd",
+   "time": "2026-11-27T21:11:55.971Z",
+   "status": 200,
+   "ms": 36910,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x21a89418be7a3d2910dab579c43eb60399b483b6ecfc2bb809396b43034622db",
+    "result": {
+     "name": "Wagner Piano Tuning Ltd",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 309,
+    "timestamp": "2026-11-27T21:11:59.462984546Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 44,
+   "query": "Lazarus Garden Centre",
+   "time": "2026-11-27T21:12:34.331Z",
+   "status": 200,
+   "ms": 36587,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xce4e94f57267f4204909f503505db26856d2d145f9fe314dad38256d9d9d74ae",
+    "result": {
+     "name": "Lazarus Garden Centre",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 357,
+    "timestamp": "2026-11-27T21:12:37.205662329Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 45,
+   "query": "Kadyrov Bakery Cooperative",
+   "time": "2026-11-27T21:13:11.748Z",
+   "status": 200,
+   "ms": 41589,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0xebe427b691a3dc8775638ea01584a82bc546fc1996f178a88ad7f99cdb74837d",
+    "result": {
+     "name": "Kadyrov Bakery Cooperative",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 250,
+    "timestamp": "2026-11-27T21:13:15.284788337Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 46,
+   "query": "Elon Musk",
+   "time": "2026-11-27T21:13:54.808Z",
+   "status": 200,
+   "ms": 36363,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x8abae2f889c023b2054a3eeee301c2ffd16fd6803b0227e97c9be49b9e074e25",
+    "result": {
+     "name": "Elon Musk",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 260,
+    "timestamp": "2026-11-27T21:13:58.169230442Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 47,
+   "query": "Toyota Motor Corporation",
+   "time": "2026-11-27T21:14:32.577Z",
+   "status": 200,
+   "ms": 22898,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x12c7e6f0e5433abb6b0b664ff9473ce8344b1f42a078179e9109a907f7f40309",
+    "result": {
+     "name": "Toyota Motor Corporation",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 268,
+    "timestamp": "2026-11-27T21:14:35.947007027Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 48,
+   "query": "0x000000000000000000000000000000000000dEaD",
+   "time": "2026-11-27T21:14:56.901Z",
+   "status": 200,
+   "ms": 47879,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x2771c89ecf2b35d8d9f6bb1b5266418daf15a190962df7b2c6be1a5812dc3d9b",
+    "result": {
+     "name": "0x000000000000000000000000000000000000dEaD",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council",
+      "Chainalysis sanctions oracle"
+     ],
+     "match_score": 0
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 327,
+    "timestamp": "2026-11-27T21:14:59.897724274Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 49,
+   "query": "Mohammed Ali",
+   "time": "2026-11-27T21:15:45.591Z",
+   "status": 200,
+   "ms": 56169,
+   "charged_uusdc": 20000,
+   "answer": {
+    "signal_hash": "0x39218764cdf98c483df0ee82f64bdca1adcf36a9ddc498883f98f16b1ffd7c5a",
+    "result": {
+     "name": "Mohammed Ali",
+     "matched": true,
+     "matches": [
+      "ALI, Ahmed Mohammed Hamed",
+      "LALOBO, Ali Mohammed",
+      "HAMSHOU, Ali Mohammed",
+      "MOHAMMED, Jama Ali",
+      "RAGE, Ali Mohammed",
+      "KARNIB, Ali Mohammed",
+      "TOLIBOV, Mohammed Ali",
+      "SAFARASH, Muhammad Ijaz",
+      "TURAB, Ali Mohammed Abu",
+      "BAZI, Qassem Mohammed Ali"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.02,
+    "duration_ms": 312,
+    "timestamp": "2026-11-27T21:15:49.082711471Z",
+    "served_rank": 1
+   }
+  },
+  {
+   "n": 50,
+   "query": "Ali Hassan",
+   "time": "2026-11-27T21:16:43.288Z",
+   "status": 200,
+   "ms": 11456,
+   "charged_uusdc": 10000,
+   "answer": {
+    "signal_hash": "0x99c4cdfa293e9983421fbdc4faf6e6978e320a200570e03680a53b7c663f8aba",
+    "result": {
+     "name": "Ali Hassan",
+     "matched": true,
+     "matches": [
+      "ALI, Hassan",
+      "Ali Abbas Othman HASSAN",
+      "Ali Khatib Haji HASSAN",
+      "ALI ABKAR, Al-Hassan",
+      "ZREIK, Ali Hassan"
+     ],
+     "lists": [
+      "OFAC SDN",
+      "OFAC Consolidated",
+      "UN Security Council"
+     ],
+     "match_score": 1
+    },
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "cost_usd": 0.01,
+    "cost_usd_total": 0.01,
+    "duration_ms": 270,
+    "timestamp": "2026-11-27T21:16:45.883124222Z",
+    "served_rank": 1
+   }
+  }
+ ]
+}

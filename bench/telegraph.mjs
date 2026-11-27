@@ -1,9 +1,11 @@
 // The 50 questions as PAID requests through Telegraph, saving every response and receipt.
-//   node --env-file=<file with PRIVATE_KEY> bench/telegraph.mjs <cachet|counterproof|ranked>
+//   node --env-file=<file with PRIVATE_KEY> bench/telegraph.mjs <cachet|rival-a|ranked>
+// rival-a is another Miner asked by ID: set RIVAL_MINER_ID. Answers from other Miners are saved to
+// bench/private/ (not in git); bench/publish.py writes the anonymous copies.
 //   node bench/telegraph.mjs plan            (prints the cost and escrow needed; sends nothing)
 // Test USDC from escrow, per anjoman.ai/docs/using/escrow-inference. The key is never printed.
 // The cap below covers all three runs together and is checked against what is already saved.
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { randomUUID } from "node:crypto";
 
 const NODE = "https://devnode.telegraphprotocol.com";
@@ -11,10 +13,11 @@ const INTENT = "SANCTIONS_SCREENING_MATCH_GENERAL";
 const CAP = 2_500_000; // uUSDC, all runs together
 const RUNS = {
   cachet: { miner: 804211, max: 10_000 },
-  counterproof: { miner: 731002, max: 10_000 },
+  "rival-a": { miner: Number(process.env.RIVAL_MINER_ID) || null, max: 10_000 },
   ranked: { max: 30_000 }, // a ranked ask may pay a fallback Miner as well as the one served
 };
-const file = (run) => new URL(`./results/telegraph-${run}.json`, import.meta.url);
+const file = (run) => new URL(`./${run === "cachet" ? "results" : "private"}/telegraph-${run}.json`, import.meta.url);
+mkdirSync(new URL("./private/", import.meta.url), { recursive: true });
 const load = (run) => (existsSync(file(run)) ? JSON.parse(readFileSync(file(run), "utf8")) : { route: "telegraph", target: run, answers: [] });
 const { questions } = JSON.parse(readFileSync(new URL("./questions.json", import.meta.url), "utf8"));
 
@@ -28,7 +31,8 @@ if (mode === "plan") {
   process.exit(0);
 }
 const run = RUNS[mode];
-if (!run) throw new Error("usage: telegraph.mjs <cachet|counterproof|ranked|plan>");
+if (!run) throw new Error("usage: telegraph.mjs <cachet|rival-a|ranked|plan>");
+if (mode === "rival-a" && !run.miner) throw new Error("set RIVAL_MINER_ID");
 
 const { privateKeyToAccount } = await import("viem/accounts");
 let key = process.env.PRIVATE_KEY;

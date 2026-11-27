@@ -3,8 +3,26 @@
 **The sanctions Miner that shows its work:** screen a name or crypto wallet against the OFAC SDN, US Consolidated
 Screening, UK, EU and UN lists, and get each match with its listed name, list and entry ID, programme and link.
 
-**Benchmark, 27 November 2026: 49 of 50 correct**, asked directly (not through Telegraph), on questions we wrote
-ourselves. See [limits](#lists-and-limits).
+**Benchmark, 27 Nov 2026: 150 paid requests through Telegraph, on 50 questions we wrote ourselves. Right verdicts: Cachet 49/50; Rival Miner A (by ID) 46/50; Ranked route 31/50. The node dropped Rival Miner A's match details on 15 answers (a format issue, not accuracy), so verdicts are the fair comparison.**
+
+| Right verdicts by category | Cachet | Rival Miner A | Ranked route |
+| --- | --- | --- | --- |
+| Listed aliases | 7/7 | 5/7 | 5/7 |
+| Spelling variants | 7/8 | 7/8 | 0/8 |
+| US export lists | 5/5 | 4/5 | 4/5 |
+| UK list only | 4/4 | 4/4 | 0/4 |
+| EU list only | 4/4 | 4/4 | 1/4 |
+| UN list | 3/3 | 3/3 | 3/3 |
+| Wallet addresses | 7/7 | 7/7 | 6/7 |
+| Delisted | 3/3 | 3/3 | 3/3 |
+| Decoys | 4/4 | 4/4 | 4/4 |
+| Clean controls | 3/3 | 3/3 | 3/3 |
+| Common names | 2/2 | 2/2 | 2/2 |
+
+Two expected matches are weak aliases that [OFAC FAQ 124](https://ofac.treasury.gov/faqs/124) says OFAC does not
+generally expect firms to screen for; without them the verdicts are 47/48, 46/48 and 31/48. Rebuilt from lists
+downloaded after the run, every expected answer was the same. See
+[what is open to dispute](bench/RESULTS.md#where-expected-is-open-to-dispute) and [limits](#lists-and-limits).
 
 A Telegraph Miner (ID **804211**, Intent `SANCTIONS_SCREENING_MATCH_GENERAL`), testnet, built for the Telegraph
 Season II hackathon.
@@ -25,7 +43,7 @@ directly, no receipt. No wallet or login.
 2. **The matched entry on the official list.** That answer cites
    [OFAC SDN entry 23343](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=23343), Ramzan Akhmadovitch KADYROV.
 3. **The benchmark.** [Results](bench/RESULTS.md), [the 50 questions with their official sources](bench/questions.json),
-   [saved answers](bench/results/) and [the grading rubric](bench/grade.py).
+   [saved responses and receipts](bench/results/) and [the grading rubric](bench/grade.py).
 
 ## How it works
 
@@ -58,7 +76,8 @@ Current dates: <https://sanctions.ajkadri.dev/health>.
 - The Consolidated Screening List file has no publication date; its date is when the file was last modified or fetched.
 - Fuzzy matching can miss unusual spellings. "Garantecs Europe" is the benchmark's miss.
 - The benchmark questions and the matcher have the same author. The matcher was not changed after the run.
-- Through Telegraph, the two recorded requests took about 23 seconds end to end, about 1 second of it in this service.
+- Through Telegraph, our 50 requests by ID took a median 7.5 seconds end to end and at most 25; the node timed this
+  service at a median 0.3 seconds. Ranked requests did not reach this Miner.
 
 ## Run it yourself
 
@@ -87,6 +106,15 @@ python3 -B bench/build_questions.py
 node bench/run.mjs http://localhost:3000/screen bench/results/local.json
 python3 -B bench/grade.py "Local=bench/results/local.json"
 ```
+
+The paid run through Telegraph spends test USDC from your own escrow (cap in code, at most 2.5 in total) and
+skips anything already saved, so move `bench/results/telegraph-*.json` aside first:
+
+```bash
+PRIVATE_KEY=your-testnet-key node bench/telegraph.mjs cachet
+```
+
+Responses served by other Miners are published without anything that identifies them (`bench/publish.py`).
 
 The first command rebuilds the questions' sources from your downloaded lists, and the last rewrites `bench/RESULTS.md`.
 

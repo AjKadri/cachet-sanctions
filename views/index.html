@@ -47,15 +47,34 @@
       <li>Take a recorded receipt above and note its request ID and Miner ID.</li>
       <li>Click a match's link and find the same entry on the official list. OFAC links open the entry itself;
       UK and UN links open the list page, EU links the legal act, other US lists their source page.</li>
-      <li>Read the <a href="benchmark.md">benchmark</a> and its <a href="questions.json">50 questions with sources</a>.</li>
+      <li>Read the <a href="benchmark.md">benchmark</a> (<a href="https://github.com/AjKadri/cachet-sanctions/tree/main/bench/results" rel="noopener noreferrer">saved responses</a>) and its <a href="questions.json">50 questions with sources</a>.</li>
     </ol>
   </section>
 
   <section aria-labelledby="bench">
     <h2 id="bench">Benchmark</h2>
-    <p>27 November 2026: <strong>49 of 50</strong> correct, asked directly (not through Telegraph). The miss was
-    the misspelling "Garantecs Europe". We wrote both the questions and the matcher, and other Miners have not yet
-    been run on this set.</p>
+    <p>Benchmark, 27 Nov 2026: 150 paid requests through Telegraph, on 50 questions we wrote ourselves. Right verdicts: Cachet 49/50; Rival Miner A (by ID) 46/50; Ranked route 31/50. The node dropped Rival Miner A&#39;s match details on 15 answers (a format issue, not accuracy), so verdicts are the fair comparison.</p>
+    <table>
+      <thead><tr><th>Right verdicts</th><th>Cachet</th><th>Rival Miner A</th><th>Ranked route</th></tr></thead>
+      <tbody>
+        <tr><td>Listed aliases</td><td>7/7</td><td>5/7</td><td>5/7</td></tr>
+        <tr><td>Spelling variants</td><td>7/8</td><td>7/8</td><td>0/8</td></tr>
+        <tr><td>US export lists</td><td>5/5</td><td>4/5</td><td>4/5</td></tr>
+        <tr><td>UK list only</td><td>4/4</td><td>4/4</td><td>0/4</td></tr>
+        <tr><td>EU list only</td><td>4/4</td><td>4/4</td><td>1/4</td></tr>
+        <tr><td>UN list</td><td>3/3</td><td>3/3</td><td>3/3</td></tr>
+        <tr><td>Wallet addresses</td><td>7/7</td><td>7/7</td><td>6/7</td></tr>
+        <tr><td>Delisted</td><td>3/3</td><td>3/3</td><td>3/3</td></tr>
+        <tr><td>Decoys</td><td>4/4</td><td>4/4</td><td>4/4</td></tr>
+        <tr><td>Clean controls</td><td>3/3</td><td>3/3</td><td>3/3</td></tr>
+        <tr><td>Common names</td><td>2/2</td><td>2/2</td><td>2/2</td></tr>
+        <tr><th>All 50</th><th>49/50</th><th>46/50</th><th>31/50</th></tr>
+      </tbody>
+    </table>
+    <p class="note">Weak aliases: two expected matches ("Hidden Cobra", "Guardians of Peace") are weak aliases, which
+    <a href="https://ofac.treasury.gov/faqs/124" rel="noopener noreferrer">OFAC FAQ 124</a> says OFAC does not generally
+    expect firms to screen for. Without them: 47/48, 46/48 and 31/48.</p>
+    <p class="note">Re-check: rebuilt from lists downloaded after the run, all 50 expected answers were the same.</p>
   </section>
 
   <section aria-labelledby="lists">
@@ -70,7 +89,7 @@
       <li>No date of birth, country or entity type filters: the Intent takes only a name.</li>
       <li>Only these five lists. Wallet addresses come from the OFAC SDN list only.</li>
       <li>Fuzzy matching can miss unusual spellings.</li>
-      <li>Requests through Telegraph took about 23 seconds end to end when recorded; our part was about 1 second.</li>
+      <li>Our 50 requests through Telegraph took a median 7.5 seconds end to end (at most 25); our part about 0.3.</li>
     </ul>
   </section>
 </main>

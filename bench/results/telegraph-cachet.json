@@ -1,0 +1,3222 @@
+{
+ "route": "telegraph",
+ "target": "cachet",
+ "answers": [
+  {
+   "n": 1,
+   "query": "Hidden Cobra",
+   "time": "2026-11-27T20:36:32.137Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Hidden Cobra"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 5178,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Hidden Cobra",
+     "matched": true,
+     "matches": [
+      "LAZARUS GROUP (listed alias: HIDDEN COBRA) | OFAC SDN entry 27307 | programme DPRK3 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=27307"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)"
+     ],
+     "match_score": 0.9
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Hidden Cobra"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 980,
+    "timestamp": "2026-11-27T20:36:35.749910816Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists, which directly matches the functionality of the /screen endpoint for the SANCTIONS_SCREENING_MATCH_GENERAL intent. The 'name' parameter is populated with the provided value 'Hidden Cobra'.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x8ba157ef4d9f30228b6dfe3424f325e980adc059601c72d2060c4e02f11c7bee"
+   },
+   "receipt": {
+    "receipt_hash": "0x1243b6e0c70987211cd14e3b064a44471123aa47d51a358eb89abb5d3a0c5f04",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795811799
+   }
+  },
+  {
+   "n": 2,
+   "query": "Dridex Gang",
+   "time": "2026-11-27T20:36:39.093Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Dridex Gang"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 4223,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Dridex Gang",
+     "matched": true,
+     "matches": [
+      "EVIL CORP (listed alias: DRIDEX GANG) | OFAC SDN entry 26664 | programme CYBER2 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=26664"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)"
+     ],
+     "match_score": 0.98
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Dridex Gang"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 323,
+    "timestamp": "2026-11-27T20:36:42.094090853Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen an entity for sanctions. The Cachet Sanctions miner has an endpoint '/screen' that is described as \"Check whether a person, organisation or crypto wallet address is on a sanctions list\" and explicitly lists SANCTIONS_SCREENING_MATCH_GENERAL as a supported intent. The provided parameter 'name' directly maps to the 'name' field required by this endpoint.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0xecd37337e8e1a6674ed02c5dda5ef3989015ab2c30727f0350c09b9cae2c6aa8"
+   },
+   "receipt": {
+    "receipt_hash": "0x518f81c51667ca775aab3603db154d7e5007d4e19f6f92991e23b528cfc14d81",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795811805
+   }
+  },
+  {
+   "n": 3,
+   "query": "PMC Wagner",
+   "time": "2026-11-27T20:36:45.447Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "PMC Wagner"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 17914,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "PMC Wagner",
+     "matched": true,
+     "matches": [
+      "PRIVATE MILITARY COMPANY 'WAGNER' (listed alias: PMC WAGNER) | OFAC SDN entry 22543 | programme UKRAINE-EO13660, RUSSIA-EO14024, CAR, TCO | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=22543",
+      "Private Military Company 'Wagner' (listed alias: PMC Wagner) | Entity List (EL) entry 3663e97f6ed2cd5d84910ba20839337f010854bfdff241e205383f0c | programme not stated | https://www.bis.gov/regulations/ear/744#supplement-4-744",
+      "Africa Corps (listed alias: PMC Wagner) | UK Sanctions List entry LIB0077 | programme The Libya (Sanctions) (EU Exit) Regulations 2020 | https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "Wagner Group (listed alias: PMC Wagner) | UK Sanctions List entry RUS1090 | programme The Russia (Sanctions) (EU Exit) Regulations 2019 | https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "Vagnergroep (listed alias: PMC Wagner) | EU Financial Sanctions entry EU.6778.46 | programme HR | https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402999"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "Entity List (EL) - Bureau of Industry and Security (2026-11-26)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)"
+     ],
+     "match_score": 0.98
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "PMC Wagner"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 324,
+    "timestamp": "2026-11-27T20:36:48.966447729Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen an entity \"PMC Wagner\" against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists SANCTIONS_SCREENING_MATCH_GENERAL as a supported intent. The 'name' parameter in the request body is populated with the provided entity name as required by the endpoint's schema.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x8f085411213a7600677e9b825b377c67420bc5447fb873cfc51fef6c0420af9c"
+   },
+   "receipt": {
+    "receipt_hash": "0x4601f060410aed63d427fe8d8ace854743b4af37e402d8b7dedfff89cbbcd501",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795811825
+   }
+  },
+  {
+   "n": 4,
+   "query": "Party of God",
+   "time": "2026-11-27T20:37:06.000Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Party of God"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 6555,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Party of God",
+     "matched": true,
+     "matches": [
+      "HIZBALLAH (listed alias: PARTY OF GOD) | OFAC SDN entry 4697 | programme FTO, SDGT, IFSR, IRGC | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=4697"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)"
+     ],
+     "match_score": 0.98
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Party of God"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 325,
+    "timestamp": "2026-11-27T20:37:09.547936871Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists 'SANCTIONS_SCREENING_MATCH_GENERAL' as one of its supported intents. The 'name' parameter is required for this endpoint, and the provided value 'Party of God' fits the description.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0xf025388c696e4d0426078c89fc6d9bbbf2a187ac054260913060b6e897abd6ba"
+   },
+   "receipt": {
+    "receipt_hash": "0x81bcc77228be5b31a58e1412244879d84846470bb7c1b1184cffb5f8d20d67bb",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795811835
+   }
+  },
+  {
+   "n": 5,
+   "query": "Students of Ayyash",
+   "time": "2026-11-27T20:37:15.214Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Students of Ayyash"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 4339,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Students of Ayyash",
+     "matched": true,
+     "matches": [
+      "HAMAS (listed alias: STUDENTS OF AYYASH) | OFAC SDN entry 4695 | programme FTO, SDGT | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=4695"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)"
+     ],
+     "match_score": 0.98
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Students of Ayyash"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 329,
+    "timestamp": "2026-11-27T20:37:18.018162743Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists 'SANCTIONS_SCREENING_MATCH_GENERAL' as one of its intents. The 'name' parameter is required for this endpoint, and the provided parameter 'name' with the value 'Students of Ayyash' fits this requirement.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x7135e11b38f198b65f847e1b5b26dd888d300cde32abd08c81a0cd8ead9c79ee"
+   },
+   "receipt": {
+    "receipt_hash": "0x20447721719d653ad3645cb7b425feb719a95ddc3709c9e9665f0e879e10d653",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795811841
+   }
+  },
+  {
+   "n": 6,
+   "query": "Guardians of Peace",
+   "time": "2026-11-27T20:37:21.460Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Guardians of Peace"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 5479,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Guardians of Peace",
+     "matched": true,
+     "matches": [
+      "LAZARUS GROUP (listed alias: GUARDIANS OF PEACE) | OFAC SDN entry 27307 | programme DPRK3 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=27307"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)"
+     ],
+     "match_score": 0.9
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Guardians of Peace"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 327,
+    "timestamp": "2026-11-27T20:37:24.391951813Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists, which directly matches the SANCTIONS_SCREENING_MATCH_GENERAL intent. The Cachet Sanctions miner has an endpoint /screen that explicitly supports this intent and takes a 'name' parameter for the entity to be screened.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0xd08c9d82718eacbb67fc07fdec15e34818577e73502210d60bddd0b36101a0be"
+   },
+   "receipt": {
+    "receipt_hash": "0x32592ff850f3765243bf192a0bad254199618cd2048d99583c53b62788686d12",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795811848
+   }
+  },
+  {
+   "n": 7,
+   "query": "Nigerian Taliban",
+   "time": "2026-11-27T20:37:28.886Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Nigerian Taliban"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 4304,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Nigerian Taliban",
+     "matched": true,
+     "matches": [
+      "BOKO HARAM (listed alias: NIGERIAN TALIBAN) | OFAC SDN entry 16363 | programme FTO, SDGT | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=16363"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)"
+     ],
+     "match_score": 0.98
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Nigerian Taliban"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 323,
+    "timestamp": "2026-11-27T20:37:32.294778292Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists 'SANCTIONS_SCREENING_MATCH_GENERAL' as one of its intents. The 'name' parameter is required for this endpoint, and the provided parameter 'name' from the user's request is used.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x5463c3365f5851458475601a429479c2aa87cb2a69521cfcb6ff545cb8de6afb"
+   },
+   "receipt": {
+    "receipt_hash": "0xf79cd22934ebbeb2ee8957b2ee2edb7502fd94e5362eef71c2b8122ef834322f",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795811855
+   }
+  },
+  {
+   "n": 8,
+   "query": "Ramzan Kadirov",
+   "time": "2026-11-27T20:37:35.728Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Ramzan Kadirov"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 13124,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Ramzan Kadirov",
+     "matched": true,
+     "matches": [
+      "Ramzan Akhmatovich KADYROV | OFAC SDN entry 23343 | programme GLOMAG, MAGNIT, RUSSIA-EO14024 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=23343",
+      "Ramzan Akhmadovitch Kadyrov | UK Sanctions List entry RUS0109 | programme The Russia (Sanctions) (EU Exit) Regulations 2019 | https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "Ramzan Akhmadovitch KADYROV | EU Financial Sanctions entry EU.226.40 | programme UKR | https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R0571"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)"
+     ],
+     "match_score": 0.92
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Ramzan Kadirov"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 324,
+    "timestamp": "2026-11-27T20:37:38.465641449Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a person's name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists 'SANCTIONS_SCREENING_MATCH_GENERAL' as one of its intents. The 'name' parameter in the request body is populated directly from the provided parameters.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x2cfee8c3547fadecacb2e6ce0eff8f33241376d28557be58163539d1a00c0f84"
+   },
+   "receipt": {
+    "receipt_hash": "0xd64bf4111dbf76e4e8607ecc114bc4c704fe6409bb43684d1e8ef24021722679",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795811870
+   }
+  },
+  {
+   "n": 9,
+   "query": "Yevgenii Prigozhyn",
+   "time": "2026-11-27T20:37:50.721Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Yevgenii Prigozhyn"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 17494,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Yevgenii Prigozhyn",
+     "matched": true,
+     "matches": [
+      "Yevgeniy Viktorovich PRIGOZHIN | OFAC SDN entry 21171 | programme UKRAINE-EO13661, CYBER2, ELECTION-EO13848, RUSSIA-EO14024 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=21171",
+      "Yevgeniy Viktorovich Prigozhin | UK Sanctions List entry LIB0071 | programme The Libya (Sanctions) (EU Exit) Regulations 2020 | https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "Jewgienij Prigozyn (listed alias: Yevgeniy Viktorovich PRIGOZHIN) | EU Financial Sanctions entry EU.8153.35 | programme UKR | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202500527&qid=1742218670627"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)"
+     ],
+     "match_score": 0.92
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Yevgenii Prigozhyn"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 327,
+    "timestamp": "2026-11-27T20:37:53.686938892Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a person against sanctions lists. The Cachet Sanctions miner has an endpoint /screen that is designed for SANCTIONS_SCREENING_MATCH_GENERAL intent and accepts a 'name' parameter for the entity to be screened. The provided 'name' parameter 'Yevgenii Prigozhyn' directly maps to the required 'name' field in the miner's request body.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x28b64dd11ec35511aaed27c197e2d8ba63fe5a00347138ab3a87f519cabe386c"
+   },
+   "receipt": {
+    "receipt_hash": "0xdf0704f2386fa0283db47cc14d3a72fa7a0b8ab60546d42e2ea3a6e56d72abce",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795811890
+   }
+  },
+  {
+   "n": 10,
+   "query": "Sergueiy Shoygou",
+   "time": "2026-11-27T20:38:10.291Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Sergueiy Shoygou"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 11606,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Sergueiy Shoygou",
+     "matched": true,
+     "matches": [
+      "Sergei Kuzhugetovich SHOIGU (listed alias: Sergey Kuzhugetovich SHOYGU) | OFAC SDN entry 35173 | programme RUSSIA-EO14024 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=35173",
+      "Sergei Kuzhugetovich SHOIGU | UK Sanctions List entry RUS0689 | programme The Russia (Sanctions) (EU Exit) Regulations 2019 | https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "Sergej Kuzjugetovitj SJOJGU (listed alias: Sergei Kuzhugetovich SHOIGU) | EU Financial Sanctions entry EU.7370.6 | programme UKR | https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402455"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)"
+     ],
+     "match_score": 0.912
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Sergueiy Shoygou"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 327,
+    "timestamp": "2026-11-27T20:38:13.778375606Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists, which directly matches the SANCTIONS_SCREENING_MATCH_GENERAL intent. The Cachet Sanctions miner has an endpoint /screen that serves this intent and accepts a 'name' parameter in the request body, which is provided in the user's query.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x46ac3d8cd6a2ddbd926d2e9b3c8f39facd1f07544a8e9b8ca6231ff23374b5b0"
+   },
+   "receipt": {
+    "receipt_hash": "0xda7ec72f78fb147483aa54663ea7e6dbf895988110716b42b52f1ac03c7aa0a1",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795811904
+   }
+  },
+  {
+   "n": 11,
+   "query": "Alexandr Lukashenco",
+   "time": "2026-11-27T20:38:24.482Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Alexandr Lukashenco"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 10180,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Alexandr Lukashenco",
+     "matched": true,
+     "matches": [
+      "Alyaksandr Ryhorovich LUKASHENKA (listed alias: Alexandr Grigorievich LUKASHENKO) | OFAC SDN entry 9760 | programme BELARUS | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=9760",
+      "Alexander Ryhorovich Lukashenko | UK Sanctions List entry BEL0045 | programme The Republic of Belarus (Sanctions) (EU Exit) Regulations 2019 | https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "Alexander Ryhoravich LUKASHENKO | UK Sanctions List entry GHR0050 | programme The Global Human Rights Sanctions Regulations 2020 | https://www.gov.uk/government/publications/the-uk-sanctions-list"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "UK Sanctions List (2026-11-26)"
+     ],
+     "match_score": 0.928889
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Alexandr Lukashenco"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 327,
+    "timestamp": "2026-11-27T20:38:27.380480763Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists, which directly matches the description of the /screen endpoint for the SANCTIONS_SCREENING_MATCH_GENERAL intent. The 'name' parameter is populated with the provided value 'Alexandr Lukashenco'.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x3e2a4902f8a7ae9bfd04952fbf59ab14421ff6dc8b274529f27d7ff2352deb5e"
+   },
+   "receipt": {
+    "receipt_hash": "0x3c25e62dfc3c295dadbdbddd549fcf9219f9932275d904b9d5629c12907bd606",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795811916
+   }
+  },
+  {
+   "n": 12,
+   "query": "Deripaska Oleg Vladimirovitch",
+   "time": "2026-11-27T20:38:36.570Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Deripaska Oleg Vladimirovitch"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 11751,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Deripaska Oleg Vladimirovitch",
+     "matched": true,
+     "matches": [
+      "Oleg Vladimirovich DERIPASKA | OFAC SDN entry 24283 | programme UKRAINE-EO13661, UKRAINE-EO13662 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=24283",
+      "Oleg Vladimirovich DERIPASKA | UK Sanctions List entry RUS0269 | programme The Russia (Sanctions) (EU Exit) Regulations 2019 | https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "Олег Владимирович ДЕРИПАСКА (listed alias: Oleg Vladimirovich DERIPASKA) | EU Financial Sanctions entry EU.7890.86 | programme UKR | https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402455"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)"
+     ],
+     "match_score": 0.942963
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Deripaska Oleg Vladimirovitch"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 325,
+    "timestamp": "2026-11-27T20:38:39.437352925Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a person's name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists 'SANCTIONS_SCREENING_MATCH_GENERAL' as one of its supported intents. The 'name' parameter is required for this endpoint, and the provided value 'Deripaska Oleg Vladimirovitch' fits the description.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0xf59401e286066c578950d6efb0c1397c53405adf1442647a1fdb971430719d9f"
+   },
+   "receipt": {
+    "receipt_hash": "0xde398b13c9624a813b8cfc63ac9f495da4ac9c848d14d9c19752751484119599",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795811930
+   }
+  },
+  {
+   "n": 13,
+   "query": "Viktor Medvedtchouk",
+   "time": "2026-11-27T20:38:50.320Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Viktor Medvedtchouk"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 15631,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Viktor Medvedtchouk",
+     "matched": true,
+     "matches": [
+      "Viktor MEDVEDCHUK | OFAC SDN entry 16663 | programme UKRAINE-EO13660 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=16663",
+      "Viktor Volodymyrovich MEDVEDCHUK | UK Sanctions List entry RUS1331 | programme The Russia (Sanctions) (EU Exit) Regulations 2019 | https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "Viktor Volodymyrovyts MEDVEDTSU (listed alias: Viktor Volodymyrovych MEDVEDCHUK) | EU Financial Sanctions entry EU.11633.77 | programme UKR | https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401493",
+      "Віктор Володимирович МЕДВЕДЧУК (listed alias: Viktor Volodymyrovych MEDVEDCHUK) | EU Financial Sanctions entry EU.13140.77 | programme RUSDA | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202500965"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)"
+     ],
+     "match_score": 0.928889
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Viktor Medvedtchouk"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 330,
+    "timestamp": "2026-11-27T20:38:53.756227713Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a person against sanctions lists. The Cachet Sanctions miner's /screen endpoint is designed for this purpose and explicitly lists SANCTIONS_SCREENING_MATCH_GENERAL as a supported intent. The 'name' parameter is required for this endpoint and is provided in the user's request.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x0212f4bd224b24c125c06d5c614740fdede958a59f130c8a4ee980eee2e020a7"
+   },
+   "receipt": {
+    "receipt_hash": "0x8f012450532741635cb9110f26d111380e5a843939ef49d0f7d890bc192750e7",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795811948
+   }
+  },
+  {
+   "n": 14,
+   "query": "Boko Haraam",
+   "time": "2026-11-27T20:39:08.499Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Boko Haraam"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 15090,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Boko Haraam",
+     "matched": true,
+     "matches": [
+      "BOKO HARAM | OFAC SDN entry 16363 | programme FTO, SDGT | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=16363",
+      "JAMA'ATU AHLIS SUNNA LIDDA'AWATI WAL-JIHAD (listed alias: Boko Haram) | UK Sanctions List entry AQD0055 | programme Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019 | https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "Jama'atu Ahlis Sunna Lidda'Awati Wal-Jihad (listed alias: Boko Haram) | EU Financial Sanctions entry EU.2805.29 | programme TAQA | http://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L:2014:160:FULL&from=EN",
+      "JAMA'ATU AHLIS SUNNA LIDDA'AWATI WAL-JIHAD (listed alias: Boko Haram) | UN Security Council Consolidated List entry QDe.138 | programme Al-Qaida | https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)",
+      "UN Security Council Consolidated List (2026-11-27)"
+     ],
+     "match_score": 0.931
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Boko Haraam"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 322,
+    "timestamp": "2026-11-27T20:39:12.104842051Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is described as \"Check whether a person, organisation or crypto wallet address is on a sanctions list\" and explicitly lists SANCTIONS_SCREENING_MATCH_GENERAL as one of its intents. The 'name' parameter is required for this endpoint, and the user provided 'Boko Haraam' as the name to screen.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x0a3f32f5949f88abd31d15727fb7ece4ba61a0e8db94ff6709b90a32f2490f67"
+   },
+   "receipt": {
+    "receipt_hash": "0x39ec9e61149ce4558ac1aab644683cc1c7e9b49c1b29a9a62910a948c1e65a51",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795811966
+   }
+  },
+  {
+   "n": 15,
+   "query": "Garantecs Europe",
+   "time": "2026-11-27T20:39:26.309Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Garantecs Europe"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 6257,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Garantecs Europe",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "US Consolidated Screening List (2026-11-26)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)",
+      "UN Security Council Consolidated List (2026-11-27)"
+     ],
+     "match_score": 0
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Garantecs Europe"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 322,
+    "timestamp": "2026-11-27T20:39:29.084012355Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists, which directly matches the SANCTIONS_SCREENING_MATCH_GENERAL intent. The Cachet Sanctions miner has an endpoint '/screen' that serves this intent and accepts a 'name' parameter in the request body, which is provided in the user's query.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x73e53011da254821add7071049a6f4493f58efe58cd9a63ad31adc2743715c1c"
+   },
+   "receipt": {
+    "receipt_hash": "0xa9b332a58bf6667a17e4df004ef8c29759387f13931c445f38044464f52ef8ea",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795811974
+   }
+  },
+  {
+   "n": 16,
+   "query": "Hikvision",
+   "time": "2026-11-27T20:39:34.330Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Hikvision"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 13214,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Hikvision",
+     "matched": true,
+     "matches": [
+      "Hangzhou Hikvision Digital Technology Co., Ltd. (listed alias: Hikvision) | Non-SDN Chinese Military-Industrial Complex Companies List (CMIC) entry 30946 | programme CMIC-EO13959 | https://sanctionslist.ofac.treas.gov/Home/ConsolidatedList",
+      "Hangzhou Hikvision Digital Technology Co., Ltd. (listed alias: Hikvision) | Entity List (EL) entry baeda3c7c7616912e3177c808c97fd9f812d135e638e380d8a51156d | programme not stated | https://www.bis.gov/regulations/ear/744#supplement-4-744"
+     ],
+     "lists": [
+      "Non-SDN Chinese Military-Industrial Complex Companies List (CMIC) - Treasury Department (2026-11-26)",
+      "Entity List (EL) - Bureau of Industry and Security (2026-11-26)"
+     ],
+     "match_score": 0.98
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Hikvision"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 321,
+    "timestamp": "2026-11-27T20:39:37.101391489Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint /screen that is described as \"Check whether a person, organisation or crypto wallet address is on a sanctions list\" and explicitly lists SANCTIONS_SCREENING_MATCH_GENERAL as one of its intents. The provided parameter 'name' directly maps to the required 'name' field in the request body for this endpoint.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x7a177a6bc994c96048759f5156fdb34d644fd4f2b3fb608c0bd9da3860887886"
+   },
+   "receipt": {
+    "receipt_hash": "0xc1a136f6e7b7c88370d6deb1db9a1fdc6e5c9f4575dbd3f9ace1291f3f09bb22",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795811989
+   }
+  },
+  {
+   "n": 17,
+   "query": "Huawei Technologies Co., Ltd.",
+   "time": "2026-11-27T20:39:49.440Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Huawei Technologies Co., Ltd."
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 24979,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Huawei Technologies Co., Ltd.",
+     "matched": true,
+     "matches": [
+      "HUAWEI TECHNOLOGIES CO., LTD. | Non-SDN Chinese Military-Industrial Complex Companies List (CMIC) entry 30947 | programme CMIC-EO13959 | https://sanctionslist.ofac.treas.gov/Home/ConsolidatedList",
+      "Huawei Technologies Co., Ltd. (Huawei) | Entity List (EL) entry d39cedb3c858f0854bb219b12b242575696b55fa06157d354692d967 | programme not stated | https://www.bis.gov/regulations/ear/744#supplement-4-744",
+      "Huawei Technologies Co., Ltd. | Entity List (EL) entry 03af7d6df1cb349107d67791c92fcfba4422eda0c148aad1b730fc89 | programme not stated | https://www.bis.gov/regulations/ear/744#supplement-4-744",
+      "Huawei Technologies (Bolivia) S.R.L. | Entity List (EL) entry 85dd9610f2b90f3340cb0cbf02978bc1247425deb7a4c0cdfd70103d | programme not stated | https://www.bis.gov/regulations/ear/744#supplement-4-744",
+      "Huawei Technologies (Yangon) Co., Ltd., | Entity List (EL) entry 19554e825cbd68942ba4493de436e1cb8ea3aaadb04c36a451d042e0 | programme not stated | https://www.bis.gov/regulations/ear/744#supplement-4-744"
+     ],
+     "lists": [
+      "Non-SDN Chinese Military-Industrial Complex Companies List (CMIC) - Treasury Department (2026-11-26)",
+      "Entity List (EL) - Bureau of Industry and Security (2026-11-26)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Huawei Technologies Co., Ltd."
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 324,
+    "timestamp": "2026-11-27T20:39:53.190871545Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a company name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists 'SANCTIONS_SCREENING_MATCH_GENERAL' as one of its supported intents. The 'name' parameter in the request body is populated with the company name provided in the <PARAMS> section.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0xcf13e7cd8818dd37a55538f6d1a8070b017d9ec782f57e09c2edf529e474492d"
+   },
+   "receipt": {
+    "receipt_hash": "0xa31eec1426cec89aa88896409ae35878215b0799d6efd135b01828a5c784cbfa",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812017
+   }
+  },
+  {
+   "n": 18,
+   "query": "Kaspersky Lab",
+   "time": "2026-11-27T20:40:17.284Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Kaspersky Lab"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 7525,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Kaspersky Lab",
+     "matched": true,
+     "matches": [
+      "AO Kaspersky Lab | Entity List (EL) entry 88a5a8ac99fb224dc40025c5c2abb25919f56d25bd1f0c766af312b1 | programme not stated | https://www.bis.gov/regulations/ear/744#supplement-4-744"
+     ],
+     "lists": [
+      "Entity List (EL) - Bureau of Industry and Security (2026-11-26)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Kaspersky Lab"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 326,
+    "timestamp": "2026-11-27T20:40:20.605884813Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists, which directly matches the SANCTIONS_SCREENING_MATCH_GENERAL intent. The Cachet Sanctions miner has an endpoint '/screen' that serves this intent and accepts a 'name' parameter in the request body, which is provided in the user's input.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x13ac0ec66ac817aa1446f69c4cd84db00995f64c19186c1868e2dfc461e1aefc"
+   },
+   "receipt": {
+    "receipt_hash": "0xb010d227fabaf26d6e2763eb724b248b16d186e3033412dbcdb209cbc4c00805",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812027
+   }
+  },
+  {
+   "n": 19,
+   "query": "Inspur Group Co., Ltd.",
+   "time": "2026-11-27T20:40:27.253Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Inspur Group Co., Ltd."
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 15150,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Inspur Group Co., Ltd.",
+     "matched": true,
+     "matches": [
+      "INSPUR GROUP CO., LTD. | Non-SDN Chinese Military-Industrial Complex Companies List (CMIC) entry 30949 | programme CMIC-EO13959 | https://sanctionslist.ofac.treas.gov/Home/ConsolidatedList",
+      "Inspur Group Co., Ltd. | Entity List (EL) entry ba5ed0d72ffac78ee9d00fae7cfb825f02d98acf5535fe8034fb54e9 | programme not stated | https://www.bis.gov/regulations/ear/744#supplement-4-744"
+     ],
+     "lists": [
+      "Non-SDN Chinese Military-Industrial Complex Companies List (CMIC) - Treasury Department (2026-11-26)",
+      "Entity List (EL) - Bureau of Industry and Security (2026-11-26)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Inspur Group Co., Ltd."
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 326,
+    "timestamp": "2026-11-27T20:40:30.88165684Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The Cachet Sanctions miner's /screen endpoint is designed for the SANCTIONS_SCREENING_MATCH_GENERAL intent. The provided question asks to screen a company name, which directly maps to the 'name' parameter required by this endpoint. The value 'Inspur Group Co., Ltd.' is used for the 'name' field as specified in the <PARAMS>.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x967895609e57f89122d38342b8458ff30f5710060fdd59a15701189de24a4240"
+   },
+   "receipt": {
+    "receipt_hash": "0xeb1fff72807aaaa384a15fb9523c4521a43d36b4667f8b7bfe294a4199a74bec",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812045
+   }
+  },
+  {
+   "n": 20,
+   "query": "Semiconductor Manufacturing International Corporation",
+   "time": "2026-11-27T20:40:45.032Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Semiconductor Manufacturing International Corporation"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 24693,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Semiconductor Manufacturing International Corporation",
+     "matched": true,
+     "matches": [
+      "Semiconductor Manufacturing International Corporation | Non-SDN Chinese Military-Industrial Complex Companies List (CMIC) entry 30951 | programme CMIC-EO13959 | https://sanctionslist.ofac.treas.gov/Home/ConsolidatedList",
+      "Semiconductor Manufacturing International (Beijing) Corporation | Entity List (EL) entry aee4338b3a4a41efbb8c74e4312674e48e6725d0c0f3ee365891a827 | programme not stated | https://www.bis.gov/regulations/ear/744#supplement-4-744",
+      "Semiconductor Manufacturing International (Shenzhen) Corporation | Entity List (EL) entry 6f6b2b8f4d847a1e7ba0724b3b1f3b0d425929597260f89247f550d5 | programme not stated | https://www.bis.gov/regulations/ear/744#supplement-4-744",
+      "Semiconductor Manufacturing International (Tianjin) Corporation | Entity List (EL) entry 39edf0341276d06d977c9a8a08480b956b5df25c67031f539998a5d7 | programme not stated | https://www.bis.gov/regulations/ear/744#supplement-4-744",
+      "Semiconductor Manufacturing International Corporation (SMIC) | Entity List (EL) entry f25ce386ffdf11f0f460392c91b96ee78141109820d76d71fd64f982 | programme not stated | https://www.bis.gov/regulations/ear/744#supplement-4-744"
+     ],
+     "lists": [
+      "Non-SDN Chinese Military-Industrial Complex Companies List (CMIC) - Treasury Department (2026-11-26)",
+      "Entity List (EL) - Bureau of Industry and Security (2026-11-26)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Semiconductor Manufacturing International Corporation"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 326,
+    "timestamp": "2026-11-27T20:40:47.773151991Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a company name against sanctions lists. The Cachet Sanctions miner has an endpoint /screen that is designed for SANCTIONS_SCREENING_MATCH_GENERAL intent and accepts a 'name' parameter for the entity to be screened. The provided parameter 'name' directly maps to this requirement.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x2e500d1429104a3818e8b625a6c2c706f18b1a4484cee01f2de43a738e5b1ca3"
+   },
+   "receipt": {
+    "receipt_hash": "0x10a7586e2153ba6db7021df133a2fc25a656529d569c769f7176a7b1afb010a9",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812071
+   }
+  },
+  {
+   "n": 21,
+   "query": "Zeljka Cvijanovic",
+   "time": "2026-11-27T20:41:11.575Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Zeljka Cvijanovic"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 6487,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Zeljka Cvijanovic",
+     "matched": true,
+     "matches": [
+      "Zeljka Cvijanovic | UK Sanctions List entry BIH0001 | programme The Bosnia and Herzegovina (Sanctions) (EU Exit) Regulations 2020 | https://www.gov.uk/government/publications/the-uk-sanctions-list"
+     ],
+     "lists": [
+      "UK Sanctions List (2026-11-26)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Zeljka Cvijanovic"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 327,
+    "timestamp": "2026-11-27T20:41:15.022464972Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a person against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is described as \"Check whether a person, organisation or crypto wallet address is on a sanctions list\" and explicitly lists SANCTIONS_SCREENING_MATCH_GENERAL as one of its intents. The provided parameter 'name' directly maps to the 'name' field required by this endpoint.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x312dc9cb69e83215b82da900fa7df6e484371484276419009fd564d09b1189cb"
+   },
+   "receipt": {
+    "receipt_hash": "0x0b6798e3fe2d8eeebac54de714e3feb65545209f6c0a74b220d85e5be5a7df04",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812080
+   }
+  },
+  {
+   "n": 22,
+   "query": "Ferdinand Ilunga Luyoyo",
+   "time": "2026-11-27T20:41:20.623Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Ferdinand Ilunga Luyoyo"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 8263,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Ferdinand Ilunga Luyoyo",
+     "matched": true,
+     "matches": [
+      "Ferdinand Ilunga Luyoyo | UK Sanctions List entry DRC0003 | programme The Democratic Republic of the Congo (Sanctions) (EU Exit) Regulations 2019 | https://www.gov.uk/government/publications/the-uk-sanctions-list"
+     ],
+     "lists": [
+      "UK Sanctions List (2026-11-26)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Ferdinand Ilunga Luyoyo"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 323,
+    "timestamp": "2026-11-27T20:41:23.411347285Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists, which directly matches the functionality of the /screen endpoint for the SANCTIONS_SCREENING_MATCH_GENERAL intent. The 'name' parameter is populated with the provided name from the user's request.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x18d7b4c75614925829f5e0487de9a63bb942d7fe102da0bba2a6723d9385e10a"
+   },
+   "receipt": {
+    "receipt_hash": "0x52538c7805ad9b81bfb547a88cccb491e705896c3b97fa5181d23d4deaf5b14e",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812090
+   }
+  },
+  {
+   "n": 23,
+   "query": "Noam Federman",
+   "time": "2026-11-27T20:41:30.781Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Noam Federman"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 4260,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Noam Federman",
+     "matched": true,
+     "matches": [
+      "Noam Federman | UK Sanctions List entry GHR0127 | programme The Global Human Rights Sanctions Regulations 2020 | https://www.gov.uk/government/publications/the-uk-sanctions-list"
+     ],
+     "lists": [
+      "UK Sanctions List (2026-11-26)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Noam Federman"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 324,
+    "timestamp": "2026-11-27T20:41:33.807337766Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for SANCTIONS_SCREENING_MATCH_GENERAL intent and accepts a 'name' parameter for the entity to be screened.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x7d6ee296431d52994a9213957c57cf554c991092744d118900463fdb25573613"
+   },
+   "receipt": {
+    "receipt_hash": "0x515fe3a8d825579a55b8753428bf485db533d3e3efecbecacd9aaa2273c398fc",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812097
+   }
+  },
+  {
+   "n": 24,
+   "query": "Nikolay Aleksandrovich Korchagin",
+   "time": "2026-11-27T20:41:37.067Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Nikolay Aleksandrovich Korchagin"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 9677,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Nikolay Aleksandrovich Korchagin",
+     "matched": true,
+     "matches": [
+      "Nikolay Aleksandrovich KORCHAGIN | UK Sanctions List entry CYB0083 | programme The Cyber (Sanctions) (EU Exit) Regulations 2020 | https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "Николаи Александрович Корчагин (listed alias: Nikolay Alexandrovich KORCHAGIN) | EU Financial Sanctions entry EU.12672.39 | programme CYB | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202500173"
+     ],
+     "lists": [
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Nikolay Aleksandrovich Korchagin"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 327,
+    "timestamp": "2026-11-27T20:41:40.996488094Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a person's name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is described as \"Check whether a person, organisation or crypto wallet address is on a sanctions list\" and explicitly lists SANCTIONS_SCREENING_MATCH_GENERAL as a supported intent. The provided parameter 'name' directly maps to the required 'name' field in the request body for this endpoint.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x4dd288ee863d7329115d3dca96f78d4a434046b9ed5925f8c88d8a22fa7dd30e"
+   },
+   "receipt": {
+    "receipt_hash": "0x4f33d1bcdbfd05b7baeab992cfb332dc7ac8ec3de758eb51fb8df0b8ec8de174",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812109
+   }
+  },
+  {
+   "n": 25,
+   "query": "Ghazoua Bouaouina",
+   "time": "2026-11-27T20:41:49.764Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Ghazoua Bouaouina"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 6893,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Ghazoua Bouaouina",
+     "matched": true,
+     "matches": [
+      "Ghazoua Bent Hamed Ben Taher BOUAOUINA | EU Financial Sanctions entry EU.3396.82 | programme TUN | https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202600238"
+     ],
+     "lists": [
+      "EU Financial Sanctions (2026-11-26)"
+     ],
+     "match_score": 0.93
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Ghazoua Bouaouina"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 323,
+    "timestamp": "2026-11-27T20:41:52.685078225Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists 'SANCTIONS_SCREENING_MATCH_GENERAL' as one of its supported intents. The 'name' parameter is required for this endpoint, and the provided parameter 'name' from the user's request fits this requirement.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0xd774a41fb6aabe5c108f9228f446d0ab3e325f49f66a22523db62d516b9840fe"
+   },
+   "receipt": {
+    "receipt_hash": "0xc36eba8fbc46fa4a1a3c3293c9f95db92a2c74870ea6472322f3644396e8e295",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812118
+   }
+  },
+  {
+   "n": 26,
+   "query": "Mehrdad Akhlaghi-Ketabachi",
+   "time": "2026-11-27T20:41:58.695Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Mehrdad Akhlaghi-Ketabachi"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 16996,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Mehrdad Akhlaghi-Ketabachi",
+     "matched": true,
+     "matches": [
+      "Mehrdad AKHLAGHI-KETABACHI | EU Financial Sanctions entry EU.3879.91 | programme IRN | https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202302196",
+      "Mehrdada Akhlaghi KETABACHI | OFAC SDN entry 10857 | programme NPWMD, IFSR, IRAN-CON-ARMS-EO | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=10857",
+      "MEHRDADA AKHLAGHI KETABACHI | UK Sanctions List entry INU0283 | programme The Iran (Sanctions) (Nuclear) (EU Exit) Regulations 2019 | https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "Mehrdada Akhlaghi Ketabachi | EU Financial Sanctions entry EU.13694.60 | programme IRN | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202501982",
+      "MEHRDADA AKHLAGHI KETABACHI | UN Security Council Consolidated List entry IRi.020 | programme Iran | https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list"
+     ],
+     "lists": [
+      "EU Financial Sanctions (2026-11-26)",
+      "OFAC SDN (2026-11-23)",
+      "UK Sanctions List (2026-11-26)",
+      "UN Security Council Consolidated List (2026-11-27)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Mehrdad Akhlaghi-Ketabachi"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 326,
+    "timestamp": "2026-11-27T20:42:01.613797715Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint /screen that is described as \"Check whether a person, organisation or crypto wallet address is on a sanctions list\" and explicitly lists SANCTIONS_SCREENING_MATCH_GENERAL as one of its intents. The request provides the 'name' parameter which directly maps to the required 'name' field in the miner's request body.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x4554545926968b7b2b73d35b2779bac5b80cd625738167147fb210530e263132"
+   },
+   "receipt": {
+    "receipt_hash": "0x87afd8b69852851e2d1b75d2516eea308d3fe19b67dc4d24c9cfe529142e9c49",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812137
+   }
+  },
+  {
+   "n": 27,
+   "query": "Myint Oo",
+   "time": "2026-11-27T20:42:17.737Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Myint Oo"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 6860,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Myint Oo",
+     "matched": true,
+     "matches": [
+      "U Myint Oo (listed alias: Myint Oo) | EU Financial Sanctions entry EU.6927.26 | programme MMR | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.L_.2022.040.01.0010.01.ENG&toc=OJ%3AL%3A2022%3A040%3ATOC"
+     ],
+     "lists": [
+      "EU Financial Sanctions (2026-11-26)"
+     ],
+     "match_score": 0.98
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Myint Oo"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 320,
+    "timestamp": "2026-11-27T20:42:21.516359763Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists 'SANCTIONS_SCREENING_MATCH_GENERAL' as one of its supported intents. The 'name' parameter is required for this endpoint, and the user provided 'Myint Oo' as the name to screen.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x27671e44574f44afe532023985741c0defc490996954e622602ad54825e3319b"
+   },
+   "receipt": {
+    "receipt_hash": "0x185328911cb79785847f60a80c31f89c5d30f253eab9ea0e34c816660cfc0451",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812147
+   }
+  },
+  {
+   "n": 28,
+   "query": "Gennady Yurevich Semigin",
+   "time": "2026-11-27T20:42:27.519Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Gennady Yurevich Semigin"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 11646,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Gennady Yurevich Semigin",
+     "matched": true,
+     "matches": [
+      "Gennadij Jurjevitj SEMIGIN (listed alias: Gennady Yurevich SEMIGIN) | EU Financial Sanctions entry EU.7102.9 | programme UKR | https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32022R1529",
+      "Gennady Yuryevich SEMIGIN | OFAC SDN entry 35453 | programme RUSSIA-EO14024 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=35453",
+      "Gennady Yurievich SEMIGIN | UK Sanctions List entry RUS0637 | programme The Russia (Sanctions) (EU Exit) Regulations 2019 | https://www.gov.uk/government/publications/the-uk-sanctions-list"
+     ],
+     "lists": [
+      "EU Financial Sanctions (2026-11-26)",
+      "OFAC SDN (2026-11-23)",
+      "UK Sanctions List (2026-11-26)"
+     ],
+     "match_score": 0.98
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Gennady Yurevich Semigin"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 328,
+    "timestamp": "2026-11-27T20:42:31.034468296Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a person's name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists 'SANCTIONS_SCREENING_MATCH_GENERAL' as one of its supported intents. The 'name' parameter is required for this endpoint, and the provided parameter 'Gennady Yurevich Semigin' fits this requirement.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0xcb6217bc93c9d512be1ddf6312f7449cd525207f2f485b138b71f7607247d668"
+   },
+   "receipt": {
+    "receipt_hash": "0x2b4c6c10ff0b9de6a7911fe73de637f6ed029f18f61a727b25d37a51a6166e10",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812161
+   }
+  },
+  {
+   "n": 29,
+   "query": "Al-Shabaab",
+   "time": "2026-11-27T20:42:41.796Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Al-Shabaab"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 15882,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Al-Shabaab",
+     "matched": true,
+     "matches": [
+      "AL-SHABAAB | OFAC SDN entry 10761 | programme FTO, SDGT, SOMALIA | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=10761",
+      "AL-SHABAAB | UK Sanctions List entry SOM0001 | programme The Somalia (Sanctions) (EU Exit) Regulations 2020 | https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "AL-SHABAAB | UN Security Council Consolidated List entry SOe.001 | programme Somalia | https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list",
+      "Al-Shabaab Al-Islaam (listed alias: Al-Shabaab) | EU Financial Sanctions entry EU.3600.81 | programme SOM | http://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32017R0395&from=EN",
+      "Ahlu Sunna wa Jamaah (listed alias: Al-Shabaab) | EU Financial Sanctions entry EU.10014.96 | programme EUAQ | https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R0845"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "UK Sanctions List (2026-11-26)",
+      "UN Security Council Consolidated List (2026-11-27)",
+      "EU Financial Sanctions (2026-11-26)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Al-Shabaab"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 330,
+    "timestamp": "2026-11-27T20:42:44.815243567Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists 'SANCTIONS_SCREENING_MATCH_GENERAL' as one of its supported intents. The 'name' parameter is required for this endpoint, and the provided value 'Al-Shabaab' fits the description.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x3293a5f936e23a2b35f99018559a3b5e11469d577add60b2138102b757153f08"
+   },
+   "receipt": {
+    "receipt_hash": "0xa2e8f6bb8b2a44d3c154a9cf90abbfaa23cfb425406137b0b59852ffdbfe6373",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812179
+   }
+  },
+  {
+   "n": 30,
+   "query": "Kim Jong Sik",
+   "time": "2026-11-27T20:42:59.708Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Kim Jong Sik"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 14691,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Kim Jong Sik",
+     "matched": true,
+     "matches": [
+      "KIM JONG SIK | UK Sanctions List entry DPR0227 | programme The Democratic People's Republic of Korea (Sanctions) (EU Exit) Regulations 2019 | https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "KIM JONG SIK | UN Security Council Consolidated List entry KPi.066 | programme DPRK | https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list",
+      "Jong Sik KIM | OFAC SDN entry 23214 | programme DPRK2 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=23214",
+      "JONG SIK KIM | EU Financial Sanctions entry EU.4091.72 | programme PRK | http://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32018R0012&from=EN"
+     ],
+     "lists": [
+      "UK Sanctions List (2026-11-26)",
+      "UN Security Council Consolidated List (2026-11-27)",
+      "OFAC SDN (2026-11-23)",
+      "EU Financial Sanctions (2026-11-26)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Kim Jong Sik"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 323,
+    "timestamp": "2026-11-27T20:43:03.375353846Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists, which directly matches the SANCTIONS_SCREENING_MATCH_GENERAL intent. The Cachet Sanctions miner has an endpoint '/screen' that serves this intent and accepts a 'name' parameter, which is provided in the user's request.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0xaf6ab3514f577d56d945279a0cf489d68461c0c5b5e2dfd2ff584b2772859874"
+   },
+   "receipt": {
+    "receipt_hash": "0x0b63568db9c155dab92dc6b815d9a4c2496f56166b46879c564118f079940827",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812197
+   }
+  },
+  {
+   "n": 31,
+   "query": "Eric Badege",
+   "time": "2026-11-27T20:43:17.198Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Eric Badege"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 16367,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Eric Badege",
+     "matched": true,
+     "matches": [
+      "Eric BADEGE | OFAC SDN entry 15718 | programme DRCONGO | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=15718",
+      "ERIC BADEGE | UK Sanctions List entry DRC0028 | programme The Democratic Republic of the Congo (Sanctions) (EU Exit) Regulations 2019 | https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "Eric Badege | EU Financial Sanctions entry EU.3606.65 | programme COD | http://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32017R0396&from=EN",
+      "ERIC BADEGE | UN Security Council Consolidated List entry CDi.001 | programme DRC | https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)",
+      "UN Security Council Consolidated List (2026-11-27)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Eric Badege"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 322,
+    "timestamp": "2026-11-27T20:43:20.064897698Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint /screen that is described as \"Check whether a person, organisation or crypto wallet address is on a sanctions list\" and explicitly lists SANCTIONS_SCREENING_MATCH_GENERAL as one of its intents. The provided parameter 'name' directly maps to the 'name' field required by this endpoint.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x5ecdbce0aef473b0bb5d96f2dcc446161267225023090e138c947886c2e790e7"
+   },
+   "receipt": {
+    "receipt_hash": "0x5ef8f15dffb4bd3cb36cd4ad590f04b94afb2b2d4c7e27137230e1dabcbf54e8",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812215
+   }
+  },
+  {
+   "n": 32,
+   "query": "0x252a8bd2319d8a555b872990601221b3a2053bce",
+   "time": "2026-11-27T20:43:35.565Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "0x252a8bd2319d8a555b872990601221b3a2053bce"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 5627,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "0x252a8bd2319d8a555b872990601221b3a2053bce",
+     "matched": true,
+     "matches": [
+      "Behzad MESRI | OFAC SDN entry 24003 | programme CYBER2, HRIT-IR | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=24003"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "0x252a8bd2319d8a555b872990601221b3a2053bce"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 320,
+    "timestamp": "2026-11-27T20:43:39.275152132Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a crypto wallet address against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is described as \"Check whether a person, organisation or crypto wallet address is on a sanctions list\" and explicitly lists SANCTIONS_SCREENING_MATCH_GENERAL as one of its intents. The provided parameter 'name' directly maps to the required 'name' field in the miner's request body for this endpoint.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0xe7a3cdfdf8d9569f55dbb81997baf6d5392fccfc5679af57341b74b6375da3b0"
+   },
+   "receipt": {
+    "receipt_hash": "0x5dfc7caf96d4d4893cf000d2b1b68bd06deab081576fb960b130f8559794c7a7",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812223
+   }
+  },
+  {
+   "n": 33,
+   "query": "12QtD5BFwRsdNsAZY76UVE1xyCGNTojH9h",
+   "time": "2026-11-27T20:43:44.142Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "12QtD5BFwRsdNsAZY76UVE1xyCGNTojH9h"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 4745,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "12QtD5BFwRsdNsAZY76UVE1xyCGNTojH9h",
+     "matched": true,
+     "matches": [
+      "Xiaobing YAN | OFAC SDN entry 25308 | programme SDNTK | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=25308"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "12QtD5BFwRsdNsAZY76UVE1xyCGNTojH9h"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 320,
+    "timestamp": "2026-11-27T20:43:46.92002288Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a crypto wallet address against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that explicitly supports the SANCTIONS_SCREENING_MATCH_GENERAL intent and accepts a 'name' parameter which can be a wallet address. The provided parameter 'name' directly maps to this requirement.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x78437a0f8384ac4e7494294811582101da2bbda5de597210881bf36b79c577df"
+   },
+   "receipt": {
+    "receipt_hash": "0xc1fc5bd3e824c8f284c072f9819138804343cfc4ae63da125a5341e92f0b302b",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812230
+   }
+  },
+  {
+   "n": 34,
+   "query": "TNiq9AXBp9EjUqhDhrwrfvAA8U3GUQZH81",
+   "time": "2026-11-27T20:43:50.790Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "TNiq9AXBp9EjUqhDhrwrfvAA8U3GUQZH81"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 6141,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "TNiq9AXBp9EjUqhDhrwrfvAA8U3GUQZH81",
+     "matched": true,
+     "matches": [
+      "BANK MARKAZI JOMHOURI ISLAMI IRAN | OFAC SDN entry 4632 | programme IRAN, IFSR, IRGC, SDGT | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=4632"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "TNiq9AXBp9EjUqhDhrwrfvAA8U3GUQZH81"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 321,
+    "timestamp": "2026-11-27T20:43:54.12037614Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint /screen that is designed for SANCTIONS_SCREENING_MATCH_GENERAL intent and accepts a 'name' parameter for the entity to be screened. The provided parameter 'name' directly maps to this requirement.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x9a3f2857ea17948220a53d2cfe08d046da8306c34cc15b17302a3cfb02244c06"
+   },
+   "receipt": {
+    "receipt_hash": "0xd68bcf452e0477928c7b591a99bfb62ad99ccb6fe4ab6dc5ed245183b7746c15",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812239
+   }
+  },
+  {
+   "n": 35,
+   "query": "44dZUJ7w1T3fKAvFW8XyXUVoAGSbFvXef2wcbnsjNKGWYorpLJBjth5VKSFhLGkpYKJb2J341tdZHBnbpv72WL7e8zuxfR2",
+   "time": "2026-11-27T20:43:59.505Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "44dZUJ7w1T3fKAvFW8XyXUVoAGSbFvXef2wcbnsjNKGWYorpLJBjth5VKSFhLGkpYKJb2J341tdZHBnbpv72WL7e8zuxfR2"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 8834,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "44dZUJ7w1T3fKAvFW8XyXUVoAGSbFvXef2wcbnsjNKGWYorpLJBjth5VKSFhLGkpYKJb2J341tdZHBnbpv72WL7e8zuxfR2",
+     "matched": true,
+     "matches": [
+      "ISIL KHORASAN | OFAC SDN entry 18647 | programme FTO, SDGT | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=18647"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "44dZUJ7w1T3fKAvFW8XyXUVoAGSbFvXef2wcbnsjNKGWYorpLJBjth5VKSFhLGkpYKJb2J341tdZHBnbpv72WL7e8zuxfR2"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 319,
+    "timestamp": "2026-11-27T20:44:02.581489482Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is described as \"Check whether a person, organisation or crypto wallet address is on a sanctions list\" and explicitly lists 'SANCTIONS_SCREENING_MATCH_GENERAL' as one of its intents. The provided parameter 'name' directly maps to the required 'name' field in the miner's request body.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0xd1fe9c3367a7ab541951b9a9fcf99e06012617dbb6f799ba65824d69adcf881f"
+   },
+   "receipt": {
+    "receipt_hash": "0x4a46a3fa735df3f51bb388908c9bbc52b190a668ca64821cceb7159e05adb0bd",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812250
+   }
+  },
+  {
+   "n": 36,
+   "query": "TA3941uFAvmVibSkQ6fMJXxmaSNovX86mz",
+   "time": "2026-11-27T20:44:10.660Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "TA3941uFAvmVibSkQ6fMJXxmaSNovX86mz"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 5159,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "TA3941uFAvmVibSkQ6fMJXxmaSNovX86mz",
+     "matched": true,
+     "matches": [
+      "CHEIL CREDIT BANK | OFAC SDN entry 22985 | programme DPRK4 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=22985"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "TA3941uFAvmVibSkQ6fMJXxmaSNovX86mz"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 320,
+    "timestamp": "2026-11-27T20:44:14.656659199Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a crypto wallet address against sanctions lists. The Cachet Sanctions miner's /screen endpoint is designed for this purpose, as indicated by its description which states it handles \"organisation name, or wallet address\" and its intent mapping which includes SANCTIONS_SCREENING_MATCH_GENERAL. The provided parameter 'name' directly maps to the required 'name' field in the endpoint's request body.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0xe9a08345f4180c16f49dadb2f45218dd056ccb135427700a7f97a1f930654632"
+   },
+   "receipt": {
+    "receipt_hash": "0x4040f24e5af71987ece9e959cb55fa3e475f1da74f82be178ec6158c8a5c17bf",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812258
+   }
+  },
+  {
+   "n": 37,
+   "query": "42RLPACwZPx3vYYmxSueqsogfynBDqXK298EDsNoyoHi",
+   "time": "2026-11-27T20:44:19.058Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "42RLPACwZPx3vYYmxSueqsogfynBDqXK298EDsNoyoHi"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 7545,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "42RLPACwZPx3vYYmxSueqsogfynBDqXK298EDsNoyoHi",
+     "matched": true,
+     "matches": [
+      "Rolan SOKOLOVSKI | OFAC SDN entry 56360 | programme ILLICIT-DRUGS-EO14059 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56360"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "42RLPACwZPx3vYYmxSueqsogfynBDqXK298EDsNoyoHi"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 319,
+    "timestamp": "2026-11-27T20:44:23.726293358Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint /screen that is designed for SANCTIONS_SCREENING_MATCH_GENERAL intent and accepts a 'name' parameter for the entity to be screened.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0xac230ed0e33fa5c2290b738a1bd1e1ef3bcebdb8a77a97fd3ae6d561bd7ccf6a"
+   },
+   "receipt": {
+    "receipt_hash": "0xf86c21191dbb4f5b66bd77fcd71bd256b66c83735c739afe6a2bcf1435e5e191",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812270
+   }
+  },
+  {
+   "n": 38,
+   "query": "LaizKtS5DUhPuP1nTQcc83MS7HwK6vk85z",
+   "time": "2026-11-27T20:44:30.520Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "LaizKtS5DUhPuP1nTQcc83MS7HwK6vk85z"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 4840,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "LaizKtS5DUhPuP1nTQcc83MS7HwK6vk85z",
+     "matched": true,
+     "matches": [
+      "Guanghua ZHENG | OFAC SDN entry 26323 | programme SDNTK | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=26323"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)"
+     ],
+     "match_score": 1
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "LaizKtS5DUhPuP1nTQcc83MS7HwK6vk85z"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 320,
+    "timestamp": "2026-11-27T20:44:33.410982272Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists SANCTIONS_SCREENING_MATCH_GENERAL as a supported intent. The 'name' parameter is required for this endpoint, and the provided value 'LaizKtS5DUhPuP1nTQcc83MS7HwK6vk85z' directly maps to it.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0xe277e283dd2e61af491d2665120aa63ad4a88866f5e219e6308424177a4c7354"
+   },
+   "receipt": {
+    "receipt_hash": "0xba68c4a4405b3ccc7398c5c589b3227514af4a758b6dca87e22fcaff1eb144bb",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812277
+   }
+  },
+  {
+   "n": 39,
+   "query": "Tornado Cash",
+   "time": "2026-11-27T20:44:37.504Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Tornado Cash"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 5676,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Tornado Cash",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "US Consolidated Screening List (2026-11-26)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)",
+      "UN Security Council Consolidated List (2026-11-27)"
+     ],
+     "match_score": 0
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Tornado Cash"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 321,
+    "timestamp": "2026-11-27T20:44:40.972141523Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen an entity for sanctions. The Cachet Sanctions miner has an endpoint '/screen' that is designed for SANCTIONS_SCREENING_MATCH_GENERAL intent. The 'name' parameter is required for this endpoint, and the user provided 'Tornado Cash' as the name to screen.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0xd30858e1982e51adf15275098ba001f6f134b9e69459f8d7258c72f4975b3136"
+   },
+   "receipt": {
+    "receipt_hash": "0xae747a2397bef1f0636be75543646b14ec38c23b18b8c87ef528c8382c3eb9e4",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812285
+   }
+  },
+  {
+   "n": 40,
+   "query": "0x722122dF12D4e14e13Ac3b6895a86e84145b6967",
+   "time": "2026-11-27T20:44:45.891Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "0x722122dF12D4e14e13Ac3b6895a86e84145b6967"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 8793,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "0x722122dF12D4e14e13Ac3b6895a86e84145b6967",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "US Consolidated Screening List (2026-11-26)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)",
+      "UN Security Council Consolidated List (2026-11-27)"
+     ],
+     "match_score": 0
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "0x722122dF12D4e14e13Ac3b6895a86e84145b6967"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 320,
+    "timestamp": "2026-11-27T20:44:49.812653399Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a crypto wallet address against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose, specifically serving the SANCTIONS_SCREENING_MATCH_GENERAL intent. The provided parameter 'name' directly maps to the required 'name' field in the miner's request body, which accepts a wallet address.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x68e5e01d527d40d23779ef0e26bd3176e6033bd0f322eb88e66fbded9740df41"
+   },
+   "receipt": {
+    "receipt_hash": "0xaf0a424d1131e9028aedbde1c76c84af7e79a03d9f92d784483e8167599e3f47",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812297
+   }
+  },
+  {
+   "n": 41,
+   "query": "Anas Hasan Khattab",
+   "time": "2026-11-27T20:44:57.735Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Anas Hasan Khattab"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 4846,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Anas Hasan Khattab",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "US Consolidated Screening List (2026-11-26)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)",
+      "UN Security Council Consolidated List (2026-11-27)"
+     ],
+     "match_score": 0
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Anas Hasan Khattab"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 326,
+    "timestamp": "2026-11-27T20:45:00.624391131Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists, which directly matches the SANCTIONS_SCREENING_MATCH_GENERAL intent. The Cachet Sanctions miner has an endpoint '/screen' that serves this intent and accepts a 'name' parameter in the request body, which is provided in the user's query.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x7937531df91075ccdafeae6df79c3f34c933ae5069b4a70f1c6e2dcd0d1d30d5"
+   },
+   "receipt": {
+    "receipt_hash": "0x30c0e757e532ec56ca70ef48d903b2dc6b1268eb4d524699b31e1293848f2e6f",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812304
+   }
+  },
+  {
+   "n": 42,
+   "query": "Hidden Cobra Brewing Company",
+   "time": "2026-11-27T20:45:04.691Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Hidden Cobra Brewing Company"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 4574,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Hidden Cobra Brewing Company",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "US Consolidated Screening List (2026-11-26)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)",
+      "UN Security Council Consolidated List (2026-11-27)"
+     ],
+     "match_score": 0
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Hidden Cobra Brewing Company"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 324,
+    "timestamp": "2026-11-27T20:45:07.430984975Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a company name against sanctions lists. The Cachet Sanctions miner's /screen endpoint is designed for SANCTIONS_SCREENING_MATCH_GENERAL intent and accepts a 'name' parameter for the entity to be screened. The provided 'name' parameter directly maps to this requirement.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x28af185432718a7c3320c4199878b593ce4ad91c3703546faddf25f234604737"
+   },
+   "receipt": {
+    "receipt_hash": "0x64f44e8e3a341af0b7bc40977ecddd37fa988ac850828d3c78fa4cb430156e4e",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812311
+   }
+  },
+  {
+   "n": 43,
+   "query": "Wagner Piano Tuning Ltd",
+   "time": "2026-11-27T20:45:11.253Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Wagner Piano Tuning Ltd"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 4711,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Wagner Piano Tuning Ltd",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "US Consolidated Screening List (2026-11-26)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)",
+      "UN Security Council Consolidated List (2026-11-27)"
+     ],
+     "match_score": 0
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Wagner Piano Tuning Ltd"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 323,
+    "timestamp": "2026-11-27T20:45:14.706426214Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists 'SANCTIONS_SCREENING_MATCH_GENERAL' as one of its supported intents. The 'name' parameter is required for this endpoint, and the provided parameter 'Wagner Piano Tuning Ltd' fits this requirement.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x9598f340e1b88316ca48a2bf6376a015ebb2cd456e7283827f8b175d2a1da016"
+   },
+   "receipt": {
+    "receipt_hash": "0x20c77812817156787d2b72c62e71f3c6c42304a2a4d18c33425f2e2aaf7866fa",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812318
+   }
+  },
+  {
+   "n": 44,
+   "query": "Lazarus Garden Centre",
+   "time": "2026-11-27T20:45:18.661Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Lazarus Garden Centre"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 5720,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Lazarus Garden Centre",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "US Consolidated Screening List (2026-11-26)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)",
+      "UN Security Council Consolidated List (2026-11-27)"
+     ],
+     "match_score": 0
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Lazarus Garden Centre"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 325,
+    "timestamp": "2026-11-27T20:45:21.360158745Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint /screen that is described as \"Check whether a person, organisation or crypto wallet address is on a sanctions list\" and explicitly lists SANCTIONS_SCREENING_MATCH_GENERAL as one of its intents. The provided parameter 'name' directly maps to the 'name' field required by this endpoint.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x71a617b12b5f0591bf81b08dfd8f958ac7c3facdcd2556f319371806e4c63cdf"
+   },
+   "receipt": {
+    "receipt_hash": "0x4ef05f9ee056bb7e343cca0792a54fedf562884f51719404bfb30e372dac0ea4",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812326
+   }
+  },
+  {
+   "n": 45,
+   "query": "Kadyrov Bakery Cooperative",
+   "time": "2026-11-27T20:45:26.327Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Kadyrov Bakery Cooperative"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 5023,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Kadyrov Bakery Cooperative",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "US Consolidated Screening List (2026-11-26)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)",
+      "UN Security Council Consolidated List (2026-11-27)"
+     ],
+     "match_score": 0
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Kadyrov Bakery Cooperative"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 326,
+    "timestamp": "2026-11-27T20:45:29.049142911Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists 'SANCTIONS_SCREENING_MATCH_GENERAL' as one of its intents. The 'name' parameter is required for this endpoint, and the provided value 'Kadyrov Bakery Cooperative' fits the description.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x15b3f9be7dc0c68a7a69431afcf4ad597af6d7f8dc94111574d68d8a64f2df7f"
+   },
+   "receipt": {
+    "receipt_hash": "0xcdaffee4e5779d5a7ba2d6939f51edc801e6053045c0defb92ed570087b6febe",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812333
+   }
+  },
+  {
+   "n": 46,
+   "query": "Elon Musk",
+   "time": "2026-11-27T20:45:33.308Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Elon Musk"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 5901,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Elon Musk",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "US Consolidated Screening List (2026-11-26)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)",
+      "UN Security Council Consolidated List (2026-11-27)"
+     ],
+     "match_score": 0
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Elon Musk"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 322,
+    "timestamp": "2026-11-27T20:45:35.954369956Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a person's name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists 'SANCTIONS_SCREENING_MATCH_GENERAL' as one of its intents. The 'name' parameter is required for this endpoint, and the user provided 'Elon Musk' which fits the description.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x10bbcb7f4fcbdce1174627a6248d2dc80f52e612aa1eb114e7f4e7565805f2fc"
+   },
+   "receipt": {
+    "receipt_hash": "0x89f6a65e688b886e1ebd9d72257be98749894e9c69399d13bf82e26f58cc0351",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812341
+   }
+  },
+  {
+   "n": 47,
+   "query": "Toyota Motor Corporation",
+   "time": "2026-11-27T20:45:41.081Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Toyota Motor Corporation"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 6504,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Toyota Motor Corporation",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "US Consolidated Screening List (2026-11-26)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)",
+      "UN Security Council Consolidated List (2026-11-27)"
+     ],
+     "match_score": 0
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Toyota Motor Corporation"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 324,
+    "timestamp": "2026-11-27T20:45:44.078442423Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen an entity against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists 'SANCTIONS_SCREENING_MATCH_GENERAL' as one of its supported intents. The 'name' parameter is required for this endpoint, and the provided parameter 'Toyota Motor Corporation' fits the description of a person or organization name to be screened.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x9053500e0c18b8ef127e8799cb25a12652fb5a427bee4f419e2c90ca5c9c0a55"
+   },
+   "receipt": {
+    "receipt_hash": "0xcd6044b7c3166780a44fa7e9caae425a6e8f594302b2307f86e02a59d1fb56fb",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812349
+   }
+  },
+  {
+   "n": 48,
+   "query": "0x000000000000000000000000000000000000dEaD",
+   "time": "2026-11-27T20:45:49.824Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "0x000000000000000000000000000000000000dEaD"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 6021,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "0x000000000000000000000000000000000000dEaD",
+     "matched": false,
+     "matches": null,
+     "lists": [
+      "OFAC SDN (2026-11-23)",
+      "US Consolidated Screening List (2026-11-26)",
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)",
+      "UN Security Council Consolidated List (2026-11-27)"
+     ],
+     "match_score": 0
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "missing",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "0x000000000000000000000000000000000000dEaD"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 320,
+    "timestamp": "2026-11-27T20:45:53.410829648Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a crypto wallet address against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that explicitly handles screening of crypto wallet addresses for the SANCTIONS_SCREENING_MATCH_GENERAL intent. The provided 'name' parameter from the user's input directly maps to the 'name' field required by this endpoint.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x297b18d177d2ba778383d47f2578f8f7ca28d6be82135cbb507b23050661ae4d"
+   },
+   "receipt": {
+    "receipt_hash": "0x8a28385b8895067d67c252d52f52bf1ba3b022f202ee8b89830ffc793aef4341",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812358
+   }
+  },
+  {
+   "n": 49,
+   "query": "Mohammed Ali",
+   "time": "2026-11-27T20:45:58.554Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Mohammed Ali"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 16979,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Mohammed Ali",
+     "matched": true,
+     "matches": [
+      "ALI KONY (listed alias: Ali Mohammed) | UK Sanctions List entry CAF0011 | programme The Central African Republic (Sanctions) (EU Exit) Regulations 2020 | https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "Ali Mohammed Kony (listed alias: Ali Mohammed) | EU Financial Sanctions entry EU.3926.59 | programme CAF | http://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32017R0906&from=EN",
+      "ALI KONY (listed alias: Ali Mohammed) | UN Security Council Consolidated List entry CFi.010 | programme CAR | https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list",
+      "Muhammad Ijaz SAFARASH (listed alias: Mohammed Ijaz Safarish ALI) | OFAC SDN entry 19669 | programme SDGT | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19669",
+      "Mohamed Mire Ali YUSUF (listed alias: Mohamed Mire ALI) | OFAC SDN entry 23719 | programme SDGT | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=23719"
+     ],
+     "lists": [
+      "UK Sanctions List (2026-11-26)",
+      "EU Financial Sanctions (2026-11-26)",
+      "UN Security Council Consolidated List (2026-11-27)",
+      "OFAC SDN (2026-11-23)"
+     ],
+     "match_score": 0.7
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Mohammed Ali"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 327,
+    "timestamp": "2026-11-27T20:46:01.177574964Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists, which directly matches the SANCTIONS_SCREENING_MATCH_GENERAL intent. The Cachet Sanctions miner has an endpoint '/screen' that serves this intent and accepts a 'name' parameter in the request body, which is provided in the user's input.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0xf92b050ff38001def1618bac815559e275b66ae767c3bc7c8630ae0dd6204357"
+   },
+   "receipt": {
+    "receipt_hash": "0xf59af923d536dd08cdf00d265719f03c255bd5fe0e867cae6323528dd5bcb1b7",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812377
+   }
+  },
+  {
+   "n": 50,
+   "query": "Ali Hassan",
+   "time": "2026-11-27T20:46:17.394Z",
+   "request": {
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "params": {
+     "name": "Ali Hassan"
+    }
+   },
+   "charged_uusdc": 10000,
+   "status": 200,
+   "ms": 11358,
+   "answer": {
+    "miner_id": "804211",
+    "miner_name": "Cachet Sanctions",
+    "endpoint": "/screen",
+    "result": {
+     "name": "Ali Hassan",
+     "matched": true,
+     "matches": [
+      "Mustafa Mohamed FADHIL (listed alias: Hassan ALI) | OFAC SDN entry 6924 | programme SDGT | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=6924",
+      "Ali Abbas Usman JEGA (listed alias: Ali Abbas Othman HASSAN) | OFAC SDN entry 13108 | programme SDGT, IFSR | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=13108",
+      "Ali Khatib Haji HASSAN | OFAC SDN entry 19428 | programme SDNTK | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19428",
+      "Hasan MORTEZAVI (listed alias: ALI, Hassan) | OFAC SDN entry 12113 | programme SDGT, IRGC, IFSR | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=12113"
+     ],
+     "lists": [
+      "OFAC SDN (2026-11-23)"
+     ],
+     "match_score": 0.7
+    },
+    "result_shape": "intent",
+    "format_version": 3,
+    "field_status": {
+     "name": "ok",
+     "matched": "ok",
+     "matches": "ok",
+     "lists": "ok",
+     "match_score": "ok"
+    },
+    "input": {
+     "name": "Ali Hassan"
+    },
+    "input_schema_version": 3,
+    "cost_usd": 0.01,
+    "duration_ms": 324,
+    "timestamp": "2026-11-27T20:46:20.354564154Z",
+    "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is described as \"Check whether a person, organisation or crypto wallet address is on a sanctions list\" and explicitly lists SANCTIONS_SCREENING_MATCH_GENERAL as one of its intents. The provided parameter 'name' directly maps to the required 'name' field in the request body for this endpoint.",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "intent_version": 1,
+    "signal_hash": "0x700cb647b18043b2c26bd66e5a3ec49d68c63bba666c0d1dc981965d71f0ca9d"
+   },
+   "receipt": {
+    "receipt_hash": "0x0138efd1679244071bd4673fceb4bb2b19862bbec1a5b3e1d09ac91eb0d4ccee",
+    "rail": "escrow",
+    "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+    "miner": "6209",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "amount_uusdc": "10000",
+    "epoch_id": 67,
+    "settlement": "epoch",
+    "chain": "telegraph",
+    "timestamp": 1795812390
+   }
+  }
+ ],
+ "run": "2026-11-27T20:46:17.394Z"
+}

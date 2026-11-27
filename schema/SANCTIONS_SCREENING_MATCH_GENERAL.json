@@ -108,8 +108,8 @@
     "adapter": {
       "registration_id": 96,
       "hash": "6b4790822a2df4362833c34e4e2f39e958f8ff01c2d83d9d9e3c7371f8c31f5d",
-      "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
-      "url": "https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/2775ce344b867b6f9294adb2b98835822be39d3c/verification/packages/SANCTIONS_SCREENING_MATCH-recovery-6b479082.safetensors",
+      "author": "(omitted)",
+      "url": "(omitted)",
       "family": "SANCTIONS_SCREENING_MATCH"
     },
     "bootstrap_evaluator": false

@@ -3,7 +3,7 @@
 Rubric. Expected match or possible match: Correct = says matched and names the listed entry (its ID
 or a listed name); Partly = says matched but names no entry; Wrong = anything else.
 Expected no match: Correct = says not matched; Wrong = anything else."""
-import json, re, sys
+import json, os, re, sys
 from collections import Counter
 sys.path.insert(0, "bench")
 from official import fold
@@ -51,10 +51,23 @@ out = ["# Benchmark results", "",
 for label, path, data, rows, grades in runs:
     route = "direct to the server, NOT through Telegraph (no payment or receipt)" if data.get("route") == "direct" else "paid requests through Telegraph"
     out.append(f"- **{label}**: {route}. Run {data['run'][:10]}. Saved answers: `{path}`.")
-out += ["", "## Totals", "", "| Run | Asked | Correct | Partly | Wrong |", "| --- | --- | --- | --- | --- |"]
-for label, _, _, _, grades in runs:
+def result_of(row):
+    body = row.get("answer") if isinstance(row.get("answer"), dict) else {}
+    return body.get("result", body) if isinstance(body.get("result", body), dict) else {}
+
+def right_verdict(n, row):
+    return result_of(row).get("matched") is (Q[n]["expected"] != "no match")
+
+out += ["", "## Totals", "", "| Run | Asked | Correct | Partly | Wrong | Right yes/no answer |", "| --- | --- | --- | --- | --- | --- |"]
+for label, _, _, rows, grades in runs:
     c = Counter(grades.values())
-    out.append(f"| {label} | {len(grades)} | {c['Correct']} | {c['Partly']} | {c['Wrong']} |")
+    out.append(f"| {label} | {len(grades)} | {c['Correct']} | {c['Partly']} | {c['Wrong']} | {sum(right_verdict(n, r) for n, r in rows.items())} |")
+out += ["", "## What sits behind Partly and Wrong", "",
+        "| Run | Partly because Telegraph rejected `matches` | Wrong, yet the answer listed the expected entry |", "| --- | --- | --- |"]
+for label, _, _, rows, grades in runs:
+    rejected = sum(g == "Partly" and (rows[n]["answer"].get("field_status") or {}).get("matches") == "rejected" for n, g in grades.items())
+    named = sum(g == "Wrong" and names_entry(result_of(rows[n]).get("matches"), Q[n]["refs"]) for n, g in grades.items())
+    out.append(f"| {label} | {rejected} | {named} |")
 out += ["", "## Latency and cost", "", "Latency is measured by the client, from sending the request to the reply.", "",
         "| Run | Median | 90th percentile | Slowest | Charged (test USDC) | Failed requests |", "| --- | --- | --- | --- | --- | --- |"]
 for label, _, data, rows, _ in runs:
@@ -62,23 +75,15 @@ for label, _, data, rows, _ in runs:
     at = lambda p: f"{ms[min(len(ms) - 1, int(p * len(ms)))] / 1000:.2f} s" if ms else "-"
     cost = "free (direct)" if data.get("route") == "direct" else f"{sum(r.get('charged_uusdc', 0) for r in rows.values()) / 1e6:.2f}"
     out.append(f"| {label} | {at(0.5)} | {at(0.9)} | {at(1)} | {cost} | {sum(r.get('status') != 200 for r in rows.values())} |")
-for label, _, data, rows, grades in runs:
-    if data.get("target") != "ranked":
-        continue
-    served = {}
-    for n, r in rows.items():
-        a = r.get("answer") if isinstance(r.get("answer"), dict) else {}
-        served.setdefault((a.get("miner_id", "none"), a.get("miner_name", "-"), a.get("served_rank", "-"), a.get("delivery", "-")), []).append(n)
-    out += ["", f"## {label}: who was served", "", "| Miner ID | Name | served_rank | Delivery | Requests | Correct |", "| --- | --- | --- | --- | --- | --- |"]
-    for (miner, name, rank, delivery), ns in sorted(served.items(), key=lambda kv: -len(kv[1])):
-        out.append(f"| {miner} | {name} | {rank} | {delivery} | {len(ns)} | {sum(grades[n] == 'Correct' for n in ns)} |")
 cats = list(dict.fromkeys(q["category"] for q in Q.values()))
-out += ["", "## Correct, by category", "", "| Category | Questions | " + " | ".join(r[0] for r in runs) + " |",
-        "| --- | --- | " + " | ".join("---" for _ in runs) + " |"]
-for cat in cats:
-    ns = [n for n, q in Q.items() if q["category"] == cat]
-    cells = [f"{sum(g.get(n) == 'Correct' for n in ns)}/{sum(n in g for n in ns)}" for *_, g in runs]
-    out.append(f"| {cat} | {len(ns)} | " + " | ".join(cells) + " |")
+for title, hit in (("Right verdicts, by category", lambda n, run: n in run[3] and right_verdict(n, run[3][n])),
+                   ("Correct (verdict and named entry), by category", lambda n, run: run[4].get(n) == "Correct")):
+    out += ["", f"## {title}", "", "| Category | Questions | " + " | ".join(r[0] for r in runs) + " |",
+            "| --- | --- | " + " | ".join("---" for _ in runs) + " |"]
+    for cat in cats:
+        ns = [n for n, q in Q.items() if q["category"] == cat]
+        cells = [f"{sum(hit(n, run) for n in ns)}/{sum(n in run[4] for n in ns)}" for run in runs]
+        out.append(f"| {cat} | {len(ns)} | " + " | ".join(cells) + " |")
 out += ["", "## Every question", "", "| # | Category | Question | Expected | Official source | " + " | ".join(r[0] for r in runs) + " |",
         "| --- | --- | --- | --- | --- | " + " | ".join("---" for _ in runs) + " |"]
 for n, q in Q.items():
@@ -89,6 +94,8 @@ for n, q in Q.items():
     else:
         source = "absent from all five files"
     out.append(f"| {n} | {q['category']} | {q['query']} | {q['expected']} | {source} | " + " | ".join(g.get(n, "Not asked") for *_, g in runs) + " |")
+if os.path.exists("bench/NOTES.md"):
+    out += ["", open("bench/NOTES.md").read().rstrip()]
 open("bench/RESULTS.md", "w").write("\n".join(out) + "\n")
 print("\n".join(out[out.index("## Totals"):out.index("## Every question")]))
 for label, _, _, rows, grades in runs:
