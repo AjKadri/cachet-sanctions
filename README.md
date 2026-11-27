@@ -3,7 +3,7 @@
 A Telegraph Miner for `SANCTIONS_SCREENING_MATCH_GENERAL`: screens a name or wallet address against the
 official OFAC SDN, US Consolidated Screening, UK, EU and UN lists, and names the matching entry.
 
-Status: live at https://sanctions.ajkadri.dev, not yet registered on Telegraph.
+Status: live at https://sanctions.ajkadri.dev and registered on Telegraph as Miner 804211 (27 Nov 2026).
 
 ## Run
 
