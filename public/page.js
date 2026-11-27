@@ -50,7 +50,7 @@ async function screen(name) {
     if (answer.matched === null || answer.matched === undefined) throw new Error(answer.reason ?? answer.error);
     show(answer, Math.round(performance.now() - started));
   } catch (error) {
-    $("answer").replaceChildren(el("p", `Not screened. ${error.message.replace(/^Not screened:\s*/, "").replace(/\.$/, "")}. This is not a "clear" result.`, "result hit"));
+    $("answer").replaceChildren(el("p", `Not screened: ${error.message.replace(/^Not screened:\s*/, "").replace(/\.$/, "")}. This is not a "clear" result.`, "result hit"));
   }
 }
 
