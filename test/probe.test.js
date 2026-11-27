@@ -125,3 +125,16 @@ test("the registered config is served byte for byte", async () => {
     server.close();
   }
 });
+
+test("a very common name is a low-scored possible match that says why", () => {
+  for (const name of ["Mohammed Ali", "Muhammad Ali"]) {
+    const a = ask(name);
+    assert.equal(a.matched, true);
+    assert.ok(a.match_score <= 0.8, `${name} scored ${a.match_score}`);
+    assert.match(a.reason, /very common name/);
+  }
+  const distinct = ask("Ramsan Kadyrow");
+  assert.ok(distinct.match_score > 0.8);
+  assert.doesNotMatch(distinct.reason, /very common name/);
+  assert.doesNotMatch(ask("John Smith Holdings Zzyzx").reason, /very common name/);
+});

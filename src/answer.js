@@ -2,6 +2,7 @@
 // (schema/SANCTIONS_SCREENING_MATCH_GENERAL.json). `reason` is declared to Telegraph as the
 // YAML reason_field; `lists_checked` is supplementary.
 import { screenName, screenWallet, looksLikeWallet } from "./match.js";
+import { isCommonName, COMMON_NAME_SCORE } from "./common.js";
 
 export const MAX_INPUT = 300;
 // Few, short lines: Telegraph's parser model drops `matches` unless it copies every item word for word.
@@ -41,7 +42,13 @@ export function screen({ index, lists }, input) {
   if (looksLikeWallet(name) && !wallets.includes(name)) wallets.push(name);
   const walletOnly = wallets.length === 1 && wallets[0] === name;
 
-  const hits = [...wallets.flatMap((w) => screenWallet(index, w)), ...(walletOnly ? [] : screenName(index, name))];
+  // A very common name cannot score high on the name alone. Wallet matches are unaffected.
+  const common = !walletOnly && isCommonName(name);
+  const nameHits = walletOnly ? [] : screenName(index, name);
+  const hits = [
+    ...wallets.flatMap((w) => screenWallet(index, w)),
+    ...(common ? nameHits.map((h) => ({ ...h, score: Math.min(h.score, COMMON_NAME_SCORE) })) : nameHits),
+  ];
   const matched = hits.length > 0;
   const subject = walletOnly ? "wallet address" : "name";
   const cut = full.length > MAX_INPUT ? ` Input was longer than ${MAX_INPUT} characters; only the first ${MAX_INPUT} were screened as a name.` : "";
@@ -50,6 +57,7 @@ export function screen({ index, lists }, input) {
   if (matched) {
     const top = hits[0];
     reason = `Match: ${top.entry.primary} on ${listName(top)} (entry ${top.entry.entryId}), ${top.matchedOn}, list date ${top.list.listDate}.${hits.length > 1 ? ` ${hits.length} entries matched in total.` : ""} A name match needs an identity check.`;
+    if (common && nameHits.length) reason += ` This is a very common name shared by many people, so the name match score is lowered to at most ${COMMON_NAME_SCORE}: confirm date of birth, nationality or an ID number before acting.`;
   } else {
     reason = `No match: this ${subject} was not found on any of: ${scope}. This is a screening result, not legal clearance.`;
   }

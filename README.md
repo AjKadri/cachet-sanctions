@@ -35,6 +35,7 @@ with the new hash.
 ## Limits
 
 - Screening support, not legal advice. A name match needs an identity check; common names do match.
+  A name made only of very common words (a short list in `src/common.js`) scores at most 0.7.
 - The live Intent takes only `name`, so there are no entity type, country or date of birth filters.
 - Wallet addresses come from the OFAC SDN list only.
 - OFAC links open the entry. UK and UN links open the list page, EU links the latest legal act in the file,
