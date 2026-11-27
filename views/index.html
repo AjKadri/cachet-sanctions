@@ -12,12 +12,22 @@
   <p class="lead">Screen a name or crypto wallet against five official sanctions lists. Every match names the
   listed entry, its list and entry ID, the programme and a link.</p>
   <p>Telegraph Miner <strong>804211</strong>, Intent <code>SANCTIONS_SCREENING_MATCH_GENERAL</code>. Testnet. Hackathon entry.</p>
+  <p class="note glossary"><strong>Miner:</strong> a service that answers requests on Telegraph.
+  <strong>Intent:</strong> the kind of question it answers.
+  <strong>Epoch:</strong> the numbered period in which Telegraph settles payments.</p>
+
+  <section aria-labelledby="proof">
+    <h2 id="proof">Proof: paid requests through Telegraph</h2>
+    <p class="note"><strong>Recorded, not live.</strong> We sent these on 27 November 2026 with a test wallet of our own.
+    This page sends no paid requests. Each receipt settles by epoch and carries no transaction hash.
+    <a href="receipts.json">Raw records</a>.</p>
+    <!--receipts-->
+  </section>
 
   <section aria-labelledby="try">
-    <h2 id="try">Try it</h2>
-    <p class="note">This box asks our server <strong>directly</strong>. No payment, no Telegraph routing, no receipt.
-    We do not store what you type.</p>
-    <form id="form">
+    <h2 id="try">Try it free</h2>
+    <p class="note"><strong>Same engine, called directly: free, no receipt.</strong> We do not store what you type.</p>
+    <form id="form" action="screen" method="get">
       <label for="name">Name or wallet address</label>
       <div class="row"><input id="name" name="name" maxlength="300" autocomplete="off" required><button type="submit">Screen</button></div>
     </form>
@@ -31,17 +41,10 @@
     <div id="answer" aria-live="polite"></div>
   </section>
 
-  <section aria-labelledby="proof">
-    <h2 id="proof">Paid requests through Telegraph</h2>
-    <p class="note"><strong>Recorded, not live.</strong> We sent these on 27 November 2026 with a test wallet of our own.
-    This page sends no paid requests. Each receipt settles by epoch and carries no transaction hash.</p>
-    <div id="receipts"></div>
-  </section>
-
   <section aria-labelledby="check">
     <h2 id="check">Check it yourself</h2>
     <ol>
-      <li>Open a recorded receipt above and note its request ID and Miner ID.</li>
+      <li>Take a recorded receipt above and note its request ID and Miner ID.</li>
       <li>Click a match's link and find the same entry on the official list. OFAC links open the entry itself;
       UK and UN links open the list page, EU links the legal act, other US lists their source page.</li>
       <li>Read the <a href="benchmark.md">benchmark</a> and its <a href="questions.json">50 questions with sources</a>.</li>
@@ -57,7 +60,7 @@
 
   <section aria-labelledby="lists">
     <h2 id="lists">Lists loaded now</h2>
-    <table><thead><tr><th>List</th><th>List date</th><th>Entries</th></tr></thead><tbody id="listRows"></tbody></table>
+    <table><thead><tr><th>List</th><th>List date</th><th>Entries</th></tr></thead><tbody><!--lists--></tbody></table>
   </section>
 
   <section aria-labelledby="limits">

@@ -64,29 +64,3 @@ for (const button of document.querySelectorAll(".examples button")) {
     screen(button.textContent);
   });
 }
-
-const receipts = await fetch("receipts.json").then((r) => r.json());
-for (const r of receipts) {
-  const card = el("details", undefined, "receipt");
-  const facts = el("dl");
-  for (const [label, value] of [
-    ["Sent (UTC)", r.sent.replace("T", " ").slice(0, 19)],
-    ["Miner ID", r.minerId],
-    ["Request ID", r.requestId],
-    ["Receipt hash", r.receipt.receipt_hash],
-    ["Paid", `${Number(r.receipt.amount_uusdc) / 1e6} test USDC (${r.receipt.rail}, epoch ${r.receipt.epoch_id})`],
-    ["Time end to end", `${(r.endToEndMs / 1000).toFixed(1)} s`],
-    ["Fields kept by Telegraph", Object.entries(r.fieldStatus).map(([k, v]) => `${k} ${v}`).join(", ")],
-  ]) facts.append(el("dt", label), el("dd", value));
-  const raw = el("details");
-  raw.append(el("summary", "Raw receipt"), el("pre", JSON.stringify(r.receipt, null, 2)));
-  card.append(el("summary", `${r.question}: ${r.result.matched ? "matched" : "no match"}`), facts, matchList(r.result.matches), raw);
-  $("receipts").append(card);
-}
-
-const health = await fetch("health").then((r) => r.json());
-for (const l of health.lists) {
-  const row = el("tr");
-  row.append(el("td", l.list), el("td", l.stale ? `${l.listDate} (refresh failed, last good copy)` : l.listDate), el("td", l.entries.toLocaleString("en-GB")));
-  $("listRows").append(row);
-}

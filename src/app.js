@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import express from "express";
 import { screen } from "./answer.js";
+import { renderPage } from "./page.js";
 import { SOURCES } from "./store.js";
 
 // The registered config. Telegraph records the SHA-256 of these bytes, so they must be served unchanged.
@@ -29,7 +30,9 @@ export function createApp(state) {
 
   // The judge page: static files and the published benchmark. It makes no paid calls.
   const file = (relative) => fileURLToPath(new URL(relative, import.meta.url));
-  app.use(express.static(file("../public"), { setHeaders: (res) => res.set("Content-Security-Policy", "default-src 'self'; base-uri 'none'; frame-ancestors 'none'") }));
+  const csp = (res) => res.set("Content-Security-Policy", "default-src 'self'; base-uri 'none'; frame-ancestors 'none'");
+  app.get(["/", "/index.html"], (_req, res) => csp(res).type("html").send(renderPage(state.lists)));
+  app.use(express.static(file("../public"), { setHeaders: csp }));
   app.get("/benchmark.md", (_req, res) => res.type("text/plain; charset=utf-8").sendFile(file("../bench/RESULTS.md")));
   app.get("/questions.json", (_req, res) => res.sendFile(file("../bench/questions.json")));
 

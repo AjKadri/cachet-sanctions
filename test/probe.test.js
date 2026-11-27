@@ -146,7 +146,15 @@ test("the judge page, receipts and benchmark are served", async () => {
     for (const path of ["/", "/page.js", "/style.css", "/receipts.json", "/benchmark.md", "/questions.json"]) {
       assert.equal((await fetch(base + path)).status, 200, path);
     }
-    assert.match((await fetch(base)).headers.get("content-security-policy"), /default-src 'self'/);
+    const page = await fetch(base);
+    assert.match(page.headers.get("content-security-policy"), /default-src 'self'/);
+    // Without JavaScript the page must already hold the receipts, then the free box, and the list table.
+    const html = await page.text();
+    const receipts = JSON.parse(await readFile(new URL("../public/receipts.json", import.meta.url), "utf8"));
+    for (const r of receipts) assert.ok(html.includes(r.requestId) && html.includes(r.receipt.receipt_hash), r.question);
+    assert.ok(html.indexOf('id="proof"') < html.indexOf('id="try"'));
+    for (const l of lists.values()) assert.ok(html.includes(`<td>${l.label}</td><td>${l.listDate}`), l.label);
+    assert.ok(html.includes("Same engine, called directly: free, no receipt."));
   } finally {
     server.close();
   }
