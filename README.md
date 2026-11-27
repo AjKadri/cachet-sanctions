@@ -18,7 +18,8 @@ npm start
 curl -s 'http://localhost:3000/screen?name=Ramsan%20Kadyrow'
 ```
 
-Needs Node 20+ and about 1 GB of memory (about 650 MB once loaded, more during a refresh).
+Needs Node 20+ and about 1.5 GB of memory: about 700 MB once loaded, twice that for the seconds during a
+daily refresh while the new copy is loaded beside the old one. Requests are served throughout.
 
 ## Answer
 

@@ -1,31 +1,97 @@
+// cachet-sanctions service. A small primary process keeps one serving worker and refreshes the lists
+// daily: download in a child process, load the new copy in a second worker, then retire the old one,
+// so requests never pause.
+import cluster from "node:cluster";
+import { fork } from "node:child_process";
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import { createApp } from "./app.js";
 import { buildIndex } from "./match.js";
-import { SOURCES, loadAll, refreshAll } from "./store.js";
+import { SOURCES, loadAll } from "./store.js";
 
 const dir = process.env.DATA_DIR || "data";
 const port = Number(process.env.PORT || 3000);
+const host = process.env.HOST || "127.0.0.1";
 const every = Number(process.env.REFRESH_HOURS || 24) * 3_600_000;
+const RETIRE_AFTER_MS = 10_000;
 
-async function alert(source, error) {
-  const message = `sanctions-miner: list ${source.key} failed: ${error.message}`;
-  console.error(message);
-  if (!process.env.ALERT_WEBHOOK_URL) return;
-  await fetch(process.env.ALERT_WEBHOOK_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text: message }) }).catch(() => console.error("alert could not be delivered"));
+async function serve() {
+  const lists = await loadAll(dir, (s, e) => console.error(`${s.key}: no usable copy on disk (${e.code ?? e.message})`));
+  const server = createApp({ lists, index: buildIndex(lists) }).listen(port, host, () => process.send({ lists: lists.size }));
+  server.keepAliveTimeout = 65_000;
 }
 
-const state = { lists: await loadAll(dir, (s, e) => console.error(`${s.key}: no usable copy on disk (${e.code ?? e.message})`)) };
-state.index = buildIndex(state.lists);
+function supervise() {
+  let current = null;
+  let loading = null;
+  let stopping = false;
 
-async function refresh() {
-  const lists = await refreshAll(dir, state.lists, alert);
-  const index = buildIndex(lists);
-  Object.assign(state, { lists, index });
-  console.log(`lists refreshed: ${lists.size}/${SOURCES.length}`);
+  // Starts a worker on the lists now on disk and swaps it in once it is listening.
+  const replace = () =>
+    (loading ??= new Promise((resolve) => {
+      const next = cluster.fork();
+      const done = () => {
+        loading = null;
+        resolve();
+      };
+      next.once("message", ({ lists }) => {
+        const old = current;
+        if (old && lists < old.lists) {
+          console.error(`new copy has ${lists}/${SOURCES.length} lists; keeping the old one`);
+          next.kill();
+          return done();
+        }
+        next.lists = lists;
+        current = next;
+        console.log(`serving on ${host}:${port} with ${lists}/${SOURCES.length} lists (pid ${next.process.pid})`);
+        if (old) {
+          old.disconnect();
+          setTimeout(() => old.kill(), RETIRE_AFTER_MS).unref();
+        }
+        done();
+      });
+      next.once("exit", done);
+    }));
+
+  cluster.on("exit", (worker, code) => {
+    if (worker !== current || stopping) return;
+    console.error(`serving worker exited (${code}); restarting`);
+    current = null;
+    setTimeout(replace, 1000);
+  });
+
+  const refresh = () =>
+    new Promise((resolve) => {
+      fork(new URL("./refresh.js", import.meta.url), { stdio: "inherit" }).once("exit", resolve);
+    }).then(replace);
+
+  // True if any list is missing or older than the refresh interval.
+  const outdated = async () => {
+    for (const source of SOURCES) {
+      try {
+        const meta = JSON.parse(await readFile(path.join(dir, `${source.key}.meta.json`), "utf8"));
+        if (Date.now() - Date.parse(meta.fetchedAt) > every) return true;
+      } catch {
+        return true;
+      }
+    }
+    return false;
+  };
+
+  for (const signal of ["SIGTERM", "SIGINT"]) {
+    process.once(signal, () => {
+      stopping = true;
+      cluster.disconnect(() => process.exit(0));
+      setTimeout(() => process.exit(0), RETIRE_AFTER_MS).unref();
+    });
+  }
+
+  replace()
+    .then(async () => {
+      if (await outdated()) await refresh();
+    })
+    .then(() => setInterval(() => refresh().catch((e) => console.error(`refresh failed: ${e.message}`)), every));
 }
 
-createApp(state).listen(port, () => console.log(`listening on ${port} with ${state.lists.size}/${SOURCES.length} lists`));
-
-// Refresh at once if anything is missing or older than the interval, then on a timer.
-const outdated = state.lists.size < SOURCES.length || [...state.lists.values()].some((l) => Date.now() - Date.parse(l.fetchedAt) > every);
-if (outdated) await refresh();
-setInterval(() => refresh().catch((e) => console.error(`refresh failed: ${e.message}`)), every);
+if (cluster.isPrimary) supervise();
+else await serve();

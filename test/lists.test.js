@@ -23,9 +23,11 @@ test("a failed refresh keeps the previous copy, marks it stale and reports it", 
   await assert.rejects(download(SOURCES[0], dir));
   assert.equal(await readFile(path.join(dir, "ofac.raw"), "utf8"), "last good copy");
 
+  await writeFile(path.join(dir, "ofac.meta.json"), JSON.stringify(meta));
   const previous = new Map([["ofac", { key: "ofac", label: "OFAC SDN", listDate: "2026-11-23", entries: [] }]]);
   const errors = [];
   const lists = await refreshAll(dir, previous, (source) => errors.push(source.key));
   assert.equal(lists.get("ofac").stale, true);
   assert.equal(errors.length, SOURCES.length);
+  assert.equal(JSON.parse(await readFile(path.join(dir, "ofac.meta.json"), "utf8")).stale, true);
 });

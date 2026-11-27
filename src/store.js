@@ -22,7 +22,7 @@ export function parseList(source, text, meta) {
   if (list.entries.length < source.min) {
     throw new Error(`${source.key}: only ${list.entries.length} entries, expected at least ${source.min}`);
   }
-  return { key: source.key, label: source.label, sourceUrl: source.url, fetchedAt: meta.fetchedAt, ...list };
+  return { key: source.key, label: source.label, sourceUrl: source.url, fetchedAt: meta.fetchedAt, stale: !!meta.stale, ...list };
 }
 
 const paths = (dir, key) => ({ raw: path.join(dir, `${key}.raw`), meta: path.join(dir, `${key}.meta.json`) });
@@ -49,6 +49,16 @@ export async function download(source, dir) {
   return list;
 }
 
+// Records on disk that the kept copy could not be refreshed, so whoever loads it next says so.
+async function markStale(dir, key) {
+  const file = paths(dir, key).meta;
+  try {
+    await writeFile(file, JSON.stringify({ ...JSON.parse(await readFile(file, "utf8")), stale: true }));
+  } catch {
+    // no earlier copy to mark
+  }
+}
+
 // Returns every list it can. A failed refresh keeps the previous copy and records the error.
 export async function refreshAll(dir, previous = new Map(), onError = () => {}) {
   const lists = new Map(previous);
@@ -57,6 +67,7 @@ export async function refreshAll(dir, previous = new Map(), onError = () => {}) 
       lists.set(source.key, await download(source, dir));
     } catch (error) {
       onError(source, error);
+      await markStale(dir, source.key);
       const kept = lists.get(source.key);
       if (kept) lists.set(source.key, { ...kept, stale: true });
     }

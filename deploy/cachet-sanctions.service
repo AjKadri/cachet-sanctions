@@ -1,0 +1,24 @@
+[Unit]
+Description=cachet-sanctions Telegraph Miner
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=cachet
+Group=cachet
+WorkingDirectory=/opt/cachet-sanctions
+EnvironmentFile=/opt/cachet-sanctions/.env
+ExecStart=/usr/bin/node --max-old-space-size=1200 src/server.js
+Restart=always
+RestartSec=5
+# Cap the whole service so the other services on this host keep their memory.
+MemoryMax=1800M
+OOMScoreAdjust=500
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/opt/cachet-sanctions/data
+
+[Install]
+WantedBy=multi-user.target
