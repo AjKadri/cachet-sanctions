@@ -47,15 +47,31 @@ out = ["# Benchmark results", "",
        "50 questions we wrote ourselves, with expected answers read from the official list files (`bench/questions.json`).",
        "Rubric: `bench/grade.py`.", "",
        "Read with care: the same person wrote the matcher and chose the questions, knowing how it works.",
-       "The matcher was not changed after this run. Other Miners have not been run on this set yet.", ""]
+       "The matcher was not changed after the first run on this set.", ""]
 for label, path, data, rows, grades in runs:
     route = "direct to the server, NOT through Telegraph (no payment or receipt)" if data.get("route") == "direct" else "paid requests through Telegraph"
-    ms = sorted(r["ms"] for r in rows.values() if "ms" in r)
-    out.append(f"- **{label}**: {route}. Run {data['run'][:10]}. Median {ms[len(ms)//2]} ms. Saved answers: `{path}`.")
+    out.append(f"- **{label}**: {route}. Run {data['run'][:10]}. Saved answers: `{path}`.")
 out += ["", "## Totals", "", "| Run | Asked | Correct | Partly | Wrong |", "| --- | --- | --- | --- | --- |"]
 for label, _, _, _, grades in runs:
     c = Counter(grades.values())
     out.append(f"| {label} | {len(grades)} | {c['Correct']} | {c['Partly']} | {c['Wrong']} |")
+out += ["", "## Latency and cost", "", "Latency is measured by the client, from sending the request to the reply.", "",
+        "| Run | Median | 90th percentile | Slowest | Charged (test USDC) | Failed requests |", "| --- | --- | --- | --- | --- | --- |"]
+for label, _, data, rows, _ in runs:
+    ms = sorted(r["ms"] for r in rows.values() if "ms" in r)
+    at = lambda p: f"{ms[min(len(ms) - 1, int(p * len(ms)))] / 1000:.2f} s" if ms else "-"
+    cost = "free (direct)" if data.get("route") == "direct" else f"{sum(r.get('charged_uusdc', 0) for r in rows.values()) / 1e6:.2f}"
+    out.append(f"| {label} | {at(0.5)} | {at(0.9)} | {at(1)} | {cost} | {sum(r.get('status') != 200 for r in rows.values())} |")
+for label, _, data, rows, grades in runs:
+    if data.get("target") != "ranked":
+        continue
+    served = {}
+    for n, r in rows.items():
+        a = r.get("answer") if isinstance(r.get("answer"), dict) else {}
+        served.setdefault((a.get("miner_id", "none"), a.get("miner_name", "-"), a.get("served_rank", "-"), a.get("delivery", "-")), []).append(n)
+    out += ["", f"## {label}: who was served", "", "| Miner ID | Name | served_rank | Delivery | Requests | Correct |", "| --- | --- | --- | --- | --- | --- |"]
+    for (miner, name, rank, delivery), ns in sorted(served.items(), key=lambda kv: -len(kv[1])):
+        out.append(f"| {miner} | {name} | {rank} | {delivery} | {len(ns)} | {sum(grades[n] == 'Correct' for n in ns)} |")
 cats = list(dict.fromkeys(q["category"] for q in Q.values()))
 out += ["", "## Correct, by category", "", "| Category | Questions | " + " | ".join(r[0] for r in runs) + " |",
         "| --- | --- | " + " | ".join("---" for _ in runs) + " |"]

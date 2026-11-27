@@ -4,19 +4,27 @@
 Rubric: `bench/grade.py`.
 
 Read with care: the same person wrote the matcher and chose the questions, knowing how it works.
-The matcher was not changed after this run. Other Miners have not been run on this set yet.
+The matcher was not changed after the first run on this set.
 
-- **Cachet**: direct to the server, NOT through Telegraph (no payment or receipt). Run 2026-11-27. Median 166 ms. Saved answers: `bench/results/cachet-direct.json`.
+- **Cachet (direct)**: direct to the server, NOT through Telegraph (no payment or receipt). Run 2026-11-27. Saved answers: `bench/results/cachet-direct.json`.
 
 ## Totals
 
 | Run | Asked | Correct | Partly | Wrong |
 | --- | --- | --- | --- | --- |
-| Cachet | 50 | 49 | 0 | 1 |
+| Cachet (direct) | 50 | 49 | 0 | 1 |
+
+## Latency and cost
+
+Latency is measured by the client, from sending the request to the reply.
+
+| Run | Median | 90th percentile | Slowest | Charged (test USDC) | Failed requests |
+| --- | --- | --- | --- | --- | --- |
+| Cachet (direct) | 0.17 s | 0.17 s | 0.61 s | free (direct) | 0 |
 
 ## Correct, by category
 
-| Category | Questions | Cachet |
+| Category | Questions | Cachet (direct) |
 | --- | --- | --- |
 | alias | 7 | 7/7 |
 | spelling | 8 | 7/8 |
@@ -32,7 +40,7 @@ The matcher was not changed after this run. Other Miners have not been run on th
 
 ## Every question
 
-| # | Category | Question | Expected | Official source | Cachet |
+| # | Category | Question | Expected | Official source | Cachet (direct) |
 | --- | --- | --- | --- | --- | --- |
 | 1 | alias | Hidden Cobra | match | [OFAC SDN 27307](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=27307) | Correct |
 | 2 | alias | Dridex Gang | match | [OFAC SDN 26664](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=26664) | Correct |
