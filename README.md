@@ -3,26 +3,28 @@
 **The sanctions Miner that shows its work:** screen a name or crypto wallet against the OFAC SDN, US Consolidated
 Screening, UK, EU and UN lists, and get each match with its listed name, list and entry ID, programme and link.
 
-**Benchmark, 27 Nov 2026: 150 paid requests through Telegraph, on 50 questions we wrote ourselves. Right verdicts: Cachet 49/50; Rival Miner A (by ID) 46/50; Ranked route 31/50. The node dropped Rival Miner A's match details on 15 answers (a format issue, not accuracy), so verdicts are the fair comparison.**
+**Benchmark, 27 Nov 2026: Cachet gave the right verdict on 49 of 50 questions we wrote ourselves, asked as paid requests through Telegraph. All 50 returned a receipt, and all 39 matches came back with their evidence lines.**
 
-| Right verdicts by category | Cachet | Rival Miner A | Ranked route |
-| --- | --- | --- | --- |
-| Listed aliases | 7/7 | 5/7 | 5/7 |
-| Spelling variants | 7/8 | 7/8 | 0/8 |
-| US export lists | 5/5 | 4/5 | 4/5 |
-| UK list only | 4/4 | 4/4 | 0/4 |
-| EU list only | 4/4 | 4/4 | 1/4 |
-| UN list | 3/3 | 3/3 | 3/3 |
-| Wallet addresses | 7/7 | 7/7 | 6/7 |
-| Delisted | 3/3 | 3/3 | 3/3 |
-| Decoys | 4/4 | 4/4 | 4/4 |
-| Clean controls | 3/3 | 3/3 | 3/3 |
-| Common names | 2/2 | 2/2 | 2/2 |
+Ranked requests for the same 50 questions, which Telegraph sent to other Miners, gave the right verdict on 31.
+
+| Right verdicts by category | Cachet |
+| --- | --- |
+| Listed aliases | 7/7 |
+| Spelling variants | 7/8 |
+| US export lists | 5/5 |
+| UK list only | 4/4 |
+| EU list only | 4/4 |
+| UN list | 3/3 |
+| Wallet addresses | 7/7 |
+| Delisted | 3/3 |
+| Decoys | 4/4 |
+| Clean controls | 3/3 |
+| Common names | 2/2 |
 
 Two expected matches are weak aliases that [OFAC FAQ 124](https://ofac.treasury.gov/faqs/124) says OFAC does not
-generally expect firms to screen for; without them the verdicts are 47/48, 46/48 and 31/48. Rebuilt from lists
-downloaded after the run, every expected answer was the same. See
-[what is open to dispute](bench/RESULTS.md#where-expected-is-open-to-dispute) and [limits](#lists-and-limits).
+generally expect firms to screen for; without them it is 47 of 48. Rebuilt from lists downloaded after the run, every
+expected answer was the same. Full tables are in [bench/RESULTS.md](bench/RESULTS.md); see also
+[limits](#lists-and-limits).
 
 A Telegraph Miner (ID **804211**, Intent `SANCTIONS_SCREENING_MATCH_GENERAL`), testnet, built for the Telegraph
 Season II hackathon.

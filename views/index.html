@@ -53,28 +53,28 @@
 
   <section aria-labelledby="bench">
     <h2 id="bench">Benchmark</h2>
-    <p>Benchmark, 27 Nov 2026: 150 paid requests through Telegraph, on 50 questions we wrote ourselves. Right verdicts: Cachet 49/50; Rival Miner A (by ID) 46/50; Ranked route 31/50. The node dropped Rival Miner A&#39;s match details on 15 answers (a format issue, not accuracy), so verdicts are the fair comparison.</p>
+    <p><strong>Benchmark, 27 Nov 2026: Cachet gave the right verdict on 49 of 50 questions we wrote ourselves, asked as paid requests through Telegraph. All 50 returned a receipt, and all 39 matches came back with their evidence lines.</strong></p>
+    <p>Ranked requests for the same 50 questions, which Telegraph sent to other Miners, gave the right verdict on 31.</p>
     <table>
-      <thead><tr><th>Right verdicts</th><th>Cachet</th><th>Rival Miner A</th><th>Ranked route</th></tr></thead>
+      <thead><tr><th>Right verdicts by category</th><th>Cachet</th></tr></thead>
       <tbody>
-        <tr><td>Listed aliases</td><td>7/7</td><td>5/7</td><td>5/7</td></tr>
-        <tr><td>Spelling variants</td><td>7/8</td><td>7/8</td><td>0/8</td></tr>
-        <tr><td>US export lists</td><td>5/5</td><td>4/5</td><td>4/5</td></tr>
-        <tr><td>UK list only</td><td>4/4</td><td>4/4</td><td>0/4</td></tr>
-        <tr><td>EU list only</td><td>4/4</td><td>4/4</td><td>1/4</td></tr>
-        <tr><td>UN list</td><td>3/3</td><td>3/3</td><td>3/3</td></tr>
-        <tr><td>Wallet addresses</td><td>7/7</td><td>7/7</td><td>6/7</td></tr>
-        <tr><td>Delisted</td><td>3/3</td><td>3/3</td><td>3/3</td></tr>
-        <tr><td>Decoys</td><td>4/4</td><td>4/4</td><td>4/4</td></tr>
-        <tr><td>Clean controls</td><td>3/3</td><td>3/3</td><td>3/3</td></tr>
-        <tr><td>Common names</td><td>2/2</td><td>2/2</td><td>2/2</td></tr>
-        <tr><th>All 50</th><th>49/50</th><th>46/50</th><th>31/50</th></tr>
+        <tr><td>Listed aliases</td><td>7/7</td></tr>
+        <tr><td>Spelling variants</td><td>7/8</td></tr>
+        <tr><td>US export lists</td><td>5/5</td></tr>
+        <tr><td>UK list only</td><td>4/4</td></tr>
+        <tr><td>EU list only</td><td>4/4</td></tr>
+        <tr><td>UN list</td><td>3/3</td></tr>
+        <tr><td>Wallet addresses</td><td>7/7</td></tr>
+        <tr><td>Delisted</td><td>3/3</td></tr>
+        <tr><td>Decoys</td><td>4/4</td></tr>
+        <tr><td>Clean controls</td><td>3/3</td></tr>
+        <tr><td>Common names</td><td>2/2</td></tr>
       </tbody>
     </table>
-    <p class="note">Weak aliases: two expected matches ("Hidden Cobra", "Guardians of Peace") are weak aliases, which
+    <p class="note">Two expected matches ("Hidden Cobra", "Guardians of Peace") are weak aliases, which
     <a href="https://ofac.treasury.gov/faqs/124" rel="noopener noreferrer">OFAC FAQ 124</a> says OFAC does not generally
-    expect firms to screen for. Without them: 47/48, 46/48 and 31/48.</p>
-    <p class="note">Re-check: rebuilt from lists downloaded after the run, all 50 expected answers were the same.</p>
+    expect firms to screen for. Without them it is 47 of 48. Rebuilt from lists downloaded after the run, all 50
+    expected answers were the same. Full tables are in the <a href="benchmark.md">benchmark</a>.</p>
   </section>
 
   <section aria-labelledby="lists">

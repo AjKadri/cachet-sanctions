@@ -48,6 +48,8 @@ out = ["# Benchmark results", "",
        "Rubric: `bench/grade.py`.", "",
        "Read with care: the same person wrote the matcher and chose the questions, knowing how it works.",
        "The matcher was not changed after the first run on this set.", ""]
+if os.path.exists("bench/SUMMARY.md") and len(runs) > 1:
+    out += [open("bench/SUMMARY.md").read().rstrip(), ""]
 for label, path, data, rows, grades in runs:
     route = "direct to the server, NOT through Telegraph (no payment or receipt)" if data.get("route") == "direct" else "paid requests through Telegraph"
     out.append(f"- **{label}**: {route}. Run {data['run'][:10]}. Saved answers: `{path}`.")

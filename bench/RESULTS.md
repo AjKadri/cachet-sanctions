@@ -6,6 +6,12 @@ Rubric: `bench/grade.py`.
 Read with care: the same person wrote the matcher and chose the questions, knowing how it works.
 The matcher was not changed after the first run on this set.
 
+## Summary
+
+Benchmark, 27 Nov 2026: 150 paid requests through Telegraph, on 50 questions we wrote ourselves. Right verdicts: Cachet
+49/50; Rival Miner A (by ID) 46/50; Ranked route 31/50. The node dropped Rival Miner A's match details on 15 answers (a
+format issue, not accuracy), so verdicts are the fair comparison.
+
 - **Cachet**: paid requests through Telegraph. Run 2026-11-27. Saved answers: `bench/results/telegraph-cachet.json`.
 - **Rival Miner A**: paid requests through Telegraph. Run 2026-11-27. Saved answers: `bench/results/telegraph-rival-a.json`.
 - **Ranked route**: paid requests through Telegraph. Run 2026-11-27. Saved answers: `bench/results/telegraph-ranked.json`.

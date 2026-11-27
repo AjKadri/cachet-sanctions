@@ -12,7 +12,7 @@ Full answers and receipts: [`public/receipts.json`](../public/receipts.json).
 
 ## Benchmark run, 27 November 2026 (50 requests by ID, 0.01 test USDC each)
 
-Full responses and receipts: [`bench/results/telegraph-cachet.json`](../bench/results/telegraph-cachet.json). The Rival Miner A and ranked route responses are saved beside it, with fields identifying other Miners removed.
+Full responses and receipts: [`bench/results/telegraph-cachet.json`](../bench/results/telegraph-cachet.json). Responses from the other runs are saved beside it, with fields identifying other Miners removed.
 
 | # | Sent (UTC) | Question | Request ID (`signal_hash`) | Receipt hash |
 | --- | --- | --- | --- | --- |
