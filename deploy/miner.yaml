@@ -1,0 +1,73 @@
+version: "1"
+kind: miner
+id: 804211
+slug: cachet-sanctions
+protocol: generic
+name: Cachet Sanctions
+description: >
+  Screens a person or organisation name, or a crypto wallet address, against the OFAC SDN, US
+  Consolidated Screening, UK, EU and UN sanctions lists, downloaded from the official publishers
+  and refreshed daily. Each match is one line naming the listed entry, its list and entry ID, the
+  programme and a link. Screening support, not legal advice: a name match needs an identity check.
+base_url: https://sanctions.ajkadri.dev
+
+auth:
+  type: none
+
+rate_limit_per_sec: 20
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+
+endpoints:
+  - path: /screen
+    external_path: /screen
+    method: POST
+    description: >
+      Check whether a person, organisation or crypto wallet address is on a sanctions list (OFAC,
+      US Consolidated Screening, UK, EU, UN). Handles listed aliases, word order, transliterated and
+      slightly misspelled names. Send one name or one wallet address in 'name'. It does not take
+      date of birth or country, and does not cover politically exposed persons or adverse media.
+    intents: [SANCTIONS_SCREENING_MATCH_GENERAL]
+    params:
+      body:
+        required:
+          - name: name
+            type: string
+            intents: ["*"]
+            description: "The one person or organisation name, or wallet address, to screen. At most 256 characters."
+
+intent_mapping:
+  SANCTIONS_SCREENING_MATCH_GENERAL:
+    endpoint: /screen
+    input:
+      name:
+        from: name
+        how: Copy the person or organisation name or wallet address verbatim.
+    output:
+      name:
+        path: name
+      matched:
+        path: matched
+      matches:
+        path: matches
+        how: Copy every item whole, exactly as written, including the link.
+      lists:
+        path: lists
+      match_score:
+        path: match_score
+        unit: fraction (0-1)
+
+semantics:
+  signal_mapping:
+    label_field: matched
+    reason_field: reason
+  supported_intents:
+    - SANCTIONS_SCREENING_MATCH_GENERAL
+
+limitations:
+  - code: MAX_PARAM_LENGTH
+    message: name must be at most 300 characters
+    param: name
+    property: length
+    value_num: 300
+    operator: lte

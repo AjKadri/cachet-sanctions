@@ -3,7 +3,7 @@
 A Telegraph Miner for `SANCTIONS_SCREENING_MATCH_GENERAL`: screens a name or wallet address against the
 official OFAC SDN, US Consolidated Screening, UK, EU and UN lists, and names the matching entry.
 
-Status: runs locally. Not yet hosted or registered on Telegraph.
+Status: deployed on a server, not yet public over HTTPS or registered on Telegraph.
 
 ## Run
 
