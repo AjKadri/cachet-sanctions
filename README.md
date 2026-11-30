@@ -77,6 +77,7 @@ Current dates: <https://sanctions.ajkadri.dev/health>.
   US lists their source page.
 - The Consolidated Screening List file has no publication date; its date is when the file was last modified or fetched.
 - Fuzzy matching can miss unusual spellings. "Garantecs Europe" is the benchmark's miss.
+- Near-spellings of other listed entities can appear as candidates; these are labelled 'similar spelling' with their score, and each carries its entry ID so it can be checked.
 - The benchmark questions and the matcher have the same author. The matcher was not changed after the run.
 - Through Telegraph, our 50 requests by ID took a median 7.5 seconds end to end and at most 25; the node timed this
   service at a median 0.3 seconds. Ranked requests did not reach this Miner.

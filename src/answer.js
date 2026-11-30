@@ -16,7 +16,8 @@ const dated = (list) => `${list.label} (${list.listDate}${list.stale ? ", refres
 const plain = (text) => text.normalize("NFKD").replace(/\p{M}/gu, "").replace(/[‘’]/g, "'").replace(/["“”\\]/g, "").replace(/\s+/g, " ").trim();
 const latin = (text) => !/[^\p{Script=Latin}\p{Script=Common}\p{M}]/u.test(text);
 
-// One match as one line: name, list and entry ID, programme, link.
+// One match as one line: name, list and entry ID, programme, link. A fuzzy match also says so, with
+// its score, so a near-spelling of another entity is not read as the same name.
 function describe(hit) {
   const { primary, entryId, programmes, url } = hit.entry;
   const alias = hit.listedName !== primary && latin(hit.listedName) ? ` (listed alias: ${plain(hit.listedName)})` : "";
@@ -25,6 +26,7 @@ function describe(hit) {
     `${plain(listName(hit).split(" - ")[0])} entry ${entryId}`,
     `programme ${plain(programmes.join(", ")) || "not stated"}`,
     url,
+    ...(hit.matchedOn.startsWith("fuzzy spelling") ? [`similar spelling (score ${hit.score.toFixed(2)})`] : []),
   ].join(" | ");
 }
 
