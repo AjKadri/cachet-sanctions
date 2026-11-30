@@ -47,6 +47,20 @@ directly, no receipt. No wallet or login.
 3. **The benchmark.** [Results](bench/RESULTS.md), [the 50 questions with their official sources](bench/questions.json),
    [saved responses and receipts](bench/results/) and [the grading rubric](bench/grade.py).
 
+## Use cases
+
+Two Telegraph commercial use cases Cachet can serve as one step of. No integration with any company's technology is claimed.
+
+- **#58 Global Trade Profitability & Market Access:** the "commercial restrictions" check before an order. Screen supplier
+  and buyer against OFAC SDN, the US Consolidated Screening List (includes the BIS Entity List), UK, EU and UN; each
+  match carries its entry ID, and the answer names dated list snapshots. It does not check goods, licences or tariffs.
+- **#56 Recurring Intelligence Businesses:** the sanctions step in counterparty monitoring: your app re-screens its
+  counterparty list whenever a list snapshot date changes. Cachet does not schedule this or send alerts.
+
+Our own demonstration of #58, not outside use: a paid request for Hikvision returned its Entity List entry
+([signal](https://devnode.telegraphprotocol.com/engine/v1/signal/0xdd92232bd01496d5eee711567b344b6c952b4912dc0ff1604e88bc65ea8bff05)). An independent builder has also sent paid requests from
+a supplier check and reported plans to pin Cachet there ([evidence](evidence/requests.md)).
+
 ## How it works
 
 The five lists are downloaded from their publishers once a day. The new copy is loaded beside the old one and swapped

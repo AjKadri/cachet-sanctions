@@ -13,6 +13,8 @@ Two requests we sent ourselves, paid in test USDC from our own test wallet.
 
 Full answers and receipts: [`public/receipts.json`](../public/receipts.json).
 
+Demonstration for use case #58, sent by us from our test wallet: 2026-11-30 22:06:10, Hikvision, `matched: true` (Entity List), all five fields ok, 0.01 test USDC. Request ID [`0xdd92232bd01496d5eee711567b344b6c952b4912dc0ff1604e88bc65ea8bff05`](https://devnode.telegraphprotocol.com/engine/v1/signal/0xdd92232bd01496d5eee711567b344b6c952b4912dc0ff1604e88bc65ea8bff05), receipt hash `0x896f0c5a10793e1fc3cf8d990670a39f0632f0988c312e0a1996b64c53f8c251`.
+
 ## Our own benchmark traffic (not outside demand)
 
 27 November 2026: 50 requests we sent by ID from our own test wallet, 0.01 test USDC each.
