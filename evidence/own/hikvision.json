@@ -1,0 +1,54 @@
+{
+ "status": 200,
+ "time": "2026-11-30T22:06:10.628Z",
+ "answer": {
+  "miner_id": "804211",
+  "miner_name": "Cachet Sanctions",
+  "endpoint": "/screen",
+  "result": {
+   "name": "Hikvision",
+   "matched": true,
+   "matches": [
+    "Hangzhou Hikvision Digital Technology Co., Ltd. (listed alias: Hikvision) | Entity List (EL) entry baeda3c7c7616912e3177c808c97fd9f812d135e638e380d8a51156d | programme not stated | https://www.bis.gov/regulations/ear/744#supplement-4-744",
+    "Hangzhou Hikvision Digital Technology Co., Ltd. (listed alias: Hikvision) | Non-SDN Chinese Military-Industrial Complex Companies List (CMIC) entry 30946 | programme CMIC-EO13959 | https://sanctionslist.ofac.treas.gov/Home/ConsolidatedList"
+   ],
+   "lists": [
+    "Entity List (EL) - Bureau of Industry and Security (2026-11-29)",
+    "Non-SDN Chinese Military-Industrial Complex Companies List (CMIC) - Treasury Department (2026-11-29)"
+   ],
+   "match_score": 0.98
+  },
+  "result_shape": "intent",
+  "format_version": 3,
+  "field_status": {
+   "name": "ok",
+   "matched": "ok",
+   "matches": "ok",
+   "lists": "ok",
+   "match_score": "ok"
+  },
+  "input": {
+   "name": "Hikvision"
+  },
+  "input_schema_version": 3,
+  "cost_usd": 0.01,
+  "duration_ms": 1044,
+  "timestamp": "2026-11-30T22:06:01.558729099Z",
+  "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists 'SANCTIONS_SCREENING_MATCH_GENERAL' as one of its supported intents. The 'name' parameter is required for this endpoint, and the provided parameter 'Hikvision' fits this requirement.",
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "intent_version": 1,
+  "signal_hash": "0xdd92232bd01496d5eee711567b344b6c952b4912dc0ff1604e88bc65ea8bff05"
+ },
+ "receipt": {
+  "receipt_hash": "0x896f0c5a10793e1fc3cf8d990670a39f0632f0988c312e0a1996b64c53f8c251",
+  "rail": "escrow",
+  "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+  "miner": "6209",
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "amount_uusdc": "10000",
+  "epoch_id": 90,
+  "settlement": "epoch",
+  "chain": "telegraph",
+  "timestamp": 1796076370
+ }
+}

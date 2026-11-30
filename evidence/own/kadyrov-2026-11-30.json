@@ -1,0 +1,57 @@
+{
+ "sentAt": "2026-11-30T22:18:30.517Z",
+ "status": 200,
+ "ms": 21098,
+ "answer": {
+  "miner_id": "804211",
+  "miner_name": "Cachet Sanctions",
+  "endpoint": "/screen",
+  "result": {
+   "name": "Ramsan Kadyrow",
+   "matched": true,
+   "matches": [
+    "Ramzan Akhmadovitch KADYROV (listed alias: Ramsan Achmatowitsch KADYROW) | EU Financial Sanctions entry EU.226.40 | programme UKR | https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R0571",
+    "Ramzan Akhmatovich KADYROV | OFAC SDN entry 23343 | programme GLOMAG, MAGNIT, RUSSIA-EO14024 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=23343",
+    "Ramzan Akhmadovitch Kadyrov | UK Sanctions List entry RUS0109 | programme The Russia (Sanctions) (EU Exit) Regulations 2019 | https://www.gov.uk/government/publications/the-uk-sanctions-list"
+   ],
+   "lists": [
+    "EU Financial Sanctions (2026-11-27)",
+    "OFAC SDN (2026-11-23)",
+    "UK Sanctions List (2026-11-26)"
+   ],
+   "match_score": 0.93
+  },
+  "result_shape": "intent",
+  "format_version": 3,
+  "field_status": {
+   "name": "ok",
+   "matched": "ok",
+   "matches": "ok",
+   "lists": "ok",
+   "match_score": "ok"
+  },
+  "input": {
+   "name": "Ramsan Kadyrow"
+  },
+  "input_schema_version": 3,
+  "cost_usd": 0.01,
+  "duration_ms": 1068,
+  "timestamp": "2026-11-30T22:18:32.333994892Z",
+  "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists, which directly matches the SANCTIONS_SCREENING_MATCH_GENERAL intent. The Cachet Sanctions miner has an endpoint '/screen' that serves this intent and accepts a 'name' parameter for the entity to be screened. The provided parameter 'name' is used directly in the request body.",
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "intent_version": 1,
+  "signal_hash": "0xfeee31d8c8edcf4c6531065b39445a001bdce20e347f5ad090c97609b5d19861"
+ },
+ "receipt": {
+  "receipt_hash": "0x4b0355eefbdd7711b2f3a4228ac754a01c12c61e1ba4f17bd00e5796b30e026c",
+  "rail": "escrow",
+  "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+  "miner": "6209",
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "amount_uusdc": "10000",
+  "epoch_id": 90,
+  "settlement": "epoch",
+  "chain": "telegraph",
+  "timestamp": 1796077131
+ }
+}

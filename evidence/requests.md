@@ -2,6 +2,23 @@
 
 Paid requests sent to Cachet Sanctions (Miner 804211). Receipts settle by epoch and carry no transaction hash.
 
+## Paid requests to Miner 804211
+
+**Senders mostly unknown; counts from the public explorer; not all verified as demand.**
+
+Counted from the explorer's signal feed and each signal's paying wallet, 27 November 07:56 to 30 November 2026 22:49 UTC (all 11,616 rows of the 96-hour feed read, no failed pages).
+
+| | Requests |
+| --- | --- |
+| Total paid requests (all direct, all successful) | 138 |
+| From our test wallet | 55 |
+| From 9 other wallets | 83 |
+| Named Cachet by Miner ID | 114 |
+| Named only the Intent; Telegraph routed them to Cachet | 22 |
+| Plain-language questions naming neither; Telegraph routed them to Cachet | 2 |
+
+The unidentified wallet `0xbb36…0b63` sent 35 of the 83, all by Miner ID, from 29 November 09:26 to 30 November 21:26 UTC. None of the 22 Intent-only requests came from our wallet or from that one. Our 50 ranked benchmark requests are not among these: none reached Cachet.
+
 ## Our own testing (not outside demand)
 
 Requests we sent ourselves, paid in test USDC from our own test wallet.
@@ -13,9 +30,13 @@ Requests we sent ourselves, paid in test USDC from our own test wallet.
 
 Full answers and receipts: [`public/receipts.json`](../public/receipts.json).
 
-Check of the similar-spelling label, sent by us from our test wallet: 2026-11-30 20:39:11, Rossita Bank, `matched: true` (OFAC SDN entry 51760; near-spellings labelled), all five fields ok, 0.01 test USDC. Request ID [`0xf654e093c184b85fe9cebd71300b771013ace97fd992cafcc3def954fa726676`](https://devnode.telegraphprotocol.com/engine/v1/signal/0xf654e093c184b85fe9cebd71300b771013ace97fd992cafcc3def954fa726676), receipt hash `0x5f33b78a7b6b2f30f8300c1d14ac910ab485f7bfeca44144ed1d4f726758f05e`.
+Check of the similar-spelling label, sent by us from our test wallet: 2026-11-30 20:39:11, Rossita Bank, `matched: true` (OFAC SDN entry 51760; near-spellings labelled), all five fields ok, 0.01 test USDC ([saved response](own/rossita-bank.json)). Request ID [`0xf654e093c184b85fe9cebd71300b771013ace97fd992cafcc3def954fa726676`](https://devnode.telegraphprotocol.com/engine/v1/signal/0xf654e093c184b85fe9cebd71300b771013ace97fd992cafcc3def954fa726676), receipt hash `0x5f33b78a7b6b2f30f8300c1d14ac910ab485f7bfeca44144ed1d4f726758f05e`.
 
-Demonstration for use case #58, sent by us from our test wallet: 2026-11-30 22:06:10, Hikvision, `matched: true` (Entity List), all five fields ok, 0.01 test USDC. Request ID [`0xdd92232bd01496d5eee711567b344b6c952b4912dc0ff1604e88bc65ea8bff05`](https://devnode.telegraphprotocol.com/engine/v1/signal/0xdd92232bd01496d5eee711567b344b6c952b4912dc0ff1604e88bc65ea8bff05), receipt hash `0x896f0c5a10793e1fc3cf8d990670a39f0632f0988c312e0a1996b64c53f8c251`.
+Demonstration for use case #58, sent by us from our test wallet: 2026-11-30 22:06:10, Hikvision, `matched: true` (Entity List), all five fields ok, 0.01 test USDC ([saved response](own/hikvision.json)). Request ID [`0xdd92232bd01496d5eee711567b344b6c952b4912dc0ff1604e88bc65ea8bff05`](https://devnode.telegraphprotocol.com/engine/v1/signal/0xdd92232bd01496d5eee711567b344b6c952b4912dc0ff1604e88bc65ea8bff05), receipt hash `0x896f0c5a10793e1fc3cf8d990670a39f0632f0988c312e0a1996b64c53f8c251`.
+
+Pre-submission audit, sent by us from our test wallet: 2026-11-30 22:18:32, Ramsan Kadyrow, `matched: true`, all five fields ok, 0.01 test USDC ([saved response](own/kadyrov-2026-11-30.json)). Request ID [`0xfeee31d8c8edcf4c6531065b39445a001bdce20e347f5ad090c97609b5d19861`](https://devnode.telegraphprotocol.com/engine/v1/signal/0xfeee31d8c8edcf4c6531065b39445a001bdce20e347f5ad090c97609b5d19861), receipt hash `0x4b0355eefbdd7711b2f3a4228ac754a01c12c61e1ba4f17bd00e5796b30e026c`.
+
+Check after the 30 November changes, sent by us from our test wallet: 2026-11-30 22:53:25, Vladimer Puttin, `matched: true`, `match_score` 0.91 (similar spelling, labelled before each link), all five fields ok, 0.01 test USDC ([saved response](own/vladimer-puttin.json)). Sent after the count above. Request ID [`0x3d05b26de2ae370ded78f0ccdcc50552ab9e5a22421dbdf0a3c376345535dc8a`](https://devnode.telegraphprotocol.com/engine/v1/signal/0x3d05b26de2ae370ded78f0ccdcc50552ab9e5a22421dbdf0a3c376345535dc8a), receipt hash `0x9a738de702967e50fc7406101eb8a2818a60bbf7a6db3b749a8acf5385ef119c`.
 
 ## Our own benchmark traffic (not outside demand)
 
@@ -78,20 +99,23 @@ Full responses and receipts: [`bench/results/telegraph-cachet.json`](../bench/re
 
 ## Independent use (not ours)
 
-| Request ID (`signal_hash`) | Screened | Cachet's verdict |
-| --- | --- | --- |
-| `0x7f7fad82…` (full hash pending) | Bank Rossiya | `matched: true`, citing OFAC SDN entry 16681 (UKRAINE-EO13661), plus UK and EU entries |
-| `0x0e44822a…` (full hash pending) | Harju Metal OÜ, a fictional supplier from the builder's demo | `matched: false` across OFAC SDN, the US Consolidated Screening List, UK, EU and UN, each with a snapshot date |
+| Date and time (UTC) | Screened | Cachet's verdict | Request ID (`signal_hash`) | Raw record |
+| --- | --- | --- | --- | --- |
+| 2026-11-28 01:05:03 | Bank Rossiya | `matched: true`, OFAC SDN entry 16681 (UKRAINE-EO13661), plus UK and EU entries | [`0x7f7fad826cf56449d49dbf3c9a26a2beddfb8df6091aa9b460e2d3f5ca9dfa75`](https://devnode.telegraphprotocol.com/engine/v1/signal/0x7f7fad826cf56449d49dbf3c9a26a2beddfb8df6091aa9b460e2d3f5ca9dfa75) | [saved](independent/0x7f7fad82.json) |
+| 2026-11-28 01:05:17 | Harju Metal OÜ, a fictional supplier from the builder's demo | `matched: false` | [`0x0e44822ad57aee7dd6ad8743af611ee84ca359888056a42f41c83268b8aa310f`](https://devnode.telegraphprotocol.com/engine/v1/signal/0x0e44822ad57aee7dd6ad8743af611ee84ca359888056a42f41c83268b8aa310f) | [saved](independent/0x0e44822a.json) |
+| 2026-11-29 02:32:31 | "Harju Metal OÜ (illustrative supplier)", the builder's demo input | `matched: false` | [`0x70dfd9b3d2e8863019c502fe51922ef1a93b3c309e42a5770ce3e254b3d248b4`](https://devnode.telegraphprotocol.com/engine/v1/signal/0x70dfd9b3d2e8863019c502fe51922ef1a93b3c309e42a5770ce3e254b3d248b4) | [saved](independent/0x70dfd9b3.json) |
 
-Both were direct paid requests from another builder's app, made without our involvement. The builder reported that the answers agreed with their existing provider, that the entry IDs and dated snapshots were what that provider lacked, and that they plan to pin Cachet as a screen in their supplier check. [Discord message](https://discord.com/channels/1438396125609463881/1573302748940869652/1576041438544924675) (an independent builder; sign-in needed).
-
-The rows above come from the builder's message. The signal records, with request times and links, will be added once we have the full hashes.
+All three are direct paid requests of 0.01 test USDC from one wallet, `0x39d2…cd7e`, from another builder's app, made without our involvement. The builder reported on the first two that the answers agreed with their existing provider, that the entry IDs and dated snapshots were what that provider lacked, and that they plan to pin Cachet as a screen in their supplier check. [Discord message](https://discord.com/channels/1438396125609463881/1573302748940869652/1576041438544924675) (an independent builder; sign-in needed). Times and verdicts are from the signal records.
 
 Our own re-check, 30 November 2026: we sent the same two names to Cachet directly (free, not through Telegraph, so no receipt) and got the same verdicts, including OFAC SDN entry 16681. Responses: [Bank Rossiya](independent-recheck/bank-rossiya.json), [Harju Metal OÜ](independent-recheck/harju-metal.json).
 
+### A second independent tester
+
+An independent builder publicly reported checking 11 Cachet screens against OFAC, all correct (their report; requests not individually identified). [Public post](https://x.com/ThePythonBoy352/status/2127449214447706603).
+
 ### Direct paid requests from an unidentified caller
 
-Both asked for Cachet by Miner ID and paid 0.01 test USDC each from `0xbb36…0b63`, which is neither our test wallet nor our registration wallet. We did not send them and do not know who did. Verdicts and times are from the signal records.
+This wallet had sent 35 paid requests by the count above; two are listed. Both asked for Cachet by Miner ID and paid 0.01 test USDC each from `0xbb36…0b63`, which is neither our test wallet nor our registration wallet. We did not send them and do not know who did. Verdicts and times are from the signal records.
 
 | Date and time (UTC) | Screened | Cachet's verdict | Request ID (`signal_hash`) |
 | --- | --- | --- | --- |
