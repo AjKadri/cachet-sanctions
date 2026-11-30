@@ -55,6 +55,8 @@ const keys = (tokens) => {
   };
 };
 
+const PATRONYMIC_NAME = /^([\p{L}'-]+)\s+\p{L}+(?:ovich|evich|ovitch|evitch|ovna|evna|ichna)\s+([\p{L}'-]+)$/iu;
+
 // Every spelling under which a listed name can be found.
 function* variants(entry) {
   const names = [
@@ -78,6 +80,10 @@ function* variants(entry) {
     if (entry.entityType === "individual" && first && n.surname && n.given !== first) {
       yield { text: `${first} ${n.surname}`, listed: n.name, kind: n.kind, shortened: true };
     }
+    // Some lists (often the EU) give only the whole name. A Russian patronymic in the middle shows which
+    // word can be left out; other three-word names are not guessed at.
+    const parts = entry.entityType === "individual" && !n.given && !n.surname && n.name.match(PATRONYMIC_NAME);
+    if (parts) yield { text: `${parts[1]} ${parts[2]}`, listed: n.name, kind: n.kind, shortened: true };
   }
 }
 
