@@ -3,9 +3,10 @@
 **The sanctions Miner that shows its work:** screen a name or crypto wallet against the OFAC SDN, US Consolidated
 Screening, UK, EU and UN lists, and get each match with its listed name, list and entry ID, programme and link.
 
-**Benchmark, 27 Nov 2026: Cachet gave the right verdict on 49 of 50 questions we wrote ourselves, asked as paid requests through Telegraph. All 50 returned a receipt, and all 39 matches came back with their evidence lines.**
+**Benchmark, 27 Nov 2026: Cachet gave the right verdict on 49 of 50 questions we wrote ourselves, asked as paid requests through Telegraph. All 50 returned a receipt, and all 39 matched answers came back with their evidence lines.**
 
-Ranked requests for the same 50 questions, which Telegraph sent to other Miners, gave the right verdict on 31.
+On the same 50 questions: Cachet 49/50, another Miner asked by ID 46/50, the ranked route 31/50 (Telegraph sent those ranked
+requests to other Miners). Details: [bench/RESULTS.md](bench/RESULTS.md).
 
 | Right verdicts by category | Cachet |
 | --- | --- |
@@ -29,6 +30,13 @@ expected answer was the same. Full tables are in [bench/RESULTS.md](bench/RESULT
 A Telegraph Miner (ID **804211**, Intent `SANCTIONS_SCREENING_MATCH_GENERAL`), testnet, built for the Telegraph
 Season II hackathon.
 
+**Glossary**
+- **Miner:** a service that answers requests on Telegraph. **Intent:** the kind of question it answers.
+- **Signal:** Telegraph's public record of one request and its answer, at `/engine/v1/signal/<hash>`.
+- **By-ID request:** the caller names the Miner (`/engine/v1/ask/804211`).
+- **Ranked request:** the caller names no Miner and Telegraph chooses one (`/engine/v1/ask`).
+- **field_status:** the node's check on each answer field it returns: `ok`, `rejected` or `missing`.
+
 ## Try it
 
 **<https://sanctions.ajkadri.dev>** shows the recorded paid requests, then a free box: same engine, called
@@ -37,11 +45,12 @@ directly, no receipt. No wallet or login.
 ## Check it (about two minutes)
 
 1. **A paid request through Telegraph.** "Ramsan Kadyrow", 2026-11-27:
-   - request ID `0x5feeda7a2399e197822ecec398b2a0b062713af15d0621f6d1ddd160190e742a`
+   - request ID [`0x5feeda7a2399e197822ecec398b2a0b062713af15d0621f6d1ddd160190e742a`](https://devnode.telegraphprotocol.com/engine/v1/signal/0x5feeda7a2399e197822ecec398b2a0b062713af15d0621f6d1ddd160190e742a)
    - receipt hash `0xbeda0b4ae321b20b05fb7b51e9412cb9302f0ef3301d3b1a4c674dc9dcf702b2`
 
    All paid requests are in [evidence/requests.md](evidence/requests.md). Receipts settle by epoch and carry no
-   transaction hash.
+   transaction hash. In a raw receipt `"miner": "6209"` is Cachet's registration ID; the Telegraph signal shows
+   Miner 804211.
 2. **The matched entry on the official list.** That answer cites
    [OFAC SDN entry 23343](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=23343), Ramzan Akhmadovitch KADYROV.
 3. **The benchmark.** [Results](bench/RESULTS.md), [the 50 questions with their official sources](bench/questions.json),
@@ -69,8 +78,10 @@ in order: exact wallet address; normalised name and listed aliases; spacing, wor
 fuzzy and phonetic scoring. A name made only of very common words scores at most 0.7.
 
 The first five answer fields are the live Intent's response format (see `schema/`): `name`, `matched`, `matches`,
-`lists`, `match_score`. `reason` and `lists_checked` are extra and are not returned through Telegraph. Each item in
-`matches` is one line, `listed name | list and entry ID | programme | link`, at most five.
+`lists`, `match_score`. `reason` and `lists_checked` are extra: they are not part of the answer returned through Telegraph, but they are stored,
+with the screened name, in the public signal record. Each item in `matches` is one line,
+`listed name | list and entry ID | programme | link`, at most five; a fuzzy match has
+`similar spelling (score 0.91)` before the link.
 
 ## Lists and limits
 
@@ -92,17 +103,22 @@ Current dates: <https://sanctions.ajkadri.dev/health>.
 - The Consolidated Screening List file has no publication date; its date is when the file was last modified or fetched.
 - Fuzzy matching can miss unusual spellings. "Garantecs Europe" is the benchmark's miss.
 - Near-spellings of other listed entities can appear as candidates; these are labelled 'similar spelling' with their score, and each carries its entry ID so it can be checked.
-- The benchmark questions and the matcher have the same author. The matcher was not changed after the run.
-- Through Telegraph, our 50 requests by ID took a median 7.5 seconds end to end and at most 25; the node timed this
-  service at a median 0.3 seconds. Ranked requests did not reach this Miner.
+- Input with no letters or digits returns no match; it is not screened.
+- Non-Latin names match only listed spellings or what transliteration covers.
+- The benchmark questions and the matcher have the same author. The 27 November run used the matcher unchanged. On
+  30 November one rule was added (first name and surname for whole-name entries with a Russian patronymic); a free direct
+  rerun gave 49/50 with the same verdicts.
+- Through Telegraph, our 50 requests by ID took a median 7.2 seconds end to end and at most 25; the node timed this
+  service at a median 0.3 seconds. None of our 50 ranked benchmark requests reached this Miner.
 
 ## Run it yourself
 
 Needs Node 20 or newer, about 1.5 GB of free memory and network access to the five publishers.
 
 ```bash
+git clone https://github.com/AjKadri/cachet-sanctions && cd cachet-sanctions
 npm install
-npm run refresh
+npm run refresh   # downloads the five lists; takes about 2–3 minutes
 npm test
 npm start
 ```
@@ -116,24 +132,36 @@ curl -s -X POST http://localhost:3000/screen -H 'Content-Type: application/json'
 Expected: `"matched": true`, `"match_score": 0.93`, and three matches: EU `EU.226.40`, OFAC `23343` and UK
 `RUS0109`. List dates, and so details of the answer, change as the publishers update their files.
 
-To rerun the benchmark (Python 3.9 or newer):
+To rerun the benchmark against your local server. It writes only to `bench/results/local*`, which git ignores:
 
 ```bash
-python3 -B bench/build_questions.py
 node bench/run.mjs http://localhost:3000/screen bench/results/local.json
 python3 -B bench/grade.py "Local=bench/results/local.json"
 ```
 
-The paid run through Telegraph spends test USDC from your own escrow (cap in code, at most 2.5 in total) and
+This needs Python 3.9 or newer; results are in `bench/results/local-RESULTS.md`. `bench/build_questions.py` rebuilds the
+expected answers from your downloaded lists, and overwrites the tracked `bench/questions.json`.
+
+The paid benchmark through Telegraph spends test USDC from your own escrow (cap in code, at most 2.5 in total) and
 skips anything already saved, so move `bench/results/telegraph-*.json` aside first:
 
 ```bash
-PRIVATE_KEY=your-testnet-key node bench/telegraph.mjs cachet
+node --env-file=.env bench/telegraph.mjs cachet
 ```
 
 Responses served by other Miners are published without anything that identifies them (`bench/publish.py`).
 
-The first command rebuilds the questions' sources from your downloaded lists, and the last rewrites `bench/RESULTS.md`.
+## Send one request through Telegraph
+
+Testnet only. Put the key of a test wallet in `.env` (`PRIVATE_KEY=`, see `.env.example`; never commit it) with at least
+0.01 test USDC in [Telegraph escrow](https://anjoman.ai/docs/using/escrow-inference). The script signs one payment of at
+most 0.01, never retries, and prints the answer, receipt, `field_status` and signal link:
+
+```bash
+node --env-file=.env scripts/ask.mjs "Ramsan Kadyrow"
+```
+
+A match should show all five fields `ok`. A no-match answer shows `matches` as `missing`, because the list is empty.
 
 ## Deployment
 

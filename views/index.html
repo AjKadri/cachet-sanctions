@@ -11,6 +11,7 @@
   <h1>Cachet Sanctions</h1>
   <p class="lead">Screen a name or crypto wallet against five official sanctions lists. Every match names the
   listed entry, its list and entry ID, the programme and a link.</p>
+  <p><a href="https://github.com/AjKadri/cachet-sanctions" rel="noopener noreferrer">Code, evidence and benchmark on GitHub</a></p>
   <p>Telegraph Miner <strong>804211</strong>, Intent <code>SANCTIONS_SCREENING_MATCH_GENERAL</code>. Testnet. Hackathon entry.</p>
   <p class="note glossary"><strong>Miner:</strong> a service that answers requests on Telegraph.
   <strong>Intent:</strong> the kind of question it answers.
@@ -53,7 +54,7 @@
 
   <section aria-labelledby="bench">
     <h2 id="bench">Benchmark</h2>
-    <p><strong>Benchmark, 27 Nov 2026: Cachet gave the right verdict on 49 of 50 questions we wrote ourselves, asked as paid requests through Telegraph. All 50 returned a receipt, and all 39 matches came back with their evidence lines.</strong></p>
+    <p><strong>Benchmark, 27 Nov 2026: Cachet gave the right verdict on 49 of 50 questions we wrote ourselves, asked as paid requests through Telegraph. All 50 returned a receipt, and all 39 matched answers came back with their evidence lines.</strong></p>
     <p>Ranked requests for the same 50 questions, which Telegraph sent to other Miners, gave the right verdict on 31.</p>
     <table>
       <thead><tr><th>Right verdicts by category</th><th>Cachet</th></tr></thead>
@@ -89,7 +90,9 @@
       <li>No date of birth, country or entity type filters: the Intent takes only a name.</li>
       <li>Only these five lists. Wallet addresses come from the OFAC SDN list only.</li>
       <li>Fuzzy matching can miss unusual spellings.</li>
-      <li>Our 50 requests through Telegraph took a median 7.5 seconds end to end (at most 25); our part about 0.3.</li>
+      <li>Input with no letters or digits returns no match; it is not screened.</li>
+      <li>Non-Latin names match only listed spellings or what transliteration covers.</li>
+      <li>Our 50 requests through Telegraph took a median 7.2 seconds end to end (at most 25); our part about 0.3.</li>
     </ul>
   </section>
 </main>
