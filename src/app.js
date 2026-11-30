@@ -9,7 +9,7 @@ import { SOURCES } from "./store.js";
 const MINER_YAML = readFileSync(new URL("../deploy/miner.yaml", import.meta.url));
 
 // `state` is replaced in place on refresh: { lists: Map, index }.
-export function createApp(state) {
+export function createApp(state, { logRequest = () => {} } = {}) {
   const app = express();
   app.disable("x-powered-by");
   app.use(express.json({ limit: "32kb" }));
@@ -17,11 +17,14 @@ export function createApp(state) {
   const handle = (req, res) => {
     // A "clear" answer is only safe when every list is loaded.
     if (state.lists.size < SOURCES.length) {
+      logRequest(req, null, 503);
       return res.status(503).json({ error: "lists not fully loaded; screening unavailable" });
     }
     const input = req.body?.name ?? req.query.name;
     const answer = screen(state, typeof input === "string" ? input : "");
-    res.status(answer.matched === null ? 400 : 200).json(answer);
+    const status = answer.matched === null ? 400 : 200;
+    logRequest(req, answer, status);
+    res.status(status).json(answer);
   };
   app.get("/screen", handle);
   app.post("/screen", handle);

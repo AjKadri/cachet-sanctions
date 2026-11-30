@@ -7,6 +7,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { createApp } from "./app.js";
 import { buildIndex } from "./match.js";
+import { requestLogger } from "./requestlog.js";
 import { SOURCES, loadAll } from "./store.js";
 
 const dir = process.env.DATA_DIR || "data";
@@ -17,7 +18,8 @@ const RETIRE_AFTER_MS = 10_000;
 
 async function serve() {
   const lists = await loadAll(dir, (s, e) => console.error(`${s.key}: no usable copy on disk (${e.code ?? e.message})`));
-  const server = createApp({ lists, index: buildIndex(lists) }).listen(port, host, () => process.send({ lists: lists.size }));
+  const logRequest = requestLogger(process.env.REQUEST_LOG || "logs/requests.jsonl");
+  const server = createApp({ lists, index: buildIndex(lists) }, { logRequest }).listen(port, host, () => process.send({ lists: lists.size }));
   server.keepAliveTimeout = 65_000;
 }
 

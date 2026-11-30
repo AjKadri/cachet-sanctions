@@ -18,7 +18,7 @@ NoNewPrivileges=true
 ProtectSystem=strict
 ProtectHome=true
 PrivateTmp=true
-ReadWritePaths=/opt/cachet-sanctions/data
+ReadWritePaths=/opt/cachet-sanctions/data /opt/cachet-sanctions/logs
 
 [Install]
 WantedBy=multi-user.target
