@@ -75,6 +75,19 @@ export async function refreshAll(dir, previous = new Map(), onError = () => {}) 
   return lists;
 }
 
+// True if any list is missing or was fetched longer ago than maxAgeMs.
+export async function isOutdated(dir, maxAgeMs, now = Date.now()) {
+  for (const source of SOURCES) {
+    try {
+      const meta = JSON.parse(await readFile(paths(dir, source.key).meta, "utf8"));
+      if (now - Date.parse(meta.fetchedAt) > maxAgeMs) return true;
+    } catch {
+      return true;
+    }
+  }
+  return false;
+}
+
 export async function loadAll(dir, onError = () => {}) {
   const lists = new Map();
   for (const source of SOURCES) {

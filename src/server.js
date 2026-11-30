@@ -3,17 +3,16 @@
 // so requests never pause.
 import cluster from "node:cluster";
 import { fork } from "node:child_process";
-import { readFile } from "node:fs/promises";
-import path from "node:path";
 import { createApp } from "./app.js";
 import { buildIndex } from "./match.js";
 import { requestLogger } from "./requestlog.js";
-import { SOURCES, loadAll } from "./store.js";
+import { SOURCES, isOutdated, loadAll } from "./store.js";
 
 const dir = process.env.DATA_DIR || "data";
 const port = Number(process.env.PORT || 3000);
 const host = process.env.HOST || "127.0.0.1";
-const every = Number(process.env.REFRESH_HOURS || 24) * 3_600_000;
+const HOUR = 3_600_000;
+const every = Number(process.env.REFRESH_HOURS || 24) * HOUR;
 const RETIRE_AFTER_MS = 10_000;
 
 async function serve() {
@@ -67,17 +66,10 @@ function supervise() {
       fork(new URL("./refresh.js", import.meta.url), { stdio: "inherit" }).once("exit", resolve);
     }).then(replace);
 
-  // True if any list is missing or older than the refresh interval.
-  const outdated = async () => {
-    for (const source of SOURCES) {
-      try {
-        const meta = JSON.parse(await readFile(path.join(dir, `${source.key}.meta.json`), "utf8"));
-        if (Date.now() - Date.parse(meta.fetchedAt) > every) return true;
-      } catch {
-        return true;
-      }
-    }
-    return false;
+  // Checked hourly, so a restart cannot push the next refresh a day out. The hour of margin stops a
+  // list fetched just under `every` ago from waiting another full check.
+  const check = async () => {
+    if (await isOutdated(dir, every - HOUR)) await refresh();
   };
 
   for (const signal of ["SIGTERM", "SIGINT"]) {
@@ -89,10 +81,8 @@ function supervise() {
   }
 
   replace()
-    .then(async () => {
-      if (await outdated()) await refresh();
-    })
-    .then(() => setInterval(() => refresh().catch((e) => console.error(`refresh failed: ${e.message}`)), every));
+    .then(check)
+    .then(() => setInterval(() => check().catch((e) => console.error(`refresh failed: ${e.message}`)), HOUR));
 }
 
 if (cluster.isPrimary) supervise();
