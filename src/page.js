@@ -8,8 +8,9 @@ const RECEIPTS = JSON.parse(read("../public/receipts.json"));
 const ENTITIES = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
 const esc = (value) => String(value).replace(/[&<>"']/g, (c) => ENTITIES[c]);
 
-// A match line is "name | list entry ID | programme | link".
-function matchItem(line) {
+// A match line is "name | list entry ID | programme | link", with "similar spelling" before the link
+// when the match is fuzzy. The link is always last.
+export function matchItem(line) {
   const parts = line.split(" | ");
   const link = /^https?:\/\//.test(parts.at(-1)) ? parts.pop() : null;
   const source = link ? `<a href="${esc(link)}" rel="noopener noreferrer">Official source</a>` : "";
@@ -29,6 +30,7 @@ function receipt(r) {
   return `<article class="receipt">
 <h3>${esc(r.question)}: ${r.result.matched ? "matched" : "no match"}</h3>
 <dl>${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
+<p><a href="https://devnode.telegraphprotocol.com/engine/v1/signal/${esc(r.requestId)}" rel="noopener noreferrer">Telegraph signal record</a> (the Miner there is 804211; the receipt's "6209" is its registration ID).</p>
 <details><summary>${r.result.matches.length} matches, with official sources</summary><ul class="matches">${r.result.matches.map(matchItem).join("")}</ul></details>
 <details><summary>Raw receipt</summary><pre>${esc(JSON.stringify(r.receipt, null, 2))}</pre></details>
 </article>`;

@@ -25,8 +25,8 @@ function describe(hit) {
     `${plain(primary)}${alias}`,
     `${plain(listName(hit).split(" - ")[0])} entry ${entryId}`,
     `programme ${plain(programmes.join(", ")) || "not stated"}`,
-    url,
     ...(hit.matchedOn.startsWith("fuzzy spelling") ? [`similar spelling (score ${hit.score.toFixed(2)})`] : []),
+    url,
   ].join(" | ");
 }
 
@@ -69,7 +69,7 @@ export function screen({ index, lists }, input) {
     matched,
     matches: hits.slice(0, MAX_MATCHES).map(describe),
     lists: matched ? [...new Set(hits.map((h) => `${listName(h)} (${h.list.listDate}${h.list.stale ? ", refresh failed, last good copy" : ""})`))] : checked,
-    match_score: matched ? hits[0].score : 0,
+    match_score: matched ? Number(hits[0].score.toFixed(2)) : 0,
     reason: reason + cut,
     lists_checked: checked,
   };

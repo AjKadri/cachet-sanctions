@@ -7,7 +7,8 @@ function el(tag, text, className) {
   return node;
 }
 
-// A match line is "name | list entry ID | programme | link".
+// A match line is "name | list entry ID | programme | link", with "similar spelling" before the link
+// when the match is fuzzy. The link is always last.
 function matchItem(line) {
   const parts = line.split(" | ");
   const link = /^https?:\/\//.test(parts.at(-1)) ? parts.pop() : null;
