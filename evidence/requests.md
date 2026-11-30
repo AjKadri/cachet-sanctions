@@ -4,7 +4,7 @@ Paid requests sent to Cachet Sanctions (Miner 804211). Receipts settle by epoch 
 
 ## Our own testing (not outside demand)
 
-Two requests we sent ourselves, paid in test USDC from our own test wallet.
+Requests we sent ourselves, paid in test USDC from our own test wallet.
 
 | Date and time (UTC) | Question | Request ID (`signal_hash`) | Receipt hash | Epoch | Amount | `field_status` |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12,6 +12,8 @@ Two requests we sent ourselves, paid in test USDC from our own test wallet.
 | 2026-11-27 08:28:58 | Huawei Technologies Co., Ltd. | `0x358b71f4b43e0ddd308c5d98a7d38179d9b928b58464b78d8f433cf2d79cf6a3` | `0x4bc7598b102c581d1292a261c3ff37bdba3eb9a3a7513691d485f30743fde4fb` | 65 | 0.01 | all five ok |
 
 Full answers and receipts: [`public/receipts.json`](../public/receipts.json).
+
+Check of the similar-spelling label, sent by us from our test wallet: 2026-11-30 20:39:11, Rossita Bank, `matched: true` (OFAC SDN entry 51760; near-spellings labelled), all five fields ok, 0.01 test USDC. Request ID [`0xf654e093c184b85fe9cebd71300b771013ace97fd992cafcc3def954fa726676`](https://devnode.telegraphprotocol.com/engine/v1/signal/0xf654e093c184b85fe9cebd71300b771013ace97fd992cafcc3def954fa726676), receipt hash `0x5f33b78a7b6b2f30f8300c1d14ac910ab485f7bfeca44144ed1d4f726758f05e`.
 
 Demonstration for use case #58, sent by us from our test wallet: 2026-11-30 22:06:10, Hikvision, `matched: true` (Entity List), all five fields ok, 0.01 test USDC. Request ID [`0xdd92232bd01496d5eee711567b344b6c952b4912dc0ff1604e88bc65ea8bff05`](https://devnode.telegraphprotocol.com/engine/v1/signal/0xdd92232bd01496d5eee711567b344b6c952b4912dc0ff1604e88bc65ea8bff05), receipt hash `0x896f0c5a10793e1fc3cf8d990670a39f0632f0988c312e0a1996b64c53f8c251`.
 
