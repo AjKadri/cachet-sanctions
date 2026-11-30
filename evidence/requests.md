@@ -84,3 +84,12 @@ Both were direct paid requests from another builder's app, made without our invo
 The rows above come from the builder's message. The signal records, with request times and links, will be added once we have the full hashes.
 
 Our own re-check, 30 November 2026: we sent the same two names to Cachet directly (free, not through Telegraph, so no receipt) and got the same verdicts, including OFAC SDN entry 16681. Responses: [Bank Rossiya](independent-recheck/bank-rossiya.json), [Harju Metal OÜ](independent-recheck/harju-metal.json).
+
+### Direct paid requests from an unidentified caller
+
+Both asked for Cachet by Miner ID and paid 0.01 test USDC each from `0xbb36…0b63`, which is neither our test wallet nor our registration wallet. We did not send them and do not know who did. Verdicts and times are from the signal records.
+
+| Date and time (UTC) | Screened | Cachet's verdict | Request ID (`signal_hash`) |
+| --- | --- | --- | --- |
+| 2026-11-30 19:27:55 | Viktor Bout | `matched: true`, `match_score` 0.93, OFAC SDN entry 8279 first | [`0x0ea7cee0a6e691e206705e109b20e2d206684b0e7c6b1c6de3db01100669f472`](https://devnode.telegraphprotocol.com/engine/v1/signal/0x0ea7cee0a6e691e206705e109b20e2d206684b0e7c6b1c6de3db01100669f472) |
+| 2026-11-30 19:35:33 | Apple Inc. | `matched: false` | [`0x6f0008c90d9f33e7e9cca9c247f9a4af5868e6a9b052146c12ebfa9a2f9f2b8e`](https://devnode.telegraphprotocol.com/engine/v1/signal/0x6f0008c90d9f33e7e9cca9c247f9a4af5868e6a9b052146c12ebfa9a2f9f2b8e) |
