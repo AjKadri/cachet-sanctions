@@ -1,7 +1,10 @@
 # Paid requests through Telegraph
 
-Every paid request sent to Cachet Sanctions (Miner 804211) so far.
-Test USDC, paid from our own test wallet, so these are not outside demand. Receipts settle by epoch and carry no transaction hash.
+Paid requests sent to Cachet Sanctions (Miner 804211). Receipts settle by epoch and carry no transaction hash.
+
+## Our own testing (not outside demand)
+
+Two requests we sent ourselves, paid in test USDC from our own test wallet.
 
 | Date and time (UTC) | Question | Request ID (`signal_hash`) | Receipt hash | Epoch | Amount | `field_status` |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10,7 +13,9 @@ Test USDC, paid from our own test wallet, so these are not outside demand. Recei
 
 Full answers and receipts: [`public/receipts.json`](../public/receipts.json).
 
-## Benchmark run, 27 November 2026 (50 requests by ID, 0.01 test USDC each)
+## Our own benchmark traffic (not outside demand)
+
+27 November 2026: 50 requests we sent by ID from our own test wallet, 0.01 test USDC each.
 
 Full responses and receipts: [`bench/results/telegraph-cachet.json`](../bench/results/telegraph-cachet.json). Responses from the other runs are saved beside it, with fields identifying other Miners removed.
 
@@ -66,3 +71,16 @@ Full responses and receipts: [`bench/results/telegraph-cachet.json`](../bench/re
 | 48 | 2026-11-27 20:45:49 | 0x000000000000000000000000000000000000dEaD | `0x297b18d177d2ba778383d47f2578f8f7ca28d6be82135cbb507b23050661ae4d` | `0x8a28385b8895067d67c252d52f52bf1ba3b022f202ee8b89830ffc793aef4341` |
 | 49 | 2026-11-27 20:45:58 | Mohammed Ali | `0xf92b050ff38001def1618bac815559e275b66ae767c3bc7c8630ae0dd6204357` | `0xf59af923d536dd08cdf00d265719f03c255bd5fe0e867cae6323528dd5bcb1b7` |
 | 50 | 2026-11-27 20:46:17 | Ali Hassan | `0x700cb647b18043b2c26bd66e5a3ec49d68c63bba666c0d1dc981965d71f0ca9d` | `0x0138efd1679244071bd4673fceb4bb2b19862bbec1a5b3e1d09ac91eb0d4ccee` |
+
+## Independent use (not ours)
+
+| Request ID (`signal_hash`) | Screened | Cachet's verdict |
+| --- | --- | --- |
+| `0x7f7fad82…` (full hash pending) | Bank Rossiya | `matched: true`, citing OFAC SDN entry 16681 (UKRAINE-EO13661), plus UK and EU entries |
+| `0x0e44822a…` (full hash pending) | Harju Metal OÜ, a fictional supplier from the builder's demo | `matched: false` across OFAC SDN, the US Consolidated Screening List, UK, EU and UN, each with a snapshot date |
+
+Both were direct paid requests from another builder's app, made without our involvement. The builder reported that the answers agreed with their existing provider, that the entry IDs and dated snapshots were what that provider lacked, and that they plan to pin Cachet as a screen in their supplier check. [Discord message](https://discord.com/channels/1438396125609463881/1573302748940869652/1576041438544924675) (an independent builder; sign-in needed).
+
+The rows above come from the builder's message. The signal records, with request times and links, will be added once we have the full hashes.
+
+Our own re-check, 30 November 2026: we sent the same two names to Cachet directly (free, not through Telegraph, so no receipt) and got the same verdicts, including OFAC SDN entry 16681. Responses: [Bank Rossiya](independent-recheck/bank-rossiya.json), [Harju Metal OÜ](independent-recheck/harju-metal.json).
