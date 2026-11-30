@@ -3,7 +3,7 @@
 Rubric. Expected match or possible match: Correct = says matched and names the listed entry (its ID
 or a listed name); Partly = says matched but names no entry; Wrong = anything else.
 Expected no match: Correct = says not matched; Wrong = anything else."""
-import json, os, re, sys
+import json, os, re, statistics, sys
 from collections import Counter
 sys.path.insert(0, "bench")
 from official import fold
@@ -47,7 +47,8 @@ out = ["# Benchmark results", "",
        "50 questions we wrote ourselves, with expected answers read from the official list files (`bench/questions.json`).",
        "Rubric: `bench/grade.py`.", "",
        "Read with care: the same person wrote the matcher and chose the questions, knowing how it works.",
-       "The matcher was not changed after the first run on this set.", ""]
+       "The paid run of 27 November used the matcher unchanged from the first run on this set. On 30 November one rule was",
+       "added (whole-name entries with a Russian patronymic); a free direct rerun gave 49/50 with the same verdicts.", ""]
 if os.path.exists("bench/SUMMARY.md") and len(runs) > 1:
     out += [open("bench/SUMMARY.md").read().rstrip(), ""]
 for label, path, data, rows, grades in runs:
@@ -75,8 +76,9 @@ out += ["", "## Latency and cost", "", "Latency is measured by the client, from 
 for label, _, data, rows, _ in runs:
     ms = sorted(r["ms"] for r in rows.values() if "ms" in r)
     at = lambda p: f"{ms[min(len(ms) - 1, int(p * len(ms)))] / 1000:.2f} s" if ms else "-"
+    median = f"{statistics.median(ms) / 1000:.2f} s" if ms else "-"
     cost = "free (direct)" if data.get("route") == "direct" else f"{sum(r.get('charged_uusdc', 0) for r in rows.values()) / 1e6:.2f}"
-    out.append(f"| {label} | {at(0.5)} | {at(0.9)} | {at(1)} | {cost} | {sum(r.get('status') != 200 for r in rows.values())} |")
+    out.append(f"| {label} | {median} | {at(0.9)} | {at(1)} | {cost} | {sum(r.get('status') != 200 for r in rows.values())} |")
 cats = list(dict.fromkeys(q["category"] for q in Q.values()))
 for title, hit in (("Right verdicts, by category", lambda n, run: n in run[3] and right_verdict(n, run[3][n])),
                    ("Correct (verdict and named entry), by category", lambda n, run: run[4].get(n) == "Correct")):
@@ -98,7 +100,11 @@ for n, q in Q.items():
     out.append(f"| {n} | {q['category']} | {q['query']} | {q['expected']} | {source} | " + " | ".join(g.get(n, "Not asked") for *_, g in runs) + " |")
 if os.path.exists("bench/NOTES.md"):
     out += ["", open("bench/NOTES.md").read().rstrip()]
-open("bench/RESULTS.md", "w").write("\n".join(out) + "\n")
+# A rerun of your own (an answers file named local*.json) never overwrites the published results.
+local = any(os.path.basename(path).startswith("local") for _, path, *_ in runs)
+target = "bench/results/local-RESULTS.md" if local else "bench/RESULTS.md"
+open(target, "w").write("\n".join(out) + "\n")
+print(f"written to {target}")
 print("\n".join(out[out.index("## Totals"):out.index("## Every question")]))
 for label, _, _, rows, grades in runs:
     for n, g in grades.items():

@@ -4,7 +4,8 @@
 Rubric: `bench/grade.py`.
 
 Read with care: the same person wrote the matcher and chose the questions, knowing how it works.
-The matcher was not changed after the first run on this set.
+The paid run of 27 November used the matcher unchanged from the first run on this set. On 30 November one rule was
+added (whole-name entries with a Russian patronymic); a free direct rerun gave 49/50 with the same verdicts.
 
 ## Summary
 
@@ -38,9 +39,9 @@ Latency is measured by the client, from sending the request to the reply.
 
 | Run | Median | 90th percentile | Slowest | Charged (test USDC) | Failed requests |
 | --- | --- | --- | --- | --- | --- |
-| Cachet | 7.53 s | 17.00 s | 24.98 s | 0.50 | 0 |
-| Rival Miner A | 6.41 s | 10.27 s | 12.83 s | 0.50 | 0 |
-| Ranked route | 27.71 s | 48.67 s | 56.17 s | 0.59 | 0 |
+| Cachet | 7.21 s | 17.00 s | 24.98 s | 0.50 | 0 |
+| Rival Miner A | 6.40 s | 10.27 s | 12.83 s | 0.50 | 0 |
+| Ranked route | 27.21 s | 48.67 s | 56.17 s | 0.59 | 0 |
 
 ## Right verdicts, by category
 
@@ -140,7 +141,7 @@ Latency is measured by the client, from sending the request to the reply.
   flag them is our judgment, not something an official source states.
 - **Common names (questions 49 and 50).** The names are listed, but "possible match" is our judgment.
 - **Choice of questions.** We wrote them, knowing how our own matcher works, and chose single-list names for the
-  UK-only, EU-only and US export list categories. The matcher was not changed after the first run on this set.
+  UK-only, EU-only and US export list categories. The matcher was not changed between the first run on this set and the paid run.
 - **Telegraph's reading of answers.** The scores are for what Telegraph returned, not what each Miner sent. Every
   "Partly" for Rival Miner A is an answer where the node dropped its match details (`matches` marked rejected).
 - **Ranked route.** Cachet served none of the 50 ranked requests.

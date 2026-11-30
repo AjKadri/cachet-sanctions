@@ -9,7 +9,7 @@
   flag them is our judgment, not something an official source states.
 - **Common names (questions 49 and 50).** The names are listed, but "possible match" is our judgment.
 - **Choice of questions.** We wrote them, knowing how our own matcher works, and chose single-list names for the
-  UK-only, EU-only and US export list categories. The matcher was not changed after the first run on this set.
+  UK-only, EU-only and US export list categories. The matcher was not changed between the first run on this set and the paid run.
 - **Telegraph's reading of answers.** The scores are for what Telegraph returned, not what each Miner sent. Every
   "Partly" for Rival Miner A is an answer where the node dropped its match details (`matches` marked rejected).
 - **Ranked route.** Cachet served none of the 50 ranked requests.

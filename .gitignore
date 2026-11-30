@@ -1,5 +1,6 @@
 node_modules/
 logs/
+bench/results/local*
 data/
 .env
 notes/

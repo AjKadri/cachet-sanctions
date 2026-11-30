@@ -4,7 +4,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 const url = process.argv[2] ?? "https://sanctions.ajkadri.dev/screen";
-const out = process.argv[3] ?? "bench/results/cachet-direct.json";
+const out = process.argv[3] ?? "bench/results/local.json";
 const { questions } = JSON.parse(readFileSync(new URL("./questions.json", import.meta.url), "utf8"));
 
 const answers = [];
