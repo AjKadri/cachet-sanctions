@@ -3,60 +3,85 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cachet Sanctions: the sanctions Miner that shows its work</title>
-<link rel="stylesheet" href="style.css">
+<title>Screen a name · Cachet Sanctions</title>
+<meta name="description" content="Free direct sanctions check against five official lists, and the recorded paid requests through Telegraph.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<main>
-  <h1>Cachet Sanctions</h1>
-  <p class="lead">Screen a name or crypto wallet against five official sanctions lists. Every match names the
-  listed entry, its list and entry ID, the programme and a link.</p>
-  <p><a href="https://github.com/AjKadri/cachet-sanctions" rel="noopener noreferrer">Code, evidence and benchmark on GitHub</a></p>
-  <p>Telegraph Miner <strong>804211</strong>, Intent <code>SANCTIONS_SCREENING_MATCH_GENERAL</code>. Testnet. Hackathon entry.</p>
-  <p class="note glossary"><strong>Miner:</strong> a service that answers requests on Telegraph.
-  <strong>Intent:</strong> the kind of question it answers.
-  <strong>Epoch:</strong> the numbered period in which Telegraph settles payments.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a class="mark" href="/">Cachet</a>
+  <nav aria-label="Main">
+    <a href="/app" aria-current="page">App</a>
+    <a href="https://github.com/AjKadri/cachet-sanctions" rel="noopener noreferrer">GitHub</a>
+    <a href="https://github.com/AjKadri/cachet-sanctions/blob/main/evidence/requests.md" rel="noopener noreferrer">Evidence</a>
+  </nav>
+</header>
 
-  <section aria-labelledby="proof">
+<main id="main">
+  <div class="wrap appHead">
+    <p class="eyebrow">Cachet Sanctions · Miner 804211 · Testnet · Hackathon entry</p>
+    <h1>Screen a name or a wallet.</h1>
+    <p class="lead">Screen a name or crypto wallet against five official sanctions lists. Every match names the
+    listed entry, its list and entry ID, the programme and a link.</p>
+    <div class="actions">
+      <a class="btn" href="#try">Screen a name <span class="arrow" aria-hidden="true">↓</span></a>
+      <a class="btn line" href="https://github.com/AjKadri/cachet-sanctions" rel="noopener noreferrer">Code, evidence and benchmark on GitHub</a>
+    </div>
+    <p class="small measure">Telegraph Miner <strong>804211</strong>, Intent <code>SANCTIONS_SCREENING_MATCH_GENERAL</code>.
+    <strong>Miner:</strong> a service that answers requests on Telegraph.
+    <strong>Intent:</strong> the kind of question it answers.
+    <strong>Epoch:</strong> the numbered period in which Telegraph settles payments.</p>
+  </div>
+
+  <section class="wrap block" aria-labelledby="proof">
     <h2 id="proof">Proof: paid requests through Telegraph</h2>
-    <p class="note"><strong>Recorded, not live.</strong> We sent these on 27 November 2026 with a test wallet of our own.
+    <p class="small measure"><strong>Recorded, not live.</strong> We sent these on 27 November 2026 with a test wallet of our own.
     This page sends no paid requests. Each receipt settles by epoch and carries no transaction hash.
-    <a href="receipts.json">Raw records</a>.</p>
+    <a href="/receipts.json">Raw records</a>.</p>
+    <div class="receipts">
     <!--receipts-->
+    </div>
   </section>
 
-  <section aria-labelledby="try">
+  <section class="wrap block" aria-labelledby="try">
     <h2 id="try">Try it free</h2>
-    <p class="note"><strong>Same engine, called directly: free, no receipt.</strong> Request times, verdicts and caller IPs are logged for operations; screened names are not stored.</p>
-    <form id="form" action="screen" method="get">
-      <label for="name">Name or wallet address</label>
-      <div class="row"><input id="name" name="name" maxlength="300" autocomplete="off" required><button type="submit">Screen</button></div>
-    </form>
-    <p class="examples">Try:
-      <button type="button">Ramsan Kadyrow</button>
-      <button type="button">0x252a8bd2319d8a555b872990601221b3a2053bce</button>
-      <button type="button">Hikvision</button>
-      <button type="button">Mohammed Ali</button>
-      <button type="button">Hidden Cobra Brewing Company</button>
-    </p>
-    <div id="answer" aria-live="polite"></div>
+    <p class="measure"><strong>Free direct check, same engine; paid requests go through Telegraph.</strong></p>
+    <p class="small measure">Request times, verdicts and caller IPs are logged for operations; screened names are not stored.</p>
+    <div class="measure">
+      <form id="form" action="/screen" method="get">
+        <label for="name">Name or wallet address</label>
+        <div class="row"><input id="name" name="name" maxlength="300" autocomplete="off" required><button class="btn" type="submit">Screen <span class="arrow" aria-hidden="true">→</span></button></div>
+      </form>
+      <ul class="chips" aria-label="Examples">
+        <li><button class="chip" type="button" data-q="Ramsan Kadyrow" aria-pressed="false">Ramsan Kadyrow<small>spelling variant</small></button></li>
+        <li><button class="chip" type="button" data-q="0x252a8bd2319d8a555b872990601221b3a2053bce" aria-pressed="false">0x252a…3bce<small>OFAC-listed ETH wallet</small></button></li>
+        <li><button class="chip" type="button" data-q="Hikvision" aria-pressed="false">Hikvision<small>BIS Entity List</small></button></li>
+        <li><button class="chip" type="button" data-q="Mohammed Ali" aria-pressed="false">Mohammed Ali<small>common name</small></button></li>
+        <li><button class="chip" type="button" data-q="Nestlé S.A." aria-pressed="false">Nestlé S.A.<small>clear</small></button></li>
+      </ul>
+      <div id="answer" aria-live="polite"></div>
+    </div>
   </section>
 
-  <section aria-labelledby="check">
+  <section class="wrap block" aria-labelledby="check">
     <h2 id="check">Check it yourself</h2>
-    <ol>
+    <ol class="plain measure">
       <li>Take a recorded receipt above and note its request ID and Miner ID.</li>
       <li>Click a match's link and find the same entry on the official list. OFAC links open the entry itself;
       UK and UN links open the list page, EU links the legal act, other US lists their source page.</li>
-      <li>Read the <a href="benchmark.md">benchmark</a> (<a href="https://github.com/AjKadri/cachet-sanctions/tree/main/bench/results" rel="noopener noreferrer">saved responses</a>) and its <a href="questions.json">50 questions with sources</a>.</li>
+      <li>Read the <a href="/benchmark.md">benchmark</a> (<a href="https://github.com/AjKadri/cachet-sanctions/tree/main/bench/results" rel="noopener noreferrer">saved responses</a>) and its <a href="/questions.json">50 questions with sources</a>.</li>
     </ol>
   </section>
 
-  <section aria-labelledby="bench">
+  <section class="wrap block" aria-labelledby="bench">
     <h2 id="bench">Benchmark</h2>
-    <p><strong>Benchmark, 27 Nov 2026: Cachet gave the right verdict on 49 of 50 questions we wrote ourselves, asked as paid requests through Telegraph. All 50 returned a receipt, and all 39 matched answers came back with their evidence lines.</strong></p>
-    <p>Ranked requests for the same 50 questions, which Telegraph sent to other Miners, gave the right verdict on 31.</p>
-    <table>
+    <p class="measure"><strong>Benchmark, 27 Nov 2026: Cachet gave the right verdict on 49 of 50 questions we wrote ourselves, asked as paid requests through Telegraph. All 50 returned a receipt, and all 39 matched answers came back with their evidence lines.</strong></p>
+    <p class="measure">Ranked requests for the same 50 questions, which Telegraph sent to other Miners, gave the right verdict on 31.</p>
+    <table class="measure">
       <thead><tr><th>Right verdicts by category</th><th>Cachet</th></tr></thead>
       <tbody>
         <tr><td>Listed aliases</td><td>7/7</td></tr>
@@ -72,20 +97,20 @@
         <tr><td>Common names</td><td>2/2</td></tr>
       </tbody>
     </table>
-    <p class="note">Two expected matches ("Hidden Cobra", "Guardians of Peace") are weak aliases, which
+    <p class="small measure">Two expected matches ("Hidden Cobra", "Guardians of Peace") are weak aliases, which
     <a href="https://ofac.treasury.gov/faqs/124" rel="noopener noreferrer">OFAC FAQ 124</a> says OFAC does not generally
     expect firms to screen for. Without them it is 47 of 48. Rebuilt from lists downloaded after the run, all 50
-    expected answers were the same. Full tables are in the <a href="benchmark.md">benchmark</a>.</p>
+    expected answers were the same. Full tables are in the <a href="/benchmark.md">benchmark</a>.</p>
   </section>
 
-  <section aria-labelledby="lists">
+  <section class="wrap block" aria-labelledby="lists">
     <h2 id="lists">Lists loaded now</h2>
     <table><thead><tr><th>List</th><th>List date</th><th>Entries</th></tr></thead><tbody><!--lists--></tbody></table>
   </section>
 
-  <section aria-labelledby="limits">
+  <section class="wrap block" aria-labelledby="limits">
     <h2 id="limits">Limits</h2>
-    <ul>
+    <ul class="plain measure">
       <li>Screening support, not legal advice. A name match needs an identity check.</li>
       <li>No date of birth, country or entity type filters: the Intent takes only a name.</li>
       <li>Only these five lists. Wallet addresses come from the OFAC SDN list only.</li>
@@ -96,6 +121,18 @@
     </ul>
   </section>
 </main>
-<script type="module" src="page.js"></script>
+
+<footer class="foot appEnd">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="/app">App</a>
+      <a href="https://github.com/AjKadri/cachet-sanctions" rel="noopener noreferrer">GitHub</a>
+      <span>Video (coming soon)</span>
+      <a href="https://github.com/AjKadri/cachet-sanctions/blob/main/evidence/requests.md" rel="noopener noreferrer">Evidence</a>
+    </nav>
+    <p>Telegraph Hackathon Season II entry</p>
+  </div>
+</footer>
+<script type="module" src="/page.js"></script>
 </body>
 </html>

@@ -143,10 +143,10 @@ test("the judge page, receipts and benchmark are served", async () => {
   const server = createApp(state).listen(0);
   const base = `http://127.0.0.1:${server.address().port}`;
   try {
-    for (const path of ["/", "/page.js", "/style.css", "/receipts.json", "/benchmark.md", "/questions.json"]) {
+    for (const path of ["/", "/app", "/page.js", "/style.css", "/receipts.json", "/benchmark.md", "/questions.json"]) {
       assert.equal((await fetch(base + path)).status, 200, path);
     }
-    const page = await fetch(base);
+    const page = await fetch(`${base}/app`);
     assert.match(page.headers.get("content-security-policy"), /default-src 'self'/);
     // Without JavaScript the page must already hold the receipts, then the free box, and the list table.
     const html = await page.text();
@@ -154,7 +154,21 @@ test("the judge page, receipts and benchmark are served", async () => {
     for (const r of receipts) assert.ok(html.includes(r.requestId) && html.includes(r.receipt.receipt_hash), r.question);
     assert.ok(html.indexOf('id="proof"') < html.indexOf('id="try"'));
     for (const l of lists.values()) assert.ok(html.includes(`<td>${l.label}</td><td>${l.listDate}`), l.label);
-    assert.ok(html.includes("Same engine, called directly: free, no receipt."));
+    assert.ok(html.includes("Free direct check, same engine; paid requests go through Telegraph."));
+  } finally {
+    server.close();
+  }
+});
+
+test("the landing page links to the tool and states how many lists are loaded", async () => {
+  const server = createApp(state).listen(0);
+  try {
+    const res = await fetch(`http://127.0.0.1:${server.address().port}/`);
+    assert.match(res.headers.get("content-security-policy"), /default-src 'self'/);
+    const html = await res.text();
+    assert.ok(html.includes('href="/app"'));
+    assert.ok(html.includes(`${lists.size} lists checked`));
+    assert.ok(!html.includes("<!--"));
   } finally {
     server.close();
   }
