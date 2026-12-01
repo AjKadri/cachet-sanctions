@@ -43,10 +43,10 @@ function matchItem(line) {
 }
 
 function show(answer, ms, query) {
-  const common = answer.matched && answer.match_score <= 0.7;
-  const box = el("div", undefined, answer.matched ? "result hit" : "result clear");
-  box.append(el("h3", answer.matched ? "MATCH" : "CLEAR", "verdict"));
-  if (common) box.append(el("p", "Possible match: check identity", "qualifier"));
+  // A very common name carries the confirm-identity note and is shown as a possible match, not a real one.
+  const maybe = answer.matched && /very common name/.test(answer.reason);
+  const box = el("div", undefined, !answer.matched ? "result clear" : maybe ? "result maybe" : "result hit");
+  box.append(el("h3", !answer.matched ? "CLEAR" : maybe ? "POSSIBLE MATCH · CHECK IDENTITY" : "MATCH", "verdict"));
   box.append(el("p", `Score ${answer.match_score} · answered in ${ms} ms`, "small"), el("p", answer.reason));
   if (answer.matches.length) {
     const rows = el("ul", undefined, "matches");
