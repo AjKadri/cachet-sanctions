@@ -39,8 +39,8 @@ Season II hackathon.
 
 ## Try it
 
-**<https://sanctions.ajkadri.dev>** shows the recorded paid requests, then a free box: same engine, called
-directly, no receipt. No wallet or login.
+**<https://sanctions.ajkadri.dev/app>** shows the recorded paid requests, then a free box with one-click examples:
+same engine, called directly, no receipt. No wallet or login. The overview page is <https://sanctions.ajkadri.dev>.
 
 ## Check it (about two minutes)
 
