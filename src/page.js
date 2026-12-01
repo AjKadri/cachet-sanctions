@@ -1,8 +1,10 @@
-// The judge page, rendered on the server so the proof and the list dates show without JavaScript.
+// The landing page and the judge page (/app), rendered on the server so the proof and the list dates
+// show without JavaScript.
 import { readFileSync } from "node:fs";
 
 const read = (relative) => readFileSync(new URL(relative, import.meta.url), "utf8");
-const TEMPLATE = read("../views/index.html");
+const TEMPLATE = read("../views/app.html");
+const LANDING = read("../views/landing.html");
 const RECEIPTS = JSON.parse(read("../public/receipts.json"));
 
 const ENTITIES = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
@@ -29,10 +31,10 @@ function receipt(r) {
   ];
   return `<article class="receipt">
 <h3>${esc(r.question)}: ${r.result.matched ? "matched" : "no match"}</h3>
-<dl>${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
 <p><a href="https://devnode.telegraphprotocol.com/engine/v1/signal/${esc(r.requestId)}" rel="noopener noreferrer">Telegraph signal record</a> (the Miner there is 804211; the receipt's "6209" is its registration ID).</p>
-<details><summary>${r.result.matches.length} matches, with official sources</summary><ul class="matches">${r.result.matches.map(matchItem).join("")}</ul></details>
-<details><summary>Raw receipt</summary><pre>${esc(JSON.stringify(r.receipt, null, 2))}</pre></details>
+<details><summary>Receipt details</summary><dl>${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl></details>
+<details><summary>${r.result.matches.length} matches, with official sources</summary><ul class="plain">${r.result.matches.map(matchItem).join("")}</ul></details>
+<details><summary>Raw receipt</summary><pre class="raw">${esc(JSON.stringify(r.receipt, null, 2))}</pre></details>
 </article>`;
 }
 
@@ -45,3 +47,14 @@ function listRows(lists) {
 
 export const renderPage = (lists) =>
   TEMPLATE.replace("<!--receipts-->", () => RECEIPTS.map(receipt).join("\n")).replace("<!--lists-->", () => listRows(lists));
+
+const day = (iso) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+
+// The "clear" card states how many lists are loaded and the day the oldest copy was fetched.
+function checkedLine(lists) {
+  if (!lists.size) return "Lists are not loaded";
+  const fetched = [...lists.values()].map((l) => l.fetchedAt).filter(Boolean).sort();
+  return `${lists.size} lists checked${fetched.length ? ` · snapshots ${day(fetched[0])}` : ""}`;
+}
+
+export const renderLanding = (lists) => LANDING.replace("<!--checked-->", () => esc(checkedLine(lists)));

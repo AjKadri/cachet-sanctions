@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cachet: every sanctions match, on the record</title>
+<meta name="description" content="Cachet screens names and wallets against five official sanctions lists. Every match comes with its entry ID, programme and a link to the official record.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a class="mark" href="/">Cachet</a>
+  <nav aria-label="Main">
+    <a href="/app">App</a>
+    <a href="https://github.com/AjKadri/cachet-sanctions" rel="noopener noreferrer">GitHub</a>
+    <a href="https://github.com/AjKadri/cachet-sanctions/blob/main/evidence/requests.md" rel="noopener noreferrer">Evidence</a>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="wrap hero">
+    <div>
+      <p class="eyebrow rise">Sanctions screening Miner · Telegraph · Miner 804211 · Testnet</p>
+      <h1 class="rise d1">Every match. On&nbsp;the&nbsp;record.</h1>
+      <p class="lead rise d2">Cachet screens names and wallets against five official sanctions lists, and every match comes with its entry ID, programme and a link to the official record.</p>
+      <div class="actions rise d3">
+        <a class="btn" href="/app">Screen a name <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn line" href="https://github.com/AjKadri/cachet-sanctions" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <a class="stat rise d3" href="https://github.com/AjKadri/cachet-sanctions/blob/main/bench/RESULTS.md" rel="noopener noreferrer">
+        <b>49/50</b>
+        <span>verdicts right on a published benchmark</span>
+        <small>50 questions we wrote ourselves, paid requests, 27 Nov 2026</small>
+      </a>
+    </div>
+
+    <figure class="stage" aria-label="Illustration: the payee Ramzan Kadyrov is stamped MATCH, entry OFAC SDN 23343. The payee Nestlé S.A. is stamped CLEAR.">
+      <div class="payee" aria-hidden="true">
+        <span class="label">Payee</span>
+        <span class="who">Ramzan Kadyrov</span>
+        <svg class="seal" viewBox="0 0 120 120">
+          <path class="wax" d="M60 3c8 0 11 7 18 9s15 0 20 6 3 13 7 19 11 9 12 17-5 12-5 19 4 15 0 22-12 7-17 12-6 13-13 16-13-2-21-1-13 8-21 7-11-8-17-11-15-2-19-9-1-14-4-20S3 79 3 71s8-12 9-19-3-15 2-21 13-5 18-10 6-13 13-15c6-2 8 0 15-3z"/>
+          <circle class="ring" cx="60" cy="60" r="43"/>
+          <circle class="ring" cx="60" cy="60" r="38"/>
+          <text x="61" y="68">MATCH</text>
+        </svg>
+        <div class="ledger">OFAC SDN 23343 · GLOMAG</div>
+      </div>
+      <div class="payee ok" aria-hidden="true">
+        <span class="label">Payee</span>
+        <span class="who">Nestlé S.A.</span>
+        <svg class="seal" viewBox="0 0 120 120">
+          <path class="wax" d="M60 3c8 0 11 7 18 9s15 0 20 6 3 13 7 19 11 9 12 17-5 12-5 19 4 15 0 22-12 7-17 12-6 13-13 16-13-2-21-1-13 8-21 7-11-8-17-11-15-2-19-9-1-14-4-20S3 79 3 71s8-12 9-19-3-15 2-21 13-5 18-10 6-13 13-15c6-2 8 0 15-3z"/>
+          <circle class="ring" cx="60" cy="60" r="43"/>
+          <circle class="ring" cx="60" cy="60" r="38"/>
+          <text x="61" y="68">CLEAR</text>
+        </svg>
+        <div class="ledger"><!--checked--></div>
+      </div>
+    </figure>
+  </div>
+
+  <div class="ticker" aria-label="Lists: OFAC SDN, US Consolidated Screening List, UK Sanctions List, EU Financial Sanctions, UN Security Council. Refreshed daily.">
+    <div>
+      <span>OFAC SDN · US CONSOLIDATED SCREENING LIST · UK SANCTIONS LIST · EU FINANCIAL SANCTIONS · UN SECURITY COUNCIL · REFRESHED DAILY ·&nbsp;</span>
+      <span aria-hidden="true">OFAC SDN · US CONSOLIDATED SCREENING LIST · UK SANCTIONS LIST · EU FINANCIAL SANCTIONS · UN SECURITY COUNCIL · REFRESHED DAILY ·&nbsp;</span>
+    </div>
+  </div>
+
+  <section class="wrap section" aria-labelledby="problem">
+    <p class="eyebrow">The problem</p>
+    <h2 id="problem">Two ways to get a payment wrong.</h2>
+    <div class="pair" data-reveal>
+      <div class="card"><h3>Miss a sanctioned wallet: an illegal payment.</h3></div>
+      <div class="card"><h3>Flag a name with no evidence: a real payee blocked for manual review.</h3></div>
+    </div>
+    <p class="after" data-reveal><strong>Before:</strong> a flag with nothing to check it against. <strong>After:</strong> the entry ID, programme and official link, in the same answer.</p>
+  </section>
+
+  <section class="wrap section" aria-labelledby="how">
+    <p class="eyebrow">How it works</p>
+    <h2 id="how">Ask, check, answer.</h2>
+    <ol class="rows">
+      <li data-reveal><span class="num">01</span><h3>Ask</h3><p>Send a name or a wallet address, by Miner ID or just by the Intent.</p></li>
+      <li data-reveal><span class="num">02</span><h3>Check</h3><p>Five lists, with listed aliases, spelling variants, wallet addresses and extra care for very common names.</p></li>
+      <li data-reveal><span class="num">03</span><h3>Answer</h3><p>A verdict with entry IDs, programmes, official links and dated list snapshots. A paid request through Telegraph also returns a receipt.</p></li>
+    </ol>
+  </section>
+
+  <section class="wrap section" aria-labelledby="proof">
+    <p class="eyebrow">Proof · as of 30 Nov 2026, from the public explorer</p>
+    <h2 id="proof">Paid requests, counted.</h2>
+    <div class="figures" data-reveal>
+      <a class="figure" href="https://github.com/AjKadri/cachet-sanctions/blob/main/evidence/requests.md#paid-requests-to-miner-804211" rel="noopener noreferrer"><span class="n" data-count="138">138</span><span>paid requests in the first four days</span><em>Evidence →</em></a>
+      <a class="figure" href="https://github.com/AjKadri/cachet-sanctions/blob/main/evidence/requests.md#paid-requests-to-miner-804211" rel="noopener noreferrer"><span class="n" data-count="83">83</span><span>from 9 wallets that aren't ours</span><em>Evidence →</em></a>
+      <a class="figure" href="https://github.com/AjKadri/cachet-sanctions/blob/main/evidence/requests.md#paid-requests-to-miner-804211" rel="noopener noreferrer"><span class="n" data-count="22">22</span><span>routed to Cachet by Telegraph</span><em>Evidence →</em></a>
+    </div>
+    <p class="small">Testnet requests. The other senders are mostly unknown, and not all are verified as real demand.</p>
+  </section>
+
+  <section class="wrap section" aria-labelledby="agents">
+    <p class="eyebrow">For agents</p>
+    <h2 id="agents">One request, one checkable answer.</h2>
+    <div class="split" data-reveal>
+      <div>
+        <p>Ask for Cachet by ID. The node first answers 402 with the terms to sign; send the same request again with the signed payment of 0.01 test USDC.</p>
+        <p><a href="https://github.com/AjKadri/cachet-sanctions#send-one-request-through-telegraph" rel="noopener noreferrer">README: send one request →</a><br>
+        <a href="https://github.com/AjKadri/cachet-sanctions/blob/main/scripts/ask.mjs" rel="noopener noreferrer">The request script →</a></p>
+      </div>
+<pre class="codebox" tabindex="0"><i>POST</i> https://devnode.telegraphprotocol.com/engine/v1/ask/804211
+{"intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+ "params": {"name": "Ramzan Kadyrov"}}
+
+<i># answer fields (shortened example)</i>
+{"name": "Ramzan Kadyrov",
+ "matched": true,
+ "matches": ["Ramzan Akhmatovich KADYROV | OFAC SDN entry 23343
+   | programme GLOMAG, MAGNIT, RUSSIA-EO14024
+   | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=23343", …],
+ "lists": ["OFAC SDN (2026-11-23)", …],
+ "match_score": 0.93}</pre>
+    </div>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="limits">
+    <p class="eyebrow">FAQ and limits</p>
+    <h2 id="limits">What it will not do.</h2>
+    <details><summary>How are common names handled?</summary>
+      <p>A name made only of very common words scores at most 0.7 and is reported as a possible match. The Intent takes only a name, so there are no date of birth, country or entity type filters. A name match needs an identity check.</p></details>
+    <details><summary>Does it read non-Latin names?</summary>
+      <p>Non-Latin names match only listed spellings or what transliteration covers.</p></details>
+    <details><summary>What does “similar spelling” mean?</summary>
+      <p>Near-spellings of other listed entities can appear as candidates. They are labelled “similar spelling” with their score, and each carries its entry ID so you can check it. Fuzzy matching can also miss unusual spellings.</p></details>
+    <details><summary>What does it not check?</summary>
+      <p>Only these five lists. Wallet addresses come from the OFAC SDN list only. It does not check goods, licences or tariffs. Input with no letters or digits is not screened. OFAC links open the entry; UK and UN links open the list page, EU links the legal act, and other US lists their source page. This is screening support, not legal advice.</p></details>
+    <details><summary>Is this live money?</summary>
+      <p>No. Cachet runs on the Telegraph testnet and is paid in test USDC. It is a hackathon entry.</p></details>
+  </section>
+
+  <section class="band" aria-labelledby="go">
+    <div class="wrap">
+      <h2 id="go">Check a name before you pay it.</h2>
+      <a class="btn" href="/app">Screen a name <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="/app">App</a>
+      <a href="https://github.com/AjKadri/cachet-sanctions" rel="noopener noreferrer">GitHub</a>
+      <span>Video (coming soon)</span>
+      <a href="https://github.com/AjKadri/cachet-sanctions/blob/main/evidence/requests.md" rel="noopener noreferrer">Evidence</a>
+    </nav>
+    <p>Telegraph Hackathon Season II entry</p>
+  </div>
+</footer>
+<script type="module" src="/site.js"></script>
+</body>
+</html>
