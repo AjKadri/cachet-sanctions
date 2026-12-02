@@ -3,10 +3,78 @@
 **The sanctions Miner that shows its work:** screen a name or crypto wallet against the OFAC SDN, US Consolidated
 Screening, UK, EU and UN lists, and get each match with its listed name, list and entry ID, programme and link.
 
-**Benchmark, 27 Nov 2026: Cachet gave the right verdict on 49 of 50 questions we wrote ourselves, asked as paid requests through Telegraph. All 50 returned a receipt, and all 39 matched answers came back with their evidence lines.**
+[Live app](https://sanctions.ajkadri.dev/app) · Video (3 min, link to follow) · [Evidence](evidence/requests.md) · [Benchmark](bench/RESULTS.md) · [Repo](https://github.com/AjKadri/cachet-sanctions)
 
-On the same 50 questions: Cachet 49/50, another Miner asked by ID 46/50, the ranked route 31/50 (Telegraph sent those ranked
-requests to other Miners). Details: [bench/RESULTS.md](bench/RESULTS.md).
+## Try it in under a minute
+
+No wallet or login. The free box uses the same engine, called directly, so it has no receipt.
+
+1. Open <https://sanctions.ajkadri.dev/app>. It shows the recorded paid requests first.
+2. Click the **Ramsan Kadyrow** example. The card shows a red **MATCH** with three matches, each with its list, entry ID
+   and an official-source link.
+3. Click **Nestlé S.A.** for a green **CLEAR**, or **Mohammed Ali** for an amber **POSSIBLE MATCH · CHECK IDENTITY**.
+4. Where an example has a recorded paid request, "view receipt" opens its Telegraph signal. Or type any name or wallet
+   and click **Screen**. The overview page is <https://sanctions.ajkadri.dev>.
+
+## How it works
+
+From the caller's side:
+
+1. Send a name or wallet address as the `name` of the Intent `SANCTIONS_SCREENING_MATCH_GENERAL`, by registration ID (6209), through Telegraph.
+2. Telegraph answers with payment terms; sign one escrow payment of 0.01 test USDC and send it.
+3. Cachet screens the input against the five lists: exact wallet address, then names and listed aliases, spelling and transliteration variants, then fuzzy scoring. Very common names score at most 0.7.
+4. You get a verdict where every match names its list entry, programme and official link, plus a receipt and a public signal record.
+
+## Built on Telegraph
+
+- **Registration 6209**, Intent `SANCTIONS_SCREENING_MATCH_GENERAL`, testnet. Older signal records show 804211 (its YAML
+  id) as `subnet_id`; same Miner.
+- **`deploy/miner.yaml`**, the registered config, is served at <https://sanctions.ajkadri.dev/miner.yaml>. Telegraph
+  records its hash, so changing it needs a registration update. `deploy/` also holds the systemd unit and Caddy block.
+- **By-ID request:** the caller names the Miner, at `/engine/v1/ask/6209`; the node rejects `804211` there.
+  **Ranked request:** the caller names no Miner and Telegraph chooses one (`/engine/v1/ask`).
+- **Receipts and signals:** a receipt settles by epoch and has no transaction hash. The signal is the public record, at
+  `https://devnode.telegraphprotocol.com/engine/v1/signal/<hash>`.
+- **Answer format:** the first five fields are the live Intent's response format (see `schema/`): `name`, `matched`,
+  `matches`, `lists`, `match_score`. Each item in `matches` is one line, `listed name | list and entry ID | programme |
+  link`, at most five; a fuzzy match has `similar spelling (score 0.91)` before the link. `reason` and `lists_checked`
+  are extra: they are not part of the answer returned through Telegraph, but they are stored, with the screened name, in
+  the public signal record.
+- **Request script:** [`scripts/ask.mjs`](scripts/ask.mjs), walked through in [docs/TUTORIAL.md](docs/TUTORIAL.md).
+  Testnet only. Put a test wallet's key in `.env` (`PRIVATE_KEY=`, see `.env.example`; never commit it) with at least 0.01
+  test USDC in [Telegraph escrow](https://anjoman.ai/docs/using/escrow-inference). It signs one payment of at most 0.01,
+  never retries, and prints the answer, receipt, `field_status` and signal link:
+
+```bash
+node --env-file=.env scripts/ask.mjs "Ramsan Kadyrow"
+```
+
+A match should show all five fields `ok`. A no-match answer shows `matches` as `missing`, because the list is empty.
+
+## Architecture
+
+| Part | What it does | Where |
+| --- | --- | --- |
+| List refresher | Downloads the five lists from their publishers once a day; the new copy loads beside the old and is swapped in; on failure the last good copy is served and marked | `src/refresh.js`, `src/store.js` |
+| Matcher | The ordered matching above | `src/match.js`, `src/normalize.js` |
+| `/screen` | Free direct endpoint and the Miner's answer builder; also `/health` and `/miner.yaml` | `src/app.js`, `src/answer.js` |
+| Telegraph node | Takes the payment, calls `/screen`, checks the fields | `https://devnode.telegraphprotocol.com` |
+| Receipt | Per-request proof and public signal record | `/engine/v1/signal/<hash>` |
+
+## Verify it
+
+- **Tests:** `npm test` passes all 31.
+- **A paid request through Telegraph:** "Ramsan Kadyrow", 2026-11-27, request ID
+  [`0x5feeda7a2399e197822ecec398b2a0b062713af15d0621f6d1ddd160190e742a`](https://devnode.telegraphprotocol.com/engine/v1/signal/0x5feeda7a2399e197822ecec398b2a0b062713af15d0621f6d1ddd160190e742a),
+  receipt hash `0xbeda0b4ae321b20b05fb7b51e9412cb9302f0ef3301d3b1a4c674dc9dcf702b2`. It cites
+  [OFAC SDN entry 23343](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=23343), Ramzan Akhmadovitch KADYROV.
+- **Paid requests:** evidence/requests.md lists 138 paid requests to 30 November 22:49 UTC: 55 from our test wallet and 83 from 9 other wallets, 22 of which named only the Intent and were routed to Cachet by Telegraph. Senders are mostly unknown and not all are verified demand. One independent builder publicly reported checking 11 answers against OFAC, all correct (their report; linked in evidence/requests.md).
+- **Benchmark, 27 Nov 2026:** Cachet gave the right verdict on 49 of 50 questions we wrote ourselves, asked as paid
+  requests through Telegraph. All 50 returned a receipt, and all 39 matched answers came back with their evidence lines.
+  On the same questions: another Miner asked by ID 46/50, the ranked route 31/50 (Telegraph sent those ranked requests to
+  other Miners). [Results](bench/RESULTS.md), [the 50 questions with their official sources](bench/questions.json),
+  [saved responses and receipts](bench/results/), [the grading rubric](bench/grade.py).
+- **Live lists:** <https://sanctions.ajkadri.dev/health> shows the current list dates.
 
 | Right verdicts by category | Cachet |
 | --- | --- |
@@ -24,119 +92,40 @@ requests to other Miners). Details: [bench/RESULTS.md](bench/RESULTS.md).
 
 Two expected matches are weak aliases that [OFAC FAQ 124](https://ofac.treasury.gov/faqs/124) says OFAC does not
 generally expect firms to screen for; without them it is 47 of 48. Rebuilt from lists downloaded after the run, every
-expected answer was the same. Full tables are in [bench/RESULTS.md](bench/RESULTS.md); see also
-[limits](#lists-and-limits).
-
-A Telegraph Miner (ID **6209**, Intent `SANCTIONS_SCREENING_MATCH_GENERAL`), testnet, built for the Telegraph
-Season II hackathon.
-
-**Glossary**
-- **Miner:** a service that answers requests on Telegraph. **Intent:** the kind of question it answers.
-- **Signal:** Telegraph's public record of one request and its answer, at `/engine/v1/signal/<hash>`.
-- **By-ID request:** the caller names the Miner (`/engine/v1/ask/6209`).
-- **Ranked request:** the caller names no Miner and Telegraph chooses one (`/engine/v1/ask`).
-- **field_status:** the node's check on each answer field it returns: `ok`, `rejected` or `missing`.
-
-## Try it
-
-**<https://sanctions.ajkadri.dev/app>** shows the recorded paid requests, then a free box with one-click examples:
-same engine, called directly, no receipt. No wallet or login. The overview page is <https://sanctions.ajkadri.dev>.
-
-## Check it (about two minutes)
-
-1. **A paid request through Telegraph.** "Ramsan Kadyrow", 2026-11-27:
-   - request ID [`0x5feeda7a2399e197822ecec398b2a0b062713af15d0621f6d1ddd160190e742a`](https://devnode.telegraphprotocol.com/engine/v1/signal/0x5feeda7a2399e197822ecec398b2a0b062713af15d0621f6d1ddd160190e742a)
-   - receipt hash `0xbeda0b4ae321b20b05fb7b51e9412cb9302f0ef3301d3b1a4c674dc9dcf702b2`
-
-   All paid requests are in [evidence/requests.md](evidence/requests.md). Receipts settle by epoch and carry no
-   transaction hash. Cachet's Miner ID is its registration ID, 6209; `804211` is the id in its YAML file, which the
-   node no longer accepts in a request.
-2. **The matched entry on the official list.** That answer cites
-   [OFAC SDN entry 23343](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=23343), Ramzan Akhmadovitch KADYROV.
-3. **The benchmark.** [Results](bench/RESULTS.md), [the 50 questions with their official sources](bench/questions.json),
-   [saved responses and receipts](bench/results/) and [the grading rubric](bench/grade.py).
+expected answer was the same.
 
 ## Use cases
 
-Six Telegraph use cases Cachet can serve as one step of. Cachet is the screening step only: it does not move funds, enforce
-restrictions, assess claims or check goods. No integration with any company's technology is claimed.
+Six Telegraph use cases Cachet can serve as one step of. Cachet is the screening step only: it does not move funds,
+enforce restrictions, assess claims or check goods. No integration with any company's technology is claimed.
 
 - **#58 Global Trade Profitability & Market Access:** the "commercial restrictions" check before an order. Screen supplier
   and buyer against OFAC SDN, the US Consolidated Screening List (includes the BIS Entity List), UK, EU and UN; each
   match carries its entry ID, and the answer names dated list snapshots. It does not check goods, licences or tariffs.
 - **#56 Recurring Intelligence Businesses:** the sanctions step in counterparty monitoring: your app re-screens its
   counterparty list whenever a list snapshot date changes. Cachet does not schedule this or send alerts.
-
 - **Solana 1, Institutional Transaction Intelligence & Settlement Assurance:** verifying a counterparty before a
-  transaction is authorised. OFAC's SDN list carries 4 Solana (SOL) addresses on 3 entries, and Cachet matches each by
-  exact address, returning the entry ID and list date. A SOL address that OFAC has not listed comes back clear, so SOL
-  wallet screening is only as wide as OFAC's listings; Cachet does no on-chain tracing, clustering or risk scoring,
-  and it does not authorise or settle the transaction. Our own demo: [a listed SOL address](https://devnode.telegraphprotocol.com/engine/v1/signal/0x3dadf418573ca35e3710e4464a21a966a6eb8ad2f5afdcc3ae19b631d58487e5)
+  transaction is authorised. OFAC's SDN list carries 4 Solana (SOL) addresses on 3 entries; Cachet matches each by exact
+  address and returns the entry ID and list date. An unlisted SOL address comes back clear, so SOL screening is only as
+  wide as OFAC's listings. No on-chain tracing, clustering or risk scoring, and it does not authorise or settle the
+  transaction. Our own demo: [a listed SOL address](https://devnode.telegraphprotocol.com/engine/v1/signal/0x3dadf418573ca35e3710e4464a21a966a6eb8ad2f5afdcc3ae19b631d58487e5)
   returned SDN entry 58287.
 - **Solana 4, Verified Global Trade & Autonomous Commerce:** the supplier check that lets a payment agent hold or
   escalate a payment. Your agent sends the supplier name and decides what a match means; Cachet returns the entry ID,
-  list and snapshot date. It does not verify the supplier's identity, invoice or goods, and it does not hold or release
-  the payment. Our own demo: [Hikvision](https://devnode.telegraphprotocol.com/engine/v1/signal/0xdd92232bd01496d5eee711567b344b6c952b4912dc0ff1604e88bc65ea8bff05)
-  returned its Entity List entry.
+  list and snapshot date. It does not verify the supplier, invoice or goods, and does not hold or release the payment.
+  Our own demo: [Hikvision](https://devnode.telegraphprotocol.com/engine/v1/signal/0xdd92232bd01496d5eee711567b344b6c952b4912dc0ff1604e88bc65ea8bff05) returned its Entity List entry.
 - **#52 Tokenised Assets:** screening a recipient wallet before a transfer, one input to a transfer restriction. An ETH
   address on OFAC's list matches by exact address. Cachet does not enforce restrictions on a token, hold an allow-list,
-  check investor eligibility or move anything; an address that is not listed is only "not listed". Our own demo:
-  [a listed ETH address](https://devnode.telegraphprotocol.com/engine/v1/signal/0x445e891ff3f52225852ee4b12f9fa8ab270a95f44a753bcbd69e1023c75609bb)
-  returned SDN entry 27307.
+  check investor eligibility or move anything; an unlisted address is only "not listed". Our own demo:
+  [a listed ETH address](https://devnode.telegraphprotocol.com/engine/v1/signal/0x445e891ff3f52225852ee4b12f9fa8ab270a95f44a753bcbd69e1023c75609bb) returned SDN entry 27307.
 - **#31 Insurance Claims:** screening a claimant or payee before payout. A name match carries its list entry for a
   person to review, and a common name is marked as needing an identity check. Cachet does not assess claims, decide
-  coverage or detect fraud, and it does not pay anything. Our own demo:
-  [a listed individual](https://devnode.telegraphprotocol.com/engine/v1/signal/0x76790eafa521c3b562e74f9dbd8ab75c04ac7075a6297d3e02f6337efb3a85c7)
-  returned SDN entry 57978.
+  coverage, detect fraud or pay anything. Our own demo:
+  [a listed individual](https://devnode.telegraphprotocol.com/engine/v1/signal/0x76790eafa521c3b562e74f9dbd8ab75c04ac7075a6297d3e02f6337efb3a85c7) returned SDN entry 57978.
 
-Each demo is one paid request of 0.01 test USDC sent by Miner ID (the SOL, ETH and individual requests on 2 December
-2026, the Hikvision one on 30 November; see [the tutorial](docs/TUTORIAL.md)). Saved responses are in
-[evidence/own/](evidence/own/).
-
-Our own demonstration of #58, not outside use: a paid request for Hikvision returned its Entity List entry
-([signal](https://devnode.telegraphprotocol.com/engine/v1/signal/0xdd92232bd01496d5eee711567b344b6c952b4912dc0ff1604e88bc65ea8bff05)). An independent builder has also sent paid requests from
+Each demo is one paid request of 0.01 test USDC by registration ID (SOL, ETH and individual on 2 December 2026, Hikvision
+on 30 November). Saved responses: [evidence/own/](evidence/own/). An independent builder has also sent paid requests from
 a supplier check and reported plans to pin Cachet there ([evidence](evidence/requests.md)).
-
-## How it works
-
-The five lists are downloaded from their publishers once a day. The new copy is loaded beside the old one and swapped
-in, so requests keep being served; if a download fails, the last good copy is served and marked as such. Matching runs
-in order: exact wallet address; normalised name and listed aliases; spacing, word order and transliteration; then
-fuzzy and phonetic scoring. A name made only of very common words scores at most 0.7.
-
-The first five answer fields are the live Intent's response format (see `schema/`): `name`, `matched`, `matches`,
-`lists`, `match_score`. `reason` and `lists_checked` are extra: they are not part of the answer returned through Telegraph, but they are stored,
-with the screened name, in the public signal record. Each item in `matches` is one line,
-`listed name | list and entry ID | programme | link`, at most five; a fuzzy match has
-`similar spelling (score 0.91)` before the link.
-
-## Lists and limits
-
-| List | Publisher file | Date on 27 Nov 2026 |
-| --- | --- | --- |
-| OFAC SDN | [sdn.xml](https://www.treasury.gov/ofac/downloads/sdn.xml) | 2026-11-23 |
-| US Consolidated Screening List | [consolidated.csv](https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv) | 2026-11-26 |
-| UK Sanctions List | [UK-Sanctions-List.xml](https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml) | 2026-11-26 |
-| EU Financial Sanctions | [data.europa.eu download](https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw) | 2026-11-26 |
-| UN Security Council Consolidated List | [consolidated.xml](https://scsanctions.un.org/resources/xml/en/consolidated.xml) | 2026-11-27 |
-
-Current dates: <https://sanctions.ajkadri.dev/health>.
-
-- Screening support, not legal advice. A name match needs an identity check.
-- The Intent takes only `name`: no entity type, country or date of birth filters.
-- Only these five lists. Wallet addresses come from the OFAC SDN list only.
-- OFAC links open the entry. UK and UN links open the list page, EU links the latest legal act in the file, and other
-  US lists their source page.
-- The Consolidated Screening List file has no publication date; its date is when the file was last modified or fetched.
-- Fuzzy matching can miss unusual spellings. "Garantecs Europe" is the benchmark's miss.
-- Near-spellings of other listed entities can appear as candidates; these are labelled 'similar spelling' with their score, and each carries its entry ID so it can be checked.
-- Input with no letters or digits returns no match; it is not screened.
-- Non-Latin names match only listed spellings or what transliteration covers.
-- The benchmark questions and the matcher have the same author. The 27 November run used the matcher unchanged. On
-  30 November one rule was added (first name and surname for whole-name entries with a Russian patronymic); a free direct
-  rerun gave 49/50 with the same verdicts.
-- Through Telegraph, our 50 requests by ID took a median 7.2 seconds end to end and at most 25; the node timed this
-  service at a median 0.3 seconds. None of our 50 ranked benchmark requests reached this Miner.
 
 ## Run it yourself
 
@@ -176,21 +165,46 @@ skips anything already saved, so move `bench/results/telegraph-*.json` aside fir
 node --env-file=.env bench/telegraph.mjs cachet
 ```
 
-Responses served by other Miners are published without anything that identifies them (`bench/publish.py`).
+Other Miners aren't named in published responses (`bench/publish.py`); their signal hashes are kept, so anyone can look them up.
 
-## Send one request through Telegraph
+## Lists and limits
 
-Testnet only. Put the key of a test wallet in `.env` (`PRIVATE_KEY=`, see `.env.example`; never commit it) with at least
-0.01 test USDC in [Telegraph escrow](https://anjoman.ai/docs/using/escrow-inference). The script signs one payment of at
-most 0.01, never retries, and prints the answer, receipt, `field_status` and signal link:
+| List | Publisher file | Date on 27 Nov 2026 |
+| --- | --- | --- |
+| OFAC SDN | [sdn.xml](https://www.treasury.gov/ofac/downloads/sdn.xml) | 2026-11-23 |
+| US Consolidated Screening List | [consolidated.csv](https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv) | 2026-11-26 |
+| UK Sanctions List | [UK-Sanctions-List.xml](https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml) | 2026-11-26 |
+| EU Financial Sanctions | [data.europa.eu download](https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw) | 2026-11-26 |
+| UN Security Council Consolidated List | [consolidated.xml](https://scsanctions.un.org/resources/xml/en/consolidated.xml) | 2026-11-27 |
 
-```bash
-node --env-file=.env scripts/ask.mjs "Ramsan Kadyrow"
-```
+Current dates: <https://sanctions.ajkadri.dev/health>.
 
-A match should show all five fields `ok`. A no-match answer shows `matches` as `missing`, because the list is empty.
+- Screening support, not legal advice. A name match needs an identity check.
+- The Intent takes only `name`: no entity type, country or date of birth filters.
+- Only these five lists. Wallet addresses come from the OFAC SDN list only.
+- OFAC links open the entry. UK and UN links open the list page, EU links the latest legal act in the file, and other
+  US lists their source page.
+- The Consolidated Screening List file has no publication date; its date is when the file was last modified or fetched.
+- Fuzzy matching can miss unusual spellings. "Garantecs Europe" is the benchmark's miss.
+- Near-spellings of other listed entities can appear as candidates; these are labelled 'similar spelling' with their
+  score, and each carries its entry ID so it can be checked.
+- Input with no letters or digits returns no match; it is not screened.
+- Non-Latin names match only listed spellings or what transliteration covers.
+- The benchmark questions and the matcher have the same author. The 27 November run used the matcher unchanged. On
+  30 November one rule was added (first name and surname for whole-name entries with a Russian patronymic); a free direct
+  rerun gave 49/50 with the same verdicts.
+- Through Telegraph, our 50 requests by ID took a median 7.2 seconds end to end and at most 25; the node timed this
+  service at a median 0.3 seconds. None of our 50 ranked benchmark requests reached this Miner.
 
-## Deployment
+## Glossary
 
-`deploy/` holds the systemd unit, the Caddy site block and `miner.yaml`, the registered config. It is served at
-`/miner.yaml` and its hash is recorded by Telegraph, so changing it needs a registration update.
+- **Miner:** a service that answers requests on Telegraph. **Intent:** the kind of question it answers.
+- **Signal:** Telegraph's public record of one request and its answer.
+- **By-ID / ranked request:** the caller names the Miner / Telegraph chooses one.
+- **Receipt:** the payment proof; it settles by epoch.
+- **field_status:** the node's check on each answer field: `ok`, `rejected` or `missing`.
+
+## About
+
+Cachet Sanctions is a Telegraph Miner (Intent `SANCTIONS_SCREENING_MATCH_GENERAL`), testnet, built for the Telegraph
+Season II hackathon. Repo, Miner registry slug and service name: `cachet-sanctions`. License: MIT.
