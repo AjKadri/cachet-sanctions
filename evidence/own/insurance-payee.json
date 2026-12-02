@@ -1,0 +1,52 @@
+{
+ "status": 200,
+ "time": "2026-12-02T08:14:47.812Z",
+ "answer": {
+  "miner_id": "6209",
+  "miner_name": "Cachet Sanctions",
+  "endpoint": "/screen",
+  "result": {
+   "name": "Dmytro Rashevskyi",
+   "matched": true,
+   "matches": [
+    "Dmytro RASHEVSKYI | OFAC SDN entry 57978 | programme CYBER4 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=57978"
+   ],
+   "lists": [
+    "OFAC SDN (2026-11-23)"
+   ],
+   "match_score": 1
+  },
+  "result_shape": "intent",
+  "format_version": 3,
+  "field_status": {
+   "name": "ok",
+   "matched": "ok",
+   "matches": "ok",
+   "lists": "ok",
+   "match_score": "ok"
+  },
+  "input": {
+   "name": "Dmytro Rashevskyi"
+  },
+  "input_schema_version": 3,
+  "cost_usd": 0.01,
+  "duration_ms": 321,
+  "timestamp": "2026-12-02T08:14:44.281163158Z",
+  "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a name against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists SANCTIONS_SCREENING_MATCH_GENERAL as a supported intent. The request body requires a 'name' field, which is provided in the user's parameters.",
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "intent_version": 1,
+  "signal_hash": "0x76790eafa521c3b562e74f9dbd8ab75c04ac7075a6297d3e02f6337efb3a85c7"
+ },
+ "receipt": {
+  "receipt_hash": "0xd5b1abf126778b5fe9b872ca1ed23b605d5c2fa06f6857c5841510970493616e",
+  "rail": "escrow",
+  "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+  "miner": "6209",
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "amount_uusdc": "10000",
+  "epoch_id": 99,
+  "settlement": "epoch",
+  "chain": "telegraph",
+  "timestamp": 1796199287
+ }
+}

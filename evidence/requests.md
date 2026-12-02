@@ -38,6 +38,13 @@ Pre-submission audit, sent by us from our test wallet: 2026-11-30 22:18:32, Rams
 
 Check after the 30 November changes, sent by us from our test wallet: 2026-11-30 22:53:25, Vladimer Puttin, `matched: true`, `match_score` 0.91 (similar spelling, labelled before each link), all five fields ok, 0.01 test USDC ([saved response](own/vladimer-puttin.json)). Sent after the count above. Request ID [`0x3d05b26de2ae370ded78f0ccdcc50552ab9e5a22421dbdf0a3c376345535dc8a`](https://devnode.telegraphprotocol.com/engine/v1/signal/0x3d05b26de2ae370ded78f0ccdcc50552ab9e5a22421dbdf0a3c376345535dc8a), receipt hash `0x9a738de702967e50fc7406101eb8a2818a60bbf7a6db3b749a8acf5385ef119c`.
 
+Demonstrations for the README use cases (Solana 1, #52, #31), sent by us from our test wallet on 2026-12-02 through `/engine/v1/ask/6209`, 0.01 test USDC each, `matched: true`, all five fields ok:
+
+- 08:14:31, a listed SOL address, OFAC SDN entry 58287: [`0x3dadf418573ca35e3710e4464a21a966a6eb8ad2f5afdcc3ae19b631d58487e5`](https://devnode.telegraphprotocol.com/engine/v1/signal/0x3dadf418573ca35e3710e4464a21a966a6eb8ad2f5afdcc3ae19b631d58487e5) ([saved response](own/solana1-sol-wallet.json))
+- 08:14:40, a listed ETH address, OFAC SDN entry 27307: [`0x445e891ff3f52225852ee4b12f9fa8ab270a95f44a753bcbd69e1023c75609bb`](https://devnode.telegraphprotocol.com/engine/v1/signal/0x445e891ff3f52225852ee4b12f9fa8ab270a95f44a753bcbd69e1023c75609bb) ([saved response](own/tokenised-eth-wallet.json))
+- 08:14:47, Dmytro Rashevskyi, OFAC SDN entry 57978: [`0x76790eafa521c3b562e74f9dbd8ab75c04ac7075a6297d3e02f6337efb3a85c7`](https://devnode.telegraphprotocol.com/engine/v1/signal/0x76790eafa521c3b562e74f9dbd8ab75c04ac7075a6297d3e02f6337efb3a85c7) ([saved response](own/insurance-payee.json))
+
+
 ## Our own benchmark traffic (not outside demand)
 
 27 November 2026: 50 requests we sent by ID from our own test wallet, 0.01 test USDC each.

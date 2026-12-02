@@ -1,0 +1,52 @@
+{
+ "status": 200,
+ "time": "2026-12-02T08:14:31.631Z",
+ "answer": {
+  "miner_id": "6209",
+  "miner_name": "Cachet Sanctions",
+  "endpoint": "/screen",
+  "result": {
+   "name": "6wjqWWra8ombzaw6VHrG5xpQ972jCYF6bbHiFCbWmr4U",
+   "matched": true,
+   "matches": [
+    "SHPS SHELBIT | OFAC SDN entry 58287 | programme SDGT | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=58287"
+   ],
+   "lists": [
+    "OFAC SDN (2026-11-23)"
+   ],
+   "match_score": 1
+  },
+  "result_shape": "intent",
+  "format_version": 3,
+  "field_status": {
+   "name": "ok",
+   "matched": "ok",
+   "matches": "ok",
+   "lists": "ok",
+   "match_score": "ok"
+  },
+  "input": {
+   "name": "6wjqWWra8ombzaw6VHrG5xpQ972jCYF6bbHiFCbWmr4U"
+  },
+  "input_schema_version": 3,
+  "cost_usd": 0.01,
+  "duration_ms": 317,
+  "timestamp": "2026-12-02T08:14:27.332050776Z",
+  "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a crypto wallet address against sanctions lists. The Cachet Sanctions miner has an endpoint '/screen' that is designed for this purpose and explicitly lists 'SANCTIONS_SCREENING_MATCH_GENERAL' as one of its supported intents. The provided parameter 'name' directly maps to the required 'name' field in the miner's request body.",
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "intent_version": 1,
+  "signal_hash": "0x3dadf418573ca35e3710e4464a21a966a6eb8ad2f5afdcc3ae19b631d58487e5"
+ },
+ "receipt": {
+  "receipt_hash": "0x576f9365796bcdba52d770e868408e4ae4d82d9cb1ab5d2041e8f53957bc66aa",
+  "rail": "escrow",
+  "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+  "miner": "6209",
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "amount_uusdc": "10000",
+  "epoch_id": 99,
+  "settlement": "epoch",
+  "chain": "telegraph",
+  "timestamp": 1796199271
+ }
+}

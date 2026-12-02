@@ -1,4 +1,4 @@
-// Sends ONE paid screening request to Cachet (Miner 804211) through Telegraph. Testnet only.
+// Sends ONE paid screening request to Cachet (Miner 6209) through Telegraph. Testnet only.
 //   node --env-file=.env scripts/ask.mjs "Ramsan Kadyrow"
 // .env needs PRIVATE_KEY of a testnet wallet with at least 0.01 test USDC in Telegraph escrow:
 // https://anjoman.ai/docs/using/escrow-inference
@@ -15,7 +15,7 @@ if (!name || !key) throw new Error('usage: node --env-file=.env scripts/ask.mjs 
 
 const account = privateKeyToAccount(key.startsWith("0x") ? key : `0x${key}`);
 const from = account.address.toLowerCase();
-const url = `${NODE}/engine/v1/ask/804211`;
+const url = `${NODE}/engine/v1/ask/6209`;
 const headers = { "Content-Type": "application/json" };
 const body = JSON.stringify({ intent: "SANCTIONS_SCREENING_MATCH_GENERAL", params: { name } });
 

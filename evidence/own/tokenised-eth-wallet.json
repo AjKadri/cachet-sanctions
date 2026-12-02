@@ -1,0 +1,52 @@
+{
+ "status": 200,
+ "time": "2026-12-02T08:14:40.271Z",
+ "answer": {
+  "miner_id": "6209",
+  "miner_name": "Cachet Sanctions",
+  "endpoint": "/screen",
+  "result": {
+   "name": "0x098B716B8Aaf21512996dC57EB0615e2383E2f96",
+   "matched": true,
+   "matches": [
+    "LAZARUS GROUP | OFAC SDN entry 27307 | programme DPRK3 | https://sanctionssearch.ofac.treas.gov/Details.aspx?id=27307"
+   ],
+   "lists": [
+    "OFAC SDN (2026-11-23)"
+   ],
+   "match_score": 1
+  },
+  "result_shape": "intent",
+  "format_version": 3,
+  "field_status": {
+   "name": "ok",
+   "matched": "ok",
+   "matches": "ok",
+   "lists": "ok",
+   "match_score": "ok"
+  },
+  "input": {
+   "name": "0x098B716B8Aaf21512996dC57EB0615e2383E2f96"
+  },
+  "input_schema_version": 3,
+  "cost_usd": 0.01,
+  "duration_ms": 317,
+  "timestamp": "2026-12-02T08:14:35.644994078Z",
+  "reasoning": "Intent: miner cachet-sanctions given by the caller\nMiner: The user is asking to screen a crypto wallet address against sanctions lists. The Cachet Sanctions miner's /screen endpoint is designed for this purpose, as indicated by its description and the SANCTIONS_SCREENING_MATCH_GENERAL intent. The 'name' parameter is used to pass the wallet address for screening.",
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "intent_version": 1,
+  "signal_hash": "0x445e891ff3f52225852ee4b12f9fa8ab270a95f44a753bcbd69e1023c75609bb"
+ },
+ "receipt": {
+  "receipt_hash": "0x3eae870178967c4c814ac793c21b4b7f83450d85253c4196dc9203b97dc2e669",
+  "rail": "escrow",
+  "payer": "0x3554121694a2472300f079afa4b1fc7f9aafac01",
+  "miner": "6209",
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "amount_uusdc": "10000",
+  "epoch_id": 99,
+  "settlement": "epoch",
+  "chain": "telegraph",
+  "timestamp": 1796199280
+ }
+}

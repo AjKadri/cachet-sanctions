@@ -27,13 +27,13 @@ generally expect firms to screen for; without them it is 47 of 48. Rebuilt from 
 expected answer was the same. Full tables are in [bench/RESULTS.md](bench/RESULTS.md); see also
 [limits](#lists-and-limits).
 
-A Telegraph Miner (ID **804211**, Intent `SANCTIONS_SCREENING_MATCH_GENERAL`), testnet, built for the Telegraph
+A Telegraph Miner (ID **6209**, Intent `SANCTIONS_SCREENING_MATCH_GENERAL`), testnet, built for the Telegraph
 Season II hackathon.
 
 **Glossary**
 - **Miner:** a service that answers requests on Telegraph. **Intent:** the kind of question it answers.
 - **Signal:** Telegraph's public record of one request and its answer, at `/engine/v1/signal/<hash>`.
-- **By-ID request:** the caller names the Miner (`/engine/v1/ask/804211`).
+- **By-ID request:** the caller names the Miner (`/engine/v1/ask/6209`).
 - **Ranked request:** the caller names no Miner and Telegraph chooses one (`/engine/v1/ask`).
 - **field_status:** the node's check on each answer field it returns: `ok`, `rejected` or `missing`.
 
@@ -49,8 +49,8 @@ same engine, called directly, no receipt. No wallet or login. The overview page 
    - receipt hash `0xbeda0b4ae321b20b05fb7b51e9412cb9302f0ef3301d3b1a4c674dc9dcf702b2`
 
    All paid requests are in [evidence/requests.md](evidence/requests.md). Receipts settle by epoch and carry no
-   transaction hash. In a raw receipt `"miner": "6209"` is Cachet's registration ID; the Telegraph signal shows
-   Miner 804211.
+   transaction hash. Cachet's Miner ID is its registration ID, 6209; `804211` is the id in its YAML file, which the
+   node no longer accepts in a request.
 2. **The matched entry on the official list.** That answer cites
    [OFAC SDN entry 23343](https://sanctionssearch.ofac.treas.gov/Details.aspx?id=23343), Ramzan Akhmadovitch KADYROV.
 3. **The benchmark.** [Results](bench/RESULTS.md), [the 50 questions with their official sources](bench/questions.json),
@@ -58,13 +58,40 @@ same engine, called directly, no receipt. No wallet or login. The overview page 
 
 ## Use cases
 
-Two Telegraph commercial use cases Cachet can serve as one step of. No integration with any company's technology is claimed.
+Six Telegraph use cases Cachet can serve as one step of. Cachet is the screening step only: it does not move funds, enforce
+restrictions, assess claims or check goods. No integration with any company's technology is claimed.
 
 - **#58 Global Trade Profitability & Market Access:** the "commercial restrictions" check before an order. Screen supplier
   and buyer against OFAC SDN, the US Consolidated Screening List (includes the BIS Entity List), UK, EU and UN; each
   match carries its entry ID, and the answer names dated list snapshots. It does not check goods, licences or tariffs.
 - **#56 Recurring Intelligence Businesses:** the sanctions step in counterparty monitoring: your app re-screens its
   counterparty list whenever a list snapshot date changes. Cachet does not schedule this or send alerts.
+
+- **Solana 1, Institutional Transaction Intelligence & Settlement Assurance:** verifying a counterparty before a
+  transaction is authorised. OFAC's SDN list carries 4 Solana (SOL) addresses on 3 entries, and Cachet matches each by
+  exact address, returning the entry ID and list date. A SOL address that OFAC has not listed comes back clear, so SOL
+  wallet screening is only as wide as OFAC's listings; Cachet does no on-chain tracing, clustering or risk scoring,
+  and it does not authorise or settle the transaction. Our own demo: [a listed SOL address](https://devnode.telegraphprotocol.com/engine/v1/signal/0x3dadf418573ca35e3710e4464a21a966a6eb8ad2f5afdcc3ae19b631d58487e5)
+  returned SDN entry 58287.
+- **Solana 4, Verified Global Trade & Autonomous Commerce:** the supplier check that lets a payment agent hold or
+  escalate a payment. Your agent sends the supplier name and decides what a match means; Cachet returns the entry ID,
+  list and snapshot date. It does not verify the supplier's identity, invoice or goods, and it does not hold or release
+  the payment. Our own demo: [Hikvision](https://devnode.telegraphprotocol.com/engine/v1/signal/0xdd92232bd01496d5eee711567b344b6c952b4912dc0ff1604e88bc65ea8bff05)
+  returned its Entity List entry.
+- **#52 Tokenised Assets:** screening a recipient wallet before a transfer, one input to a transfer restriction. An ETH
+  address on OFAC's list matches by exact address. Cachet does not enforce restrictions on a token, hold an allow-list,
+  check investor eligibility or move anything; an address that is not listed is only "not listed". Our own demo:
+  [a listed ETH address](https://devnode.telegraphprotocol.com/engine/v1/signal/0x445e891ff3f52225852ee4b12f9fa8ab270a95f44a753bcbd69e1023c75609bb)
+  returned SDN entry 27307.
+- **#31 Insurance Claims:** screening a claimant or payee before payout. A name match carries its list entry for a
+  person to review, and a common name is marked as needing an identity check. Cachet does not assess claims, decide
+  coverage or detect fraud, and it does not pay anything. Our own demo:
+  [a listed individual](https://devnode.telegraphprotocol.com/engine/v1/signal/0x76790eafa521c3b562e74f9dbd8ab75c04ac7075a6297d3e02f6337efb3a85c7)
+  returned SDN entry 57978.
+
+Each demo is one paid request of 0.01 test USDC sent by Miner ID (the SOL, ETH and individual requests on 2 December
+2026, the Hikvision one on 30 November; see [the tutorial](docs/TUTORIAL.md)). Saved responses are in
+[evidence/own/](evidence/own/).
 
 Our own demonstration of #58, not outside use: a paid request for Hikvision returned its Entity List entry
 ([signal](https://devnode.telegraphprotocol.com/engine/v1/signal/0xdd92232bd01496d5eee711567b344b6c952b4912dc0ff1604e88bc65ea8bff05)). An independent builder has also sent paid requests from
