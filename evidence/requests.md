@@ -1,8 +1,10 @@
 # Paid requests through Telegraph
 
-Paid requests sent to Cachet Sanctions (Miner 804211). Receipts settle by epoch and carry no transaction hash.
+Paid requests sent to Cachet Sanctions (registration 6209). Older signal records show 804211 (its YAML id) as subnet_id; same Miner. Receipts settle by epoch and carry no transaction hash.
 
-## Paid requests to Miner 804211
+<a id="paid-requests-to-miner-804211"></a>
+
+## Paid requests to registration 6209
 
 **Senders mostly unknown; counts from the public explorer; not all verified as demand.**
 

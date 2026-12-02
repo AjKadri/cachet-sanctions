@@ -12,7 +12,7 @@ const NODE = "https://devnode.telegraphprotocol.com";
 const INTENT = "SANCTIONS_SCREENING_MATCH_GENERAL";
 const CAP = 2_500_000; // uUSDC, all runs together
 const RUNS = {
-  cachet: { miner: 804211, max: 10_000 },
+  cachet: { miner: 6209, max: 10_000 },
   "rival-a": { miner: Number(process.env.RIVAL_MINER_ID) || null, max: 10_000 },
   ranked: { max: 30_000 }, // a ranked ask may pay a fallback Miner as well as the one served
 };

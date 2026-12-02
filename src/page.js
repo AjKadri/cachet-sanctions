@@ -22,7 +22,7 @@ export function matchItem(line) {
 function receipt(r) {
   const facts = [
     ["Sent (UTC)", r.sent.replace("T", " ").slice(0, 19)],
-    ["Miner ID", r.minerId],
+    ["Registration ID", r.receipt.miner],
     ["Request ID", r.requestId],
     ["Receipt hash", r.receipt.receipt_hash],
     ["Paid", `${Number(r.receipt.amount_uusdc) / 1e6} test USDC (${r.receipt.rail}, epoch ${r.receipt.epoch_id})`],
@@ -31,7 +31,7 @@ function receipt(r) {
   ];
   return `<article class="receipt">
 <h3>${esc(r.question)}: ${r.result.matched ? "matched" : "no match"}</h3>
-<p><a href="https://devnode.telegraphprotocol.com/engine/v1/signal/${esc(r.requestId)}" rel="noopener noreferrer">Telegraph signal record</a> (the Miner there is 804211; the receipt's "6209" is its registration ID).</p>
+<p><a href="https://devnode.telegraphprotocol.com/engine/v1/signal/${esc(r.requestId)}" rel="noopener noreferrer">Telegraph signal record</a></p>
 <details><summary>Receipt details</summary><dl>${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl></details>
 <details><summary>${r.result.matches.length} matches, with official sources</summary><ul class="plain">${r.result.matches.map(matchItem).join("")}</ul></details>
 <details><summary>Raw receipt</summary><pre class="raw">${esc(JSON.stringify(r.receipt, null, 2))}</pre></details>

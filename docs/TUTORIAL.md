@@ -1,6 +1,6 @@
 # Call Cachet by Miner ID in 3 steps
 
-Cachet Sanctions is Telegraph Miner **6209** (testnet). A request names the Miner, asks the Intent
+Cachet Sanctions is a Telegraph Miner, registration **6209** (testnet). A request names it by that ID, asks the Intent
 `SANCTIONS_SCREENING_MATCH_GENERAL` and costs 0.01 test USDC from your escrow.
 
 ## 1. Fund escrow

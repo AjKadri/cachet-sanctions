@@ -1,4 +1,4 @@
-// Sends ONE paid screening request to Cachet (Miner 6209) through Telegraph. Testnet only.
+// Sends ONE paid screening request to Cachet (registration 6209) through Telegraph. Testnet only.
 //   node --env-file=.env scripts/ask.mjs "Ramsan Kadyrow"
 // .env needs PRIVATE_KEY of a testnet wallet with at least 0.01 test USDC in Telegraph escrow:
 // https://anjoman.ai/docs/using/escrow-inference
