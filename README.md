@@ -3,7 +3,7 @@
 **The sanctions Miner that shows its work:** screen a name or crypto wallet against the OFAC SDN, US Consolidated
 Screening, UK, EU and UN lists, and get each match with its listed name, list and entry ID, programme and link.
 
-[Live app](https://sanctions.ajkadri.dev/app) · Video (3 min, link to follow) · [Evidence](evidence/requests.md) · [Benchmark](bench/RESULTS.md) · [Repo](https://github.com/AjKadri/cachet-sanctions)
+[Live app](https://sanctions.ajkadri.dev/app) · [Video (2:47)](https://youtu.be/oa9pFIt-Gds) · [Evidence](evidence/requests.md) · [Benchmark](bench/RESULTS.md) · [Repo](https://github.com/AjKadri/cachet-sanctions)
 
 ## Try it in under a minute
 
