@@ -8,18 +8,34 @@ Paid requests sent to Cachet Sanctions (registration 6209). Older signal records
 
 **Senders mostly unknown; counts from the public explorer; not all verified as demand.**
 
-Counted from the explorer's signal feed and each signal's paying wallet, 27 November 07:56 to 30 November 2026 22:49 UTC (all 11,616 rows of the 96-hour feed read, no failed pages).
+Counted from the explorer's signal feed and each signal's paying wallet, 27 November 07:56 to 5 December 2026 12:08 UTC, the last row in the feed when it was read at 14:44 UTC (all 25,126 rows of the 204-hour feed read, no failed pages; every request's payer read from its signal record).
 
 | | Requests |
 | --- | --- |
-| Total paid requests (all direct, all successful) | 138 |
-| From our test wallet | 55 |
-| From 9 other wallets | 83 |
-| Named Cachet by Miner ID | 114 |
-| Named only the Intent; Telegraph routed them to Cachet | 22 |
-| Plain-language questions naming neither; Telegraph routed them to Cachet | 2 |
+| Total paid requests (all direct, all successful) | 274 |
+| From our test wallet | 59 |
+| From 13 other wallets | 215 |
+| Named Cachet by Miner ID | 192 |
+| Named only the Intent; Telegraph routed them to Cachet | 40 |
+| Plain-language questions naming neither; Telegraph routed them to Cachet | 42 |
 
-The unidentified wallet `0xbb36…0b63` sent 35 of the 83, all by Miner ID, from 29 November 09:26 to 30 November 21:26 UTC. None of the 22 Intent-only requests came from our wallet or from that one. Our 50 ranked benchmark requests are not among these: none reached Cachet.
+By day (UTC):
+
+| Day | Total | Our test wallet | Other wallets | By Miner ID | Intent only | Plain language |
+| --- | --- | --- | --- | --- | --- | --- |
+| 27 Nov | 52 | 52 | 0 | 52 | 0 | 0 |
+| 28 Nov | 2 | 0 | 2 | 2 | 0 | 0 |
+| 29 Nov | 16 | 0 | 16 | 15 | 1 | 0 |
+| 30 Nov | 71 | 4 | 67 | 47 | 22 | 2 |
+| 1 Dec | 30 | 0 | 30 | 30 | 0 | 0 |
+| 2 Dec | 31 | 3 | 28 | 31 | 0 | 0 |
+| 3 Dec | 19 | 0 | 19 | 14 | 5 | 0 |
+| 4 Dec | 1 | 0 | 1 | 1 | 0 | 0 |
+| 5 Dec (to 12:08) | 52 | 0 | 52 | 0 | 12 | 40 |
+
+The unidentified wallet `0xbb36…0b63` sent 91 of the 215, all by Miner ID, from 29 November 09:26 to 3 December 17:27 UTC. None of the 82 requests that named no Miner came from our wallet or from that one; 40 of the 42 plain-language ones came from one wallet on 5 December, each the sanctions part of a longer question (mostly fictional supplier, invoice, payment and listing scenarios). Our 50 ranked benchmark requests are not among these: none reached Cachet.
+
+Earlier count, 27 November 07:56 to 30 November 22:49 UTC (11,616 feed rows): 138 paid requests, 55 from our test wallet and 83 from 9 other wallets; 114 by Miner ID, 22 Intent only, 2 plain language. The new count reproduces these figures for that window.
 
 ## Our own testing (not outside demand)
 
