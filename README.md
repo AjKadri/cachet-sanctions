@@ -127,6 +127,15 @@ Each demo is one paid request of 0.01 test USDC by registration ID (SOL, ETH and
 on 30 November). Saved responses: [evidence/own/](evidence/own/). An independent builder has also sent paid requests from
 a supplier check and reported plans to pin Cachet there ([evidence](evidence/requests.md)).
 
+## Evaluation material
+
+On 5 December 2026 we contributed the benchmark to Telegraph's evaluation pool for `SANCTIONS_SCREENING_MATCH_GENERAL`:
+[evalpool/sanctions.jsonl](evalpool/sanctions.jsonl), 48 `ground_truth` rows, one upload signed by the Miner's owner wallet.
+Each row asks one screening question and gives the right answer in the Intent's shape (`matched`, and for a match the
+list and entry ID), with the official entry or list URL as its source. All 48 were admitted. They are the benchmark's
+50 questions without the two common-name ones, whose right answer is debatable. They include Garantecs Europe, a
+case Cachet gets wrong. No Miner's answers are in the file.
+
 ## Run it yourself
 
 Needs Node 20 or newer, about 1.5 GB of free memory and network access to the five publishers.
