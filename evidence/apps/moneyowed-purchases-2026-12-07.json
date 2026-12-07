@@ -1,0 +1,229 @@
+{
+ "note": "Excerpt of https://moneyowed.vercel.app/purchases.json, fetched 2026-12-07T13:29:12Z; other providers and caller details removed. SHA-256 of the full file as fetched: dca6a72f256c670187ab830a804b736ec5cea81a8788d755436e7069eaa63986.",
+ "source": "https://moneyowed.vercel.app/purchases.json",
+ "fetched_at": "2026-12-07T13:29:12Z",
+ "full_file_sha256": "dca6a72f256c670187ab830a804b736ec5cea81a8788d755436e7069eaa63986",
+ "full_file_entries": 169,
+ "entries": [
+  {
+   "at": "2026-12-07T09:29:34.624Z",
+   "paid": true,
+   "screenings": [
+    {
+     "signalHash": "0x0ac74a77d53be9f35cb805c66dd28fb79589d80740cfe34f9a67a844d6f22aa7",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 2wKupL…",
+     "costUsd": 0.02
+    },
+    {
+     "signalHash": "0x9b6b57f869616dd315be155ef805e288a26d656fb926a8d7d388410dfcd644d1",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 9281pU…",
+     "costUsd": 0.02
+    }
+   ]
+  },
+  {
+   "at": "2026-12-07T09:29:11.159Z",
+   "paid": true,
+   "screenings": [
+    {
+     "signalHash": "0x39c44674e38d30d909c92cc459b968bf514a9f60426a6d9da9bfa4bdf425f5e2",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 9281pU…",
+     "costUsd": 0.02
+    },
+    {
+     "signalHash": "0x1b2bbb5bdbe3518c56080f168568f1d6d383ad9125f63d99938b7511a77cdcd8",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 2wKupL…",
+     "costUsd": 0.02
+    }
+   ]
+  },
+  {
+   "at": "2026-12-07T09:28:12.839Z",
+   "paid": true,
+   "screenings": [
+    {
+     "signalHash": "0x4e091007c540ead51b7c6c50d796d3414fb782161fe334b10fb2609224a24b9a",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 2wKupL…",
+     "costUsd": 0.02
+    },
+    {
+     "signalHash": "0x0fb8e0c2181639ed456f794ee548496ead2752e21d53fdd9d5bded59927d5e83",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 9281pU…",
+     "costUsd": 0.02
+    }
+   ]
+  },
+  {
+   "at": "2026-12-07T09:27:45.706Z",
+   "paid": true,
+   "screenings": [
+    {
+     "signalHash": "0x6ab6f5dc4891b3c91e7f002813265617ed829eb14b81288ff0758f2b07c53a55",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 2wKupL…",
+     "costUsd": 0.02
+    },
+    {
+     "signalHash": "0xa0aa8c841b710bc4afec49808d1a8c5f06d9ebc8224031a02aabee1d5e8a3e22",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 9281pU…",
+     "costUsd": 0.02
+    }
+   ]
+  },
+  {
+   "at": "2026-12-07T09:27:10.386Z",
+   "paid": false,
+   "screenings": [
+    {
+     "signalHash": "0x18f908f5d97088e87740d0dcd1efba192aefa672db33a0d46e32af2a6b54ea75",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 2wKupL…",
+     "costUsd": 0.02
+    },
+    {
+     "signalHash": "0xc3f7812e451edccb2b95c8ce472a4fb2da37e67a3106e9f65356e381fc600391",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 9281pU…",
+     "costUsd": 0.02
+    }
+   ]
+  },
+  {
+   "at": "2026-12-07T09:24:23.866Z",
+   "paid": true,
+   "screenings": [
+    {
+     "signalHash": "0x30912693fee2f2a33e60639beb448d8b1724b2e506e79fa81bec53ce2e0e1bf6",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 9281pU…",
+     "costUsd": 0.02
+    },
+    {
+     "signalHash": "0xc80036608a1c9e2893779d5effdefb58208edf761c3de322525ce590cb96ca99",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 2wKupL…",
+     "costUsd": 0.02
+    }
+   ]
+  },
+  {
+   "at": "2026-12-07T09:24:02.768Z",
+   "paid": true,
+   "screenings": [
+    {
+     "signalHash": "0x0604d95dada09fae3d12a6537eeedfcd1a8720fd8529aeb21648cc7524bce9d2",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 2wKupL…",
+     "costUsd": 0.02
+    },
+    {
+     "signalHash": "0x7cb5d7c503ed43bcc3419710a11d36db9066a7a186b8ed662b117aaed5171edf",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 9281pU…",
+     "costUsd": 0.02
+    }
+   ]
+  },
+  {
+   "at": "2026-12-07T09:23:30.075Z",
+   "paid": true,
+   "screenings": [
+    {
+     "signalHash": "0xd2345922023d11e942364527b8b891261b8ec49dc7f4ce414d7196314454b07b",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 9281pU…",
+     "costUsd": 0.02
+    },
+    {
+     "signalHash": "0x6ba2ce8a1c45b7b657a49954429c10adcb28c092ac3340bc88e3b00c3c802132",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 2wKupL…",
+     "costUsd": 0.02
+    }
+   ]
+  },
+  {
+   "at": "2026-12-07T09:23:07.476Z",
+   "paid": false,
+   "screenings": [
+    {
+     "signalHash": "0x43ab5960ab823db8ac5f7aeb016c4a60ee659d9cb5a2b976341c3a430d4e3e10",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 9281pU…",
+     "costUsd": 0.02
+    },
+    {
+     "signalHash": "0xe4bee8b74ae44ed2b78c9f32deec97928f03c743f925b85b9733207cd0bbb964",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 2wKupL…",
+     "costUsd": 0.02
+    }
+   ]
+  },
+  {
+   "at": "2026-12-07T09:22:44.935Z",
+   "paid": true,
+   "screenings": [
+    {
+     "signalHash": "0x5473ab2982bcfd6228fad11085e3e3aa38f9b94d6623b2a98100725b11ca950b",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 2wKupL…",
+     "costUsd": 0.02
+    },
+    {
+     "signalHash": "0xbc35c229a7fd80cddb6cb2514861d5de4388a558f422ef980a076e777e1964a6",
+     "minerName": "Cachet Sanctions",
+     "minerId": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "summary": "sanctions: no match for 9281pU…",
+     "costUsd": 0.02
+    }
+   ]
+  }
+ ]
+}

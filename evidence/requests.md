@@ -134,6 +134,18 @@ All three are direct paid requests of 0.01 test USDC from one wallet, `0x39d2…
 
 Our own re-check, 30 November 2026: we sent the same two names to Cachet directly (free, not through Telegraph, so no receipt) and got the same verdicts, including OFAC SDN entry 16681. Responses: [Bank Rossiya](independent-recheck/bank-rossiya.json), [Harju Metal OÜ](independent-recheck/harju-metal.json).
 
+### Apps using Cachet (7 December 2026)
+
+**Steady** (https://steady.jdollar.site) screens every recipient of a Solana transaction with Cachet, by registration 6209, before it is signed; a match blocks it. Three paid signals, each checked against the node: `miner_slug` cachet-sanctions, `subnet_id` 6209, payer `0xFaEd7d2fD90a4095FF7D52809330ECBe1D9c2e2E`, `cost_usd` 0.01, verdict `matched: false` for a Solana wallet address. Raw records: [apps/steady/](apps/steady/). Their README credits Cachet: https://github.com/jenzylove/steady#telegraph-integration
+
+| Date and time (UTC) | Request ID (`signal_hash`) |
+| --- | --- |
+| 2026-12-07 13:15:04 | [`0xd4b1f67a1948545b60e7323c3578b7dde7f5e714e8128a5cbd10599ec8d2c659`](https://devnode.telegraphprotocol.com/engine/v1/signal/0xd4b1f67a1948545b60e7323c3578b7dde7f5e714e8128a5cbd10599ec8d2c659) |
+| 2026-12-07 13:15:13 | [`0xdf9103ebcc49507ccced43f97f215e30d1dd6b29f029f1d4883840cd5a9592bf`](https://devnode.telegraphprotocol.com/engine/v1/signal/0xdf9103ebcc49507ccced43f97f215e30d1dd6b29f029f1d4883840cd5a9592bf) |
+| 2026-12-07 13:15:22 | [`0xa46bdce5c8e45ca7c344f2afe37a58867209387c0592501935b9e2b686f77b6b`](https://devnode.telegraphprotocol.com/engine/v1/signal/0xa46bdce5c8e45ca7c344f2afe37a58867209387c0592501935b9e2b686f77b6b) |
+
+**MONEY OWED** (https://moneyowed.vercel.app) runs Steady's check before each payment its agent makes. Its public [purchases log](https://moneyowed.vercel.app/purchases.json), fetched 2026-12-07 13:29:12 UTC, lists 20 Cachet screenings on 7 Dec across 10 payments; 4 of them were on 2 requests marked `paid: false` that later failed. [Redacted excerpt](apps/moneyowed-purchases-2026-12-07.json) (Cachet records only, with the full file's SHA-256).
+
 ### A second independent tester
 
 An independent builder publicly reported checking 11 Cachet screens against OFAC, all correct (their report; requests not individually identified). [Public post](https://x.com/ThePythonBoy352/status/2127449214447706603).

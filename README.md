@@ -95,6 +95,11 @@ Two expected matches are weak aliases that [OFAC FAQ 124](https://ofac.treasury.
 generally expect firms to screen for; without them it is 47 of 48. Rebuilt from lists downloaded after the run, every
 expected answer was the same.
 
+## Apps using Cachet
+
+- **Steady** (Solana wallet safety, https://steady.jdollar.site): its pre-sign check calls Cachet by registration 6209 for every recipient before a transaction is signed, and a match blocks it. Pinned since 7 Dec 2026. Verified paid signals: [`0xd4b1f67a…`](https://devnode.telegraphprotocol.com/engine/v1/signal/0xd4b1f67a1948545b60e7323c3578b7dde7f5e714e8128a5cbd10599ec8d2c659), [`0xdf9103eb…`](https://devnode.telegraphprotocol.com/engine/v1/signal/0xdf9103ebcc49507ccced43f97f215e30d1dd6b29f029f1d4883840cd5a9592bf), [`0xa46bdce5…`](https://devnode.telegraphprotocol.com/engine/v1/signal/0xa46bdce5c8e45ca7c344f2afe37a58867209387c0592501935b9e2b686f77b6b) (7 Dec, 0.01 each, payer `0xFaEd…2e2E`; [saved records](evidence/apps/steady/)). Their README credits Cachet: https://github.com/jenzylove/steady#telegraph-integration
+- **MONEY OWED** (https://moneyowed.vercel.app): runs Steady's check before each payment its agent makes, so Cachet screens those recipients too. Its public purchases log lists 20 Cachet screenings on 7 Dec, across 10 payments (4 on 2 requests that later failed): [purchases.json](https://moneyowed.vercel.app/purchases.json) ([redacted excerpt](evidence/apps/moneyowed-purchases-2026-12-07.json)).
+
 ## Use cases
 
 Six Telegraph use cases Cachet can serve as one step of. Cachet is the screening step only: it does not move funds,
