@@ -132,7 +132,7 @@ enforce restrictions, assess claims or check goods. No integration with any comp
   [a listed individual](https://devnode.telegraphprotocol.com/engine/v1/signal/0x76790eafa521c3b562e74f9dbd8ab75c04ac7075a6297d3e02f6337efb3a85c7) returned SDN entry 57978.
 
 Each demo is one paid request of 0.01 test USDC by registration ID (SOL, ETH and individual on 2 December 2026, Hikvision
-on 30 November). Saved responses: [evidence/own/](evidence/own/). Takar's Trade Assurance now screens every supplier through Cachet (see [Apps using Cachet](#apps-using-cachet)) ([evidence](evidence/requests.md)).
+on 30 November). Saved responses: [evidence/own/](evidence/own/). Takar's Trade Assurance now screens every supplier through Cachet (see [Apps using Cachet](#apps-using-cachet); [evidence](evidence/requests.md)).
 
 ## Evaluation material
 
