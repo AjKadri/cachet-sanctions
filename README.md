@@ -74,6 +74,7 @@ A match should show all five fields `ok`. A no-match answer shows `matches` as `
   On the same questions: another Miner asked by ID 46/50, the ranked route 31/50 (Telegraph sent those ranked requests to
   other Miners). [Results](bench/RESULTS.md), [the 50 questions with their official sources](bench/questions.json),
   [saved responses and receipts](bench/results/), [the grading rubric](bench/grade.py).
+- **Leaderboard:** rank 1 for SANCTIONS_SCREENING_MATCH_GENERAL at epoch 137 (7 Dec 2026), score 0.9958 ([leaderboard](https://devnode.telegraphprotocol.com/leaderboard/miners?intent=SANCTIONS_SCREENING_MATCH_GENERAL)). Some epochs don't list this Intent; ranks change each epoch.
 - **Live lists:** <https://sanctions.ajkadri.dev/health> shows the current list dates.
 
 | Right verdicts by category | Cachet |
@@ -178,13 +179,13 @@ Other Miners aren't named in published responses (`bench/publish.py`); their sig
 
 ## Lists and limits
 
-| List | Publisher file | Date on 27 Nov 2026 |
-| --- | --- | --- |
-| OFAC SDN | [sdn.xml](https://www.treasury.gov/ofac/downloads/sdn.xml) | 2026-11-23 |
-| US Consolidated Screening List | [consolidated.csv](https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv) | 2026-11-26 |
-| UK Sanctions List | [UK-Sanctions-List.xml](https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml) | 2026-11-26 |
-| EU Financial Sanctions | [data.europa.eu download](https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw) | 2026-11-26 |
-| UN Security Council Consolidated List | [consolidated.xml](https://scsanctions.un.org/resources/xml/en/consolidated.xml) | 2026-11-27 |
+| List | Publisher file | Date used in the 27 Nov benchmark | Latest (read 7 Dec) |
+| --- | --- | --- | --- |
+| OFAC SDN | [sdn.xml](https://www.treasury.gov/ofac/downloads/sdn.xml) | 2026-11-23 | 2026-12-02 |
+| US Consolidated Screening List | [consolidated.csv](https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv) | 2026-11-26 | 2026-12-06 |
+| UK Sanctions List | [UK-Sanctions-List.xml](https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml) | 2026-11-26 | 2026-12-02 |
+| EU Financial Sanctions | [data.europa.eu download](https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw) | 2026-11-26 | 2026-11-27 |
+| UN Security Council Consolidated List | [consolidated.xml](https://scsanctions.un.org/resources/xml/en/consolidated.xml) | 2026-11-27 | 2026-12-06 |
 
 Current dates: <https://sanctions.ajkadri.dev/health>.
 
