@@ -150,9 +150,9 @@ Our own re-check, 30 November 2026: we sent the same two names to Cachet directl
 
 An independent builder publicly reported checking 11 Cachet screens against OFAC, all correct (their report; requests not individually identified). [Public post](https://x.com/ThePythonBoy352/status/2127449214447706603).
 
-### Direct paid requests from an unidentified caller
+### Direct paid requests from Touchstone Guard
 
-This wallet had sent 35 paid requests by the count above; two are listed. Both asked for Cachet by Miner ID and paid 0.01 test USDC each from `0xbb36…0b63`, which is neither our test wallet nor our registration wallet. We did not send them and do not know who did. Verdicts and times are from the signal records.
+This wallet had sent 35 paid requests by the count above; two are listed. Both asked for Cachet by Miner ID and paid 0.01 test USDC each from `0xbb36…0b63`, which is neither our test wallet nor our registration wallet. We did not send them; wallet `0xbb36…0b63` is Touchstone Guard (named with the builder's consent; see [Touchstone Guard in Apps using Cachet](../README.md#apps-using-cachet)). Verdicts and times are from the signal records.
 
 | Date and time (UTC) | Screened | Cachet's verdict | Request ID (`signal_hash`) |
 | --- | --- | --- | --- |
