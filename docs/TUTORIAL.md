@@ -33,4 +33,7 @@ page is Telegraph's public record of the request and answer, and anyone can open
 - `field_status`: the node's check of each field, `ok`, `rejected` or `missing`.
 
 A clear answer means "not on these five lists on those dates", not "safe". Cachet only screens; it moves no funds.
+Calling Cachet from an app? [INTEGRATE.md](INTEGRATE.md) has every response field, suggested block, review and clear
+rules and a parser for the match lines.
+
 To try it without a wallet, use the free box at <https://sanctions.ajkadri.dev/app>.
