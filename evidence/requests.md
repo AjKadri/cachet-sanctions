@@ -8,18 +8,20 @@ Paid requests sent to Cachet Sanctions (registration 6209). Older signal records
 
 **Senders mostly unknown; counts from the public explorer; not all verified as demand.**
 
-Counted from the explorer's signal feed and each signal's paying wallet, 27 November 07:56 to 5 December 2026 12:08 UTC, the last row in the feed when it was read at 14:44 UTC (all 25,126 rows of the 204-hour feed read, no failed pages; every request's payer read from its signal record).
+Counted from the explorer's signal feed, each signal's paying wallet and the charge recorded on each request, 27 November 07:56 to 16 December 2026 22:19 UTC (read on 16 December, no failed pages; every request's payer read from its signal record).
+
+A request is counted once, and only if it was charged. A plain-language question can be split into parts and leave several signal records naming Cachet; it counts as one paid request. An Intent-only request whose charge went to another Miner is not counted, even where a signal record names Cachet.
 
 | | Requests |
 | --- | --- |
-| Total paid requests (all direct, all successful) | 274 |
-| From our test wallet | 59 |
-| From 13 other wallets | 215 |
-| Named Cachet by Miner ID | 192 |
-| Named only the Intent; Telegraph routed them to Cachet | 40 |
-| Plain-language questions naming neither; Telegraph routed them to Cachet | 42 |
+| Total paid requests (all direct, all successful) | 474 |
+| From our test wallet | 61 |
+| From 17 other wallets | 413 |
+| Named Cachet by Miner ID | 205 |
+| Named only the Intent; Telegraph routed them to Cachet | 174 |
+| Plain-language questions naming neither; Telegraph routed them, or their sanctions part, to Cachet | 95 |
 
-By day (UTC):
+By day (UTC); days not shown had none:
 
 | Day | Total | Our test wallet | Other wallets | By Miner ID | Intent only | Plain language |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -31,11 +33,21 @@ By day (UTC):
 | 2 Dec | 31 | 3 | 28 | 31 | 0 | 0 |
 | 3 Dec | 19 | 0 | 19 | 14 | 5 | 0 |
 | 4 Dec | 1 | 0 | 1 | 1 | 0 | 0 |
-| 5 Dec (to 12:08) | 52 | 0 | 52 | 0 | 12 | 40 |
+| 5 Dec | 25 | 0 | 25 | 0 | 8 | 17 |
+| 6 Dec | 18 | 0 | 18 | 0 | 18 | 0 |
+| 7 Dec | 112 | 0 | 112 | 7 | 74 | 31 |
+| 8 Dec | 59 | 0 | 59 | 2 | 21 | 36 |
+| 9 Dec | 9 | 0 | 9 | 0 | 0 | 9 |
+| 10 Dec | 4 | 0 | 4 | 0 | 4 | 0 |
+| 13 Dec | 4 | 0 | 4 | 0 | 4 | 0 |
+| 14 Dec | 13 | 0 | 13 | 0 | 13 | 0 |
+| 16 Dec | 8 | 2 | 6 | 4 | 4 | 0 |
 
-The unidentified wallet `0xbb36…0b63` sent 91 of the 215, all by Miner ID, from 29 November 09:26 to 3 December 17:27 UTC. None of the 82 requests that named no Miner came from our wallet or from that one; 40 of the 42 plain-language ones came from one wallet on 5 December, each the sanctions part of a longer question (mostly fictional supplier, invoice, payment and listing scenarios). Our 50 ranked benchmark requests are not among these: none reached Cachet.
+6 to 16 December on its own: 227 paid requests, 2 from our test wallet and 225 from 9 other wallets; 13 by Miner ID, 138 Intent only, 76 plain language. They left 274 signal records naming Cachet: the 76 plain-language questions left 118, and 5 Intent-only records were on requests charged to another Miner. Among the other wallets were Steady's (5 requests) and Takar's (3), both listed under [Apps using Cachet](../README.md#apps-using-cachet). Our two were a health check on 16 December.
 
-Earlier count, 27 November 07:56 to 30 November 22:49 UTC (11,616 feed rows): 138 paid requests, 55 from our test wallet and 83 from 9 other wallets; 114 by Miner ID, 22 Intent only, 2 plain language. The new count reproduces these figures for that window.
+The unidentified wallets are not named. One wallet, `0xbb36…0b63` (Touchstone Guard, [below](#direct-paid-requests-from-touchstone-guard)), sent 91 requests by Miner ID from 29 November 09:26 to 3 December 17:27 UTC. Our 50 ranked benchmark requests are not among these counts: none reached Cachet.
+
+Earlier counts. To 30 November 22:49 UTC: 138 paid requests, 55 from our test wallet and 83 from 9 other wallets; 114 by Miner ID, 22 Intent only, 2 plain language. To 5 December 12:08 UTC we published 274, which counted signal records. Counted as above, that window has 247: on 5 December, 40 plain-language records came from 17 paid questions, and 4 of 12 Intent-only records were on requests charged to another Miner.
 
 ## Our own testing (not outside demand)
 
